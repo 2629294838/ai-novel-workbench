@@ -1,0 +1,232 @@
+.sidebar {
+  position: fixed;
+  inset: 0 auto 0 0;
+  z-index: 20;
+  width: var(--sidebar-width);
+  background: linear-gradient(161deg, #20383f 0%, #152831 63%, #1b343c);
+  color: #f8f4e8;
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  --pad: clamp(9px, 0.86vw, 15px);
+}
+.brand,
+.link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.brand {
+  min-height: 62px;
+  border-bottom: 1px solid #ffffff12;
+  padding: 0 16px 0 20px;
+  font: 700 23px var(--font-display);
+  letter-spacing: 0.08em;
+}
+.brand > svg {
+  color: #ee976e;
+}
+.brand button,
+.trigger {
+  background: transparent;
+  border: 0;
+  color: #b9ced0;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 36px;
+  border-radius: 6px;
+  margin-left: auto;
+}
+.brand button:hover,
+.link:hover,
+.sub a:hover {
+  background: #ffffff13;
+  color: #fff;
+}
+.sidebar :focus-visible {
+  outline: 2px solid #f1c09a;
+  outline-offset: -2px;
+}
+.scroll {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #658283 transparent;
+  padding: 0 var(--pad) 8px;
+}
+.jacket {
+  height: clamp(104px, 15dvh, 132px);
+  position: relative;
+  isolation: isolate;
+  display: block;
+  margin: 15px 1px 0;
+  overflow: hidden;
+  border-radius: 8px;
+  border: 1px solid #b6d1cc40;
+  background: #31555e;
+  box-shadow: 0 4px 12px #0b19232b;
+  padding: 11px 0 0 12px;
+}
+.jacket svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+.jacket strong,
+.jacket small {
+  font: 700 clamp(16px, 1.4vw, 20px) var(--font-display);
+  letter-spacing: 0.045em;
+  display: block;
+  color: #fff5dc;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  max-width: 71%;
+  text-shadow: 0 1px 4px #142b33;
+}
+.jacket small {
+  font-size: 12px;
+  margin-top: 6px;
+  font-weight: 500;
+}
+.group {
+  color: #a7bbbd;
+  margin: 18px 12px 6px;
+  font-size: 11px;
+  letter-spacing: 0.13em;
+}
+.link {
+  min-height: 40px;
+  padding: 0 12px;
+  margin-block: 2px;
+  border-radius: 7px;
+  color: #eef1eb;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.link svg {
+  flex: none;
+  color: #c0d1ce;
+}
+.link.active {
+  background: #ad5036;
+  color: white;
+}
+.active svg {
+  color: inherit;
+}
+.sub {
+  display: flex;
+  justify-content: space-evenly;
+  margin: 0 0 3px 17px;
+}
+.sub a {
+  color: #bfd0d1;
+  font-size: 12px;
+  border-radius: 4px;
+  padding: 3px 4px;
+}
+.sub a[aria-current] {
+  background: #ffffff15;
+  color: #ffbf99;
+}
+.foot {
+  padding: 6px var(--pad) max(6px, env(safe-area-inset-bottom));
+  border-top: 1px solid #ffffff19;
+}
+.sidebar[data-compact="true"] :is(span, .group, .jacket, .brand > svg, .sub) {
+  display: none;
+}
+.sidebar[data-compact="true"] :is(.brand, .link) {
+  justify-content: center;
+  padding: 0;
+}
+.sidebar[data-compact="true"] .brand button {
+  margin: 0;
+  transform: scaleX(-1);
+}
+.sidebar[data-compact="true"] .scroll {
+  padding: 10px 8px;
+}
+.sidebar[data-compact="true"] .link {
+  margin-block: 4px;
+}
+.drawer {
+  position: fixed;
+  inset: 0 auto 0 0;
+  height: 100dvh;
+  max-height: none;
+  width: min(275px, 86vw);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: #20383f;
+}
+.drawer::backdrop {
+  background: #0c1f2870;
+}
+.drawer .sidebar {
+  position: static;
+  width: 100%;
+  height: 100%;
+  --pad: 16px;
+}
+.drawer .link,
+.drawer .brand button,
+.drawer .sub a {
+  min-height: 44px;
+  min-width: 44px;
+  display: flex;
+  align-items: center;
+}
+.drawer .sub {
+  justify-content: start;
+  gap: 18px;
+  margin-left: 36px;
+}
+.drawer .jacket {
+  height: 138px;
+}
+.drawer .jacket strong {
+  font-size: 21px;
+}
+button.trigger {
+  display: none;
+}
+@media (max-height: 790px) {
+  .brand {
+    min-height: 53px;
+  }
+  .jacket {
+    margin-top: 10px;
+    height: 98px;
+  }
+  .group {
+    margin-top: 10px;
+  }
+  .link {
+    min-height: 35px;
+  }
+}
+@media (max-width: 1050px) {
+  .sidebar[data-compact] {
+    display: none;
+  }
+  button.trigger[aria-controls] {
+    display: grid;
+    place-items: center;
+    flex: none;
+    order: -4;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    margin: 0;
+    color: var(--color-ink);
+    border: 0;
+    background: transparent;
+  }
+}

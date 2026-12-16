@@ -1,0 +1,261 @@
+.page {
+  padding: 24px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.loading,
+.empty {
+  text-align: center;
+  padding: 48px;
+  color: var(--color-text-muted);
+}
+
+.emptyCompact {
+  padding: 18px;
+  color: var(--color-text-muted);
+  border: 1px dashed var(--color-border);
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+
+.legacyHeading {
+  margin-top: 32px;
+}
+
+.filterBar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.filterBar select {
+  padding: 6px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: var(--font-size-sm);
+}
+
+.count {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.item {
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 12px 16px;
+  background: var(--color-surface);
+}
+
+.itemHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  margin-bottom: 6px;
+}
+
+.kindBadge {
+  font-size: var(--font-size-xs);
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: var(--color-border);
+  font-weight: 500;
+}
+
+.statusBadge {
+  min-width: 74px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  text-align: center;
+  background: var(--color-border);
+}
+
+.statusBadge.succeeded {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.statusBadge.running,
+.statusBadge.queued {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.statusBadge.failed,
+.statusBadge.truncated {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.statusBadge.cancelled {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.statusBadge.interrupted {
+  background: #ffedd5;
+  color: #9a3412;
+}
+
+.statusBadge.stale {
+  background: #f3f4f6;
+  color: #4b5563;
+}
+
+.taskError {
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  color: #991b1b;
+  background: #fee2e2;
+  border-radius: 6px;
+  font-size: var(--font-size-sm);
+}
+
+.runMeta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px 16px;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-xs);
+}
+
+.kindBadge.retrieval_plan {
+  background: #dbeafe;
+  color: #1e40af;
+}
+.kindBadge.context_pack {
+  background: #e0e7ff;
+  color: #3730a3;
+}
+.kindBadge.chapter_generation {
+  background: #d1fae5;
+  color: #065f46;
+}
+.kindBadge.chapter_summary {
+  background: #fef3c7;
+  color: #92400e;
+}
+.kindBadge.volume_summary {
+  background: #ede9fe;
+  color: #6d28d9;
+}
+.kindBadge.volume_planning {
+  background: #dcefea;
+  color: #25645f;
+}
+.kindBadge.consistency_review {
+  background: #fce7f3;
+  color: #9d174d;
+}
+
+.model {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+}
+
+.time {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  margin-left: auto;
+}
+
+.preview {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.4;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.detail {
+  margin-top: 12px;
+  border-top: 1px solid var(--color-border);
+  padding-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.detailSection {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.detailHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+}
+
+.copyBtn {
+  font-size: var(--font-size-xs);
+  padding: 2px 8px;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  background: var(--color-bg);
+  color: var(--color-text-muted);
+  cursor: pointer;
+}
+
+.copyBtn:hover {
+  background: var(--color-border);
+}
+
+.codeBlock {
+  font-size: var(--font-size-xs);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  padding: 12px;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-height: 300px;
+  overflow-y: auto;
+  margin: 0;
+}
+
+.page { max-width: 1000px; padding: 0; }
+.page h1 { margin-bottom: 7px; font-size: clamp(26px, 2.5vw, 34px); }
+.page h2 { margin: 24px 0 var(--space-md); font-size: 22px; }
+.item { padding: 15px 18px; border-radius: var(--radius-md); background: rgba(255, 253, 249, 0.86); box-shadow: var(--shadow-sm); transition: border-color 160ms ease, box-shadow 160ms ease; }
+.item:hover { border-color: #d5a08d; box-shadow: var(--shadow-md); }
+.statusBadge { letter-spacing: 0.02em; }
+.kindBadge { border-radius: var(--radius-pill); }
+.detail { border-color: var(--color-border); }
+.codeBlock { border-color: var(--color-border); border-radius: var(--radius-sm); background: #fbf8f2; }
+.copyBtn { border-color: var(--color-border); border-radius: var(--radius-sm); background: #fffdf9; }
+.copyBtn:hover { color: var(--color-primary-hover); border-color: #d9ad9d; background: var(--color-primary-light); }
+
+.caption { color: var(--color-text-secondary); line-height: 1.65; }
+button.itemHeader { background: transparent; border: 0; text-align: left; color: var(--color-ink); width: 100%; padding: 0; flex-wrap: wrap; }
+button.itemHeader .model { overflow-wrap: anywhere; }
+button.itemHeader::after { content: "展开"; font-size: 12px; color: var(--color-primary-hover); }
+button.itemHeader[aria-expanded=true]::after { content: "收起"; }
+.usage, .controls { display: flex; gap: 6px 18px; align-items: center; flex-wrap: wrap; margin-block: 10px; font-size: 13px; color: var(--color-text-secondary); font-variant-numeric: tabular-nums; }
+.usage strong { color: #276c5f; }
+.warning { color: #8c431d; margin-block: 8px; font-size: 14px; }
+.controls button { padding: 6px 12px; color: var(--color-ink); }
+.statusBadge.verify { color: #844422; background: #fbe4cb; }
+.runMeta { overflow-wrap: anywhere; }
+@media (max-width: 600px) {
+  .runMeta { grid-template-columns: 1fr; }
+}
+.more { margin: 18px 0; color: var(--color-primary-hover); background: transparent; border: 0; padding: 8px; }

@@ -1,0 +1,65 @@
+{
+  "variedSample": {
+    "chapters": 12,
+    "characters": 21630,
+    "chunks": 60,
+    "cached": 0,
+    "buildMs": 8745,
+    "tokens": 19002,
+    "tokensPerChapter": 1583.5
+  },
+  "cpu": "Apple M4",
+  "os": "darwin arm64",
+  "ramGiB": 16,
+  "node": "v24.12.0",
+  "ollama": {
+    "version": "0.40.21"
+  },
+  "localModel": "qwen3-embedding:0.6b",
+  "digest": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d",
+  "sample": "M+ synthetic, repeated prose",
+  "chapters": 500,
+  "legacyFacts": 1000,
+  "confirmed": 1,
+  "passages": 2001,
+  "characters": 1000008,
+  "vectorBytes": 8200192,
+  "cached": 2000,
+  "buildMs": 341,
+  "buildTokens": 357,
+  "meanBuildTokensPerChapter": 0.714,
+  "query": "雪色高楼旁的旧约",
+  "warmup": 10,
+  "iterations": 100,
+  "fullPackMs": {
+    "p50": 18.25,
+    "p95": 19.64
+  },
+  "writerPackMs": {
+    "p50": 72.54,
+    "p95": 83.46
+  },
+  "semanticMs": {
+    "p50": 38,
+    "p95": 47
+  },
+  "authorSearchMs": {
+    "p50": 45.51,
+    "p95": 55.41
+  },
+  "queryTokens": {
+    "p50": 8,
+    "p95": 8
+  },
+  "incrementalMs": 312,
+  "incrementTokens": 356,
+  "incrementCached": 2001,
+  "rssBeforeMiB": 207.2,
+  "rssBeforeWorkerMiB": 432.5,
+  "worker5000x1024Ms": {
+    "p50": 4.3,
+    "p95": 4.51
+  },
+  "workerMatrixBytes": 20480000,
+  "nodePeakMiB": 582.4
+}

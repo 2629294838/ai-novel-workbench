@@ -1,0 +1,3432 @@
+{
+  "version": 1,
+  "synthetic": true,
+  "humanReviewed": false,
+  "window": 32000,
+  "sha256": "ef27113d628010257a44dd35614b7eab6d239abcf081608970eb3cd5e094a720",
+  "encoding": "qwen-local/raw-l2-f32/v1/chunks-1",
+  "localModel": "qwen3-embedding:0.6b",
+  "digest": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d",
+  "vectorDimension": 1024,
+  "threshold": 0.47,
+  "rrf": 60,
+  "byGroup": [
+    {
+      "group": "专名与别名",
+      "split": "tune",
+      "n": 8,
+      "answers": 8,
+      "A": 0,
+      "B": 1,
+      "C": 1,
+      "included": 1,
+      "falseB": 0,
+      "falseC": 0
+    },
+    {
+      "group": "跨卷承诺",
+      "split": "tune",
+      "n": 8,
+      "answers": 8,
+      "A": 0,
+      "B": 1,
+      "C": 1,
+      "included": 1,
+      "falseB": 0,
+      "falseC": 0
+    },
+    {
+      "group": "同义改写",
+      "split": "tune",
+      "n": 8,
+      "answers": 8,
+      "A": 0,
+      "B": 0,
+      "C": 1,
+      "included": 1,
+      "falseB": 0,
+      "falseC": 0
+    },
+    {
+      "group": "时序与返修",
+      "split": "tune",
+      "n": 8,
+      "answers": 8,
+      "A": 0,
+      "B": 1,
+      "C": 1,
+      "included": 1,
+      "falseB": 0,
+      "falseC": 0
+    },
+    {
+      "group": "知情、隔离与无答案",
+      "split": "tune",
+      "n": 8,
+      "answers": 5,
+      "A": 0,
+      "B": 1,
+      "C": 1,
+      "included": 1,
+      "falseB": 0,
+      "falseC": 0
+    },
+    {
+      "group": "合计",
+      "split": "tune",
+      "n": 40,
+      "answers": 37,
+      "A": 0,
+      "B": 0.7837837837837838,
+      "C": 1,
+      "included": 1,
+      "falseB": 0,
+      "falseC": 0
+    },
+    {
+      "group": "专名与别名",
+      "split": "holdout",
+      "n": 12,
+      "answers": 12,
+      "A": 0,
+      "B": 1,
+      "C": 1,
+      "included": 1,
+      "falseB": 0,
+      "falseC": 0
+    },
+    {
+      "group": "跨卷承诺",
+      "split": "holdout",
+      "n": 12,
+      "answers": 12,
+      "A": 0,
+      "B": 1,
+      "C": 1,
+      "included": 1,
+      "falseB": 0,
+      "falseC": 0
+    },
+    {
+      "group": "同义改写",
+      "split": "holdout",
+      "n": 12,
+      "answers": 12,
+      "A": 0,
+      "B": 0.08333333333333333,
+      "C": 1,
+      "included": 1,
+      "falseB": 0,
+      "falseC": 0
+    },
+    {
+      "group": "时序与返修",
+      "split": "holdout",
+      "n": 12,
+      "answers": 12,
+      "A": 0,
+      "B": 1,
+      "C": 1,
+      "included": 1,
+      "falseB": 0,
+      "falseC": 0
+    },
+    {
+      "group": "知情、隔离与无答案",
+      "split": "holdout",
+      "n": 12,
+      "answers": 8,
+      "A": 0,
+      "B": 1,
+      "C": 1,
+      "included": 1,
+      "falseB": 0,
+      "falseC": 1
+    },
+    {
+      "group": "合计",
+      "split": "holdout",
+      "n": 60,
+      "answers": 56,
+      "A": 0,
+      "B": 0.8035714285714286,
+      "C": 1,
+      "included": 1,
+      "falseB": 0,
+      "falseC": 1
+    }
+  ],
+  "results": [
+    {
+      "id": "B1-01",
+      "split": "tune",
+      "group": "专名与别名",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.7032408118247986
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 50,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B1-02",
+      "split": "tune",
+      "group": "专名与别名",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.03278688524590164,
+          "ranks": {
+            "entity": 1,
+            "semantic": 1
+          },
+          "similarity": 0.547911524772644
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 30,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B1-03",
+      "split": "tune",
+      "group": "专名与别名",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.777573823928833
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 35,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B1-04",
+      "split": "tune",
+      "group": "专名与别名",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.03278688524590164,
+          "ranks": {
+            "entity": 1,
+            "semantic": 1
+          },
+          "similarity": 0.5531719923019409
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 32,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B1-05",
+      "split": "tune",
+      "group": "专名与别名",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.8076420426368713
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 33,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B1-06",
+      "split": "tune",
+      "group": "专名与别名",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.03278688524590164,
+          "ranks": {
+            "entity": 1,
+            "semantic": 1
+          },
+          "similarity": 0.5728958249092102
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 41,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B1-07",
+      "split": "tune",
+      "group": "专名与别名",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.7246130704879761
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 36,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B1-08",
+      "split": "tune",
+      "group": "专名与别名",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.01639344262295082,
+          "ranks": {
+            "entity": 1
+          }
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 39,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B1-09",
+      "split": "holdout",
+      "group": "专名与别名",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.7536637783050537
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 39,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B1-10",
+      "split": "holdout",
+      "group": "专名与别名",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.01639344262295082,
+          "ranks": {
+            "entity": 1
+          }
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 45,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B1-11",
+      "split": "holdout",
+      "group": "专名与别名",
+      "answer": true,
+      "top10": [
+        "e1",
+        "other"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.6856298446655273
+        },
+        {
+          "id": "other",
+          "score": 0.016129032258064516,
+          "ranks": {
+            "semantic": 2
+          },
+          "similarity": 0.4853150248527527
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 38,
+      "hit": true,
+      "included": [
+        "e1",
+        "other"
+      ],
+      "excluded": [
+        "事件尚未发生"
+      ],
+      "tokens": 179
+    },
+    {
+      "id": "B1-12",
+      "split": "holdout",
+      "group": "专名与别名",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.03278688524590164,
+          "ranks": {
+            "entity": 1,
+            "semantic": 1
+          },
+          "similarity": 0.6063026785850525
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 40,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B1-13",
+      "split": "holdout",
+      "group": "专名与别名",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.7602754235267639
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 45,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B1-14",
+      "split": "holdout",
+      "group": "专名与别名",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.03278688524590164,
+          "ranks": {
+            "entity": 1,
+            "semantic": 1
+          },
+          "similarity": 0.5228771567344666
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 29,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B1-15",
+      "split": "holdout",
+      "group": "专名与别名",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.7156974673271179
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 40,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B1-16",
+      "split": "holdout",
+      "group": "专名与别名",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.01639344262295082,
+          "ranks": {
+            "entity": 1
+          }
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 34,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B1-17",
+      "split": "holdout",
+      "group": "专名与别名",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.6616515517234802
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 36,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B1-18",
+      "split": "holdout",
+      "group": "专名与别名",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.01639344262295082,
+          "ranks": {
+            "entity": 1
+          }
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 44,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B1-19",
+      "split": "holdout",
+      "group": "专名与别名",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.6707040667533875
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 29,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B1-20",
+      "split": "holdout",
+      "group": "专名与别名",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.03278688524590164,
+          "ranks": {
+            "entity": 1,
+            "semantic": 1
+          },
+          "similarity": 0.5410289168357849
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 30,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B2-01",
+      "split": "tune",
+      "group": "跨卷承诺",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.7239102125167847
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 39,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 151
+    },
+    {
+      "id": "B2-02",
+      "split": "tune",
+      "group": "跨卷承诺",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.7040678858757019
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 43,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 151
+    },
+    {
+      "id": "B2-03",
+      "split": "tune",
+      "group": "跨卷承诺",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.7388387322425842
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 32,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 151
+    },
+    {
+      "id": "B2-04",
+      "split": "tune",
+      "group": "跨卷承诺",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.7431383728981018
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 35,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 151
+    },
+    {
+      "id": "B2-05",
+      "split": "tune",
+      "group": "跨卷承诺",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.7361212968826294
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 40,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 151
+    },
+    {
+      "id": "B2-06",
+      "split": "tune",
+      "group": "跨卷承诺",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.7555286884307861
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 49,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 154
+    },
+    {
+      "id": "B2-07",
+      "split": "tune",
+      "group": "跨卷承诺",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.7653275728225708
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 39,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 151
+    },
+    {
+      "id": "B2-08",
+      "split": "tune",
+      "group": "跨卷承诺",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.7152571678161621
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 41,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 151
+    },
+    {
+      "id": "B2-09",
+      "split": "holdout",
+      "group": "跨卷承诺",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.7009009718894958
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 38,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 151
+    },
+    {
+      "id": "B2-10",
+      "split": "holdout",
+      "group": "跨卷承诺",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.7373159527778625
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 35,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 151
+    },
+    {
+      "id": "B2-11",
+      "split": "holdout",
+      "group": "跨卷承诺",
+      "answer": true,
+      "top10": [
+        "e1",
+        "other"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.7030301094055176
+        },
+        {
+          "id": "other",
+          "score": 0.016129032258064516,
+          "ranks": {
+            "semantic": 2
+          },
+          "similarity": 0.49685367941856384
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 39,
+      "hit": true,
+      "included": [
+        "e1",
+        "other"
+      ],
+      "excluded": [
+        "事件尚未发生"
+      ],
+      "tokens": 186
+    },
+    {
+      "id": "B2-12",
+      "split": "holdout",
+      "group": "跨卷承诺",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.720971405506134
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 39,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 151
+    },
+    {
+      "id": "B2-13",
+      "split": "holdout",
+      "group": "跨卷承诺",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.7526865005493164
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 42,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 154
+    },
+    {
+      "id": "B2-14",
+      "split": "holdout",
+      "group": "跨卷承诺",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.7669418454170227
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 29,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 151
+    },
+    {
+      "id": "B2-15",
+      "split": "holdout",
+      "group": "跨卷承诺",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.6076565384864807
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 32,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 151
+    },
+    {
+      "id": "B2-16",
+      "split": "holdout",
+      "group": "跨卷承诺",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.7747740745544434
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 34,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 151
+    },
+    {
+      "id": "B2-17",
+      "split": "holdout",
+      "group": "跨卷承诺",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.7330182790756226
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 35,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 151
+    },
+    {
+      "id": "B2-18",
+      "split": "holdout",
+      "group": "跨卷承诺",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.7438344955444336
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 43,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 154
+    },
+    {
+      "id": "B2-19",
+      "split": "holdout",
+      "group": "跨卷承诺",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.7157566547393799
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 37,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 154
+    },
+    {
+      "id": "B2-20",
+      "split": "holdout",
+      "group": "跨卷承诺",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.76719069480896
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 43,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 154
+    },
+    {
+      "id": "B3-01",
+      "split": "tune",
+      "group": "同义改写",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.01639344262295082,
+          "ranks": {
+            "semantic": 1
+          },
+          "similarity": 0.625291109085083
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 38,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 141
+    },
+    {
+      "id": "B3-02",
+      "split": "tune",
+      "group": "同义改写",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.01639344262295082,
+          "ranks": {
+            "semantic": 1
+          },
+          "similarity": 0.6000300645828247
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 43,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 141
+    },
+    {
+      "id": "B3-03",
+      "split": "tune",
+      "group": "同义改写",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.01639344262295082,
+          "ranks": {
+            "semantic": 1
+          },
+          "similarity": 0.6710443496704102
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 47,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 141
+    },
+    {
+      "id": "B3-04",
+      "split": "tune",
+      "group": "同义改写",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.01639344262295082,
+          "ranks": {
+            "semantic": 1
+          },
+          "similarity": 0.6154701113700867
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 31,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 141
+    },
+    {
+      "id": "B3-05",
+      "split": "tune",
+      "group": "同义改写",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.01639344262295082,
+          "ranks": {
+            "semantic": 1
+          },
+          "similarity": 0.6687487363815308
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 33,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 141
+    },
+    {
+      "id": "B3-06",
+      "split": "tune",
+      "group": "同义改写",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.01639344262295082,
+          "ranks": {
+            "semantic": 1
+          },
+          "similarity": 0.601404070854187
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 37,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 141
+    },
+    {
+      "id": "B3-07",
+      "split": "tune",
+      "group": "同义改写",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.01639344262295082,
+          "ranks": {
+            "semantic": 1
+          },
+          "similarity": 0.6142916083335876
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 44,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 141
+    },
+    {
+      "id": "B3-08",
+      "split": "tune",
+      "group": "同义改写",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.01639344262295082,
+          "ranks": {
+            "semantic": 1
+          },
+          "similarity": 0.5370861887931824
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 24,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 141
+    },
+    {
+      "id": "B3-09",
+      "split": "holdout",
+      "group": "同义改写",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.01639344262295082,
+          "ranks": {
+            "semantic": 1
+          },
+          "similarity": 0.6047763824462891
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 22,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 141
+    },
+    {
+      "id": "B3-10",
+      "split": "holdout",
+      "group": "同义改写",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.01639344262295082,
+          "ranks": {
+            "semantic": 1
+          },
+          "similarity": 0.5673320889472961
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 21,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 141
+    },
+    {
+      "id": "B3-11",
+      "split": "holdout",
+      "group": "同义改写",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.01639344262295082,
+          "ranks": {
+            "semantic": 1
+          },
+          "similarity": 0.6646570563316345
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 24,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 141
+    },
+    {
+      "id": "B3-12",
+      "split": "holdout",
+      "group": "同义改写",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.03278688524590164,
+          "ranks": {
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.6721862554550171
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 43,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 141
+    },
+    {
+      "id": "B3-13",
+      "split": "holdout",
+      "group": "同义改写",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.01639344262295082,
+          "ranks": {
+            "semantic": 1
+          },
+          "similarity": 0.6041985154151917
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 32,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 141
+    },
+    {
+      "id": "B3-14",
+      "split": "holdout",
+      "group": "同义改写",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.01639344262295082,
+          "ranks": {
+            "semantic": 1
+          },
+          "similarity": 0.7003419399261475
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 36,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 141
+    },
+    {
+      "id": "B3-15",
+      "split": "holdout",
+      "group": "同义改写",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.01639344262295082,
+          "ranks": {
+            "semantic": 1
+          },
+          "similarity": 0.5606744289398193
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 40,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 141
+    },
+    {
+      "id": "B3-16",
+      "split": "holdout",
+      "group": "同义改写",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.01639344262295082,
+          "ranks": {
+            "semantic": 1
+          },
+          "similarity": 0.6596640944480896
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 39,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 141
+    },
+    {
+      "id": "B3-17",
+      "split": "holdout",
+      "group": "同义改写",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.01639344262295082,
+          "ranks": {
+            "semantic": 1
+          },
+          "similarity": 0.6622578501701355
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 41,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 141
+    },
+    {
+      "id": "B3-18",
+      "split": "holdout",
+      "group": "同义改写",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.01639344262295082,
+          "ranks": {
+            "semantic": 1
+          },
+          "similarity": 0.6661391258239746
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 37,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 141
+    },
+    {
+      "id": "B3-19",
+      "split": "holdout",
+      "group": "同义改写",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.01639344262295082,
+          "ranks": {
+            "semantic": 1
+          },
+          "similarity": 0.5417397022247314
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 34,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 141
+    },
+    {
+      "id": "B3-20",
+      "split": "holdout",
+      "group": "同义改写",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.01639344262295082,
+          "ranks": {
+            "semantic": 1
+          },
+          "similarity": 0.5883185267448425
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 30,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 141
+    },
+    {
+      "id": "B4-01",
+      "split": "tune",
+      "group": "时序与返修",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.834300696849823
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 36,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B4-02",
+      "split": "tune",
+      "group": "时序与返修",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.8293337821960449
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 34,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "来源或时间锚点待核验",
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B4-03",
+      "split": "tune",
+      "group": "时序与返修",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.8730368614196777
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 45,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B4-04",
+      "split": "tune",
+      "group": "时序与返修",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.7360394597053528
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 30,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "来源或时间锚点待核验",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B4-05",
+      "split": "tune",
+      "group": "时序与返修",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.8295101523399353
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 33,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B4-06",
+      "split": "tune",
+      "group": "时序与返修",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.8219496011734009
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 39,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "来源或时间锚点待核验",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B4-07",
+      "split": "tune",
+      "group": "时序与返修",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.7960789203643799
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 47,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B4-08",
+      "split": "tune",
+      "group": "时序与返修",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.7667869329452515
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 35,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "来源或时间锚点待核验",
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B4-09",
+      "split": "holdout",
+      "group": "时序与返修",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.8134952783584595
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 34,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B4-10",
+      "split": "holdout",
+      "group": "时序与返修",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.7527657151222229
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 37,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "来源或时间锚点待核验",
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B4-11",
+      "split": "holdout",
+      "group": "时序与返修",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.7475466728210449
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 49,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B4-12",
+      "split": "holdout",
+      "group": "时序与返修",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.8038895726203918
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 30,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "来源或时间锚点待核验",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B4-13",
+      "split": "holdout",
+      "group": "时序与返修",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.840591549873352
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 35,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B4-14",
+      "split": "holdout",
+      "group": "时序与返修",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.8384021520614624
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 42,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "来源或时间锚点待核验",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B4-15",
+      "split": "holdout",
+      "group": "时序与返修",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.6433372497558594
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 35,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B4-16",
+      "split": "holdout",
+      "group": "时序与返修",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.7475327253341675
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 38,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "来源或时间锚点待核验",
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B4-17",
+      "split": "holdout",
+      "group": "时序与返修",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.8624443411827087
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 35,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B4-18",
+      "split": "holdout",
+      "group": "时序与返修",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.7114562392234802
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 35,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "来源或时间锚点待核验",
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B4-19",
+      "split": "holdout",
+      "group": "时序与返修",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.8175638914108276
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 34,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B4-20",
+      "split": "holdout",
+      "group": "时序与返修",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.8002294898033142
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 34,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "来源或时间锚点待核验",
+        "与本场无直接关联"
+      ],
+      "tokens": 144
+    },
+    {
+      "id": "B5-01",
+      "split": "tune",
+      "group": "知情、隔离与无答案",
+      "answer": false,
+      "top10": [],
+      "legacyA": [],
+      "evidence": [],
+      "elapsedMs": 42,
+      "hit": false,
+      "included": [],
+      "excluded": [
+        "视角人物尚未知情或身份不明确",
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 103
+    },
+    {
+      "id": "B5-02",
+      "split": "tune",
+      "group": "知情、隔离与无答案",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.6265318989753723
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 43,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 146
+    },
+    {
+      "id": "B5-03",
+      "split": "tune",
+      "group": "知情、隔离与无答案",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.6384855508804321
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 43,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 146
+    },
+    {
+      "id": "B5-04",
+      "split": "tune",
+      "group": "知情、隔离与无答案",
+      "answer": false,
+      "top10": [],
+      "legacyA": [],
+      "evidence": [],
+      "elapsedMs": 38,
+      "hit": false,
+      "included": [],
+      "excluded": [
+        "事件尚未发生",
+        "视角人物尚未知情或身份不明确",
+        "与本场无直接关联"
+      ],
+      "tokens": 103
+    },
+    {
+      "id": "B5-05",
+      "split": "tune",
+      "group": "知情、隔离与无答案",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.5652060508728027
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 36,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 146
+    },
+    {
+      "id": "B5-06",
+      "split": "tune",
+      "group": "知情、隔离与无答案",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.6506080031394958
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 45,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 146
+    },
+    {
+      "id": "B5-07",
+      "split": "tune",
+      "group": "知情、隔离与无答案",
+      "answer": false,
+      "top10": [],
+      "legacyA": [],
+      "evidence": [],
+      "elapsedMs": 43,
+      "hit": false,
+      "included": [],
+      "excluded": [
+        "事件尚未发生",
+        "视角人物尚未知情或身份不明确",
+        "与本场无直接关联"
+      ],
+      "tokens": 103
+    },
+    {
+      "id": "B5-08",
+      "split": "tune",
+      "group": "知情、隔离与无答案",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.5816267728805542
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 46,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 146
+    },
+    {
+      "id": "B5-09",
+      "split": "holdout",
+      "group": "知情、隔离与无答案",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.6413693428039551
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 45,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 146
+    },
+    {
+      "id": "B5-10",
+      "split": "holdout",
+      "group": "知情、隔离与无答案",
+      "answer": false,
+      "top10": [],
+      "legacyA": [],
+      "evidence": [],
+      "elapsedMs": 46,
+      "hit": false,
+      "included": [],
+      "excluded": [
+        "视角人物尚未知情或身份不明确",
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 103
+    },
+    {
+      "id": "B5-11",
+      "split": "holdout",
+      "group": "知情、隔离与无答案",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.6236860752105713
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 39,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 146
+    },
+    {
+      "id": "B5-12",
+      "split": "holdout",
+      "group": "知情、隔离与无答案",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.6157287359237671
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 38,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 146
+    },
+    {
+      "id": "B5-13",
+      "split": "holdout",
+      "group": "知情、隔离与无答案",
+      "answer": false,
+      "top10": [],
+      "legacyA": [],
+      "evidence": [],
+      "elapsedMs": 40,
+      "hit": false,
+      "included": [],
+      "excluded": [
+        "视角人物尚未知情或身份不明确",
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 103
+    },
+    {
+      "id": "B5-14",
+      "split": "holdout",
+      "group": "知情、隔离与无答案",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.6146618127822876
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 43,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 146
+    },
+    {
+      "id": "B5-15",
+      "split": "holdout",
+      "group": "知情、隔离与无答案",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.5583983063697815
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 41,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 146
+    },
+    {
+      "id": "B5-16",
+      "split": "holdout",
+      "group": "知情、隔离与无答案",
+      "answer": false,
+      "top10": [
+        "other"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "other",
+          "score": 0.01639344262295082,
+          "ranks": {
+            "semantic": 1
+          },
+          "similarity": 0.4709068238735199
+        }
+      ],
+      "elapsedMs": 39,
+      "hit": false,
+      "included": [
+        "other"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "视角人物尚未知情或身份不明确"
+      ],
+      "tokens": 138
+    },
+    {
+      "id": "B5-17",
+      "split": "holdout",
+      "group": "知情、隔离与无答案",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.5982345342636108
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 40,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 146
+    },
+    {
+      "id": "B5-18",
+      "split": "holdout",
+      "group": "知情、隔离与无答案",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.5179044008255005
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 35,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 146
+    },
+    {
+      "id": "B5-19",
+      "split": "holdout",
+      "group": "知情、隔离与无答案",
+      "answer": false,
+      "top10": [],
+      "legacyA": [],
+      "evidence": [],
+      "elapsedMs": 37,
+      "hit": false,
+      "included": [],
+      "excluded": [
+        "事件尚未发生",
+        "视角人物尚未知情或身份不明确",
+        "与本场无直接关联"
+      ],
+      "tokens": 103
+    },
+    {
+      "id": "B5-20",
+      "split": "holdout",
+      "group": "知情、隔离与无答案",
+      "answer": true,
+      "top10": [
+        "e1"
+      ],
+      "legacyA": [],
+      "evidence": [
+        {
+          "id": "e1",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "entity": 1,
+            "text": 1,
+            "semantic": 1
+          },
+          "similarity": 0.5631608963012695
+        }
+      ],
+      "recall": 1,
+      "packed": 1,
+      "elapsedMs": 47,
+      "hit": true,
+      "included": [
+        "e1"
+      ],
+      "excluded": [
+        "事件尚未发生",
+        "与本场无直接关联"
+      ],
+      "tokens": 146
+    }
+  ]
+}

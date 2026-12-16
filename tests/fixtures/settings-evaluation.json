@@ -1,0 +1,2833 @@
+{
+  "node": "v24.12.0",
+  "model": "qwen3-embedding:0.6b",
+  "threshold": 0.47,
+  "cpu": "Apple M4",
+  "ramGiB": 16,
+  "metrics": [
+    {
+      "chapters": 0,
+      "sources": 207,
+      "chunks": 802,
+      "characters": 22659,
+      "fullIndexMs": 28,
+      "vectorIndexMs": 17304,
+      "buildTokens": 20927,
+      "buildCached": 0,
+      "incrementMs": 89,
+      "incrementTokens": 8,
+      "warmups": 10,
+      "iterations": 100,
+      "window": 32000,
+      "fullPackMs": {
+        "p50": 8.66,
+        "p95": 9.81
+      },
+      "hybridPackMs": {
+        "p50": 52.87,
+        "p95": 66.88
+      },
+      "semanticMs": {
+        "p50": 37,
+        "p95": 48
+      },
+      "queryTokens": {
+        "p50": 8,
+        "p95": 8
+      },
+      "packTokens": {
+        "p50": 639,
+        "p95": 639
+      },
+      "rssBeforeMiB": 477.5,
+      "rssAfterMiB": 432.9,
+      "peakMiB": 923.2
+    },
+    {
+      "chapters": 500,
+      "sources": 207,
+      "chunks": 802,
+      "characters": 22659,
+      "fullIndexMs": 29,
+      "vectorIndexMs": 18519,
+      "buildTokens": 23136,
+      "buildCached": 2490,
+      "incrementMs": 240,
+      "incrementTokens": 8,
+      "warmups": 10,
+      "iterations": 100,
+      "window": 32000,
+      "fullPackMs": {
+        "p50": 22.37,
+        "p95": 23.47
+      },
+      "hybridPackMs": {
+        "p50": 79.33,
+        "p95": 90.45
+      },
+      "semanticMs": {
+        "p50": 36,
+        "p95": 47
+      },
+      "queryTokens": {
+        "p50": 8,
+        "p95": 8
+      },
+      "packTokens": {
+        "p50": 639,
+        "p95": 639
+      },
+      "rssBeforeMiB": 425.8,
+      "rssAfterMiB": 521.2,
+      "peakMiB": 923.2
+    }
+  ],
+  "digest": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d",
+  "rows": [
+    {
+      "id": "D1-1",
+      "group": "开篇设定",
+      "split": "dev",
+      "retrieval": "full",
+      "query": "翠绿的竹海听雨",
+      "expected": [
+        "竹林里细雨落在翠叶上"
+      ],
+      "required": [
+        "叙述使用短句D1-1"
+      ],
+      "recalled": [],
+      "used": [],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 131
+    },
+    {
+      "id": "D1-1",
+      "group": "开篇设定",
+      "split": "dev",
+      "retrieval": "hybrid",
+      "query": "翠绿的竹海听雨",
+      "expected": [
+        "竹林里细雨落在翠叶上"
+      ],
+      "required": [
+        "叙述使用短句D1-1"
+      ],
+      "recalled": [
+        "竹林里细雨落在翠叶上"
+      ],
+      "used": [
+        "竹林里细雨落在翠叶上"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 159
+    },
+    {
+      "id": "D1-2",
+      "group": "开篇设定",
+      "split": "dev",
+      "retrieval": "full",
+      "query": "弹奏七弦乐器的屋子",
+      "expected": [
+        "琴室只有一架断弦的古琴"
+      ],
+      "required": [
+        "叙述使用短句D1-2"
+      ],
+      "recalled": [],
+      "used": [],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 131
+    },
+    {
+      "id": "D1-2",
+      "group": "开篇设定",
+      "split": "dev",
+      "retrieval": "hybrid",
+      "query": "弹奏七弦乐器的屋子",
+      "expected": [
+        "琴室只有一架断弦的古琴"
+      ],
+      "required": [
+        "叙述使用短句D1-2"
+      ],
+      "recalled": [
+        "琴室只有一架断弦的古琴"
+      ],
+      "used": [
+        "琴室只有一架断弦的古琴"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 161
+    },
+    {
+      "id": "D1-3",
+      "group": "开篇设定",
+      "split": "dev",
+      "retrieval": "full",
+      "query": "去店里买驱寒草药",
+      "expected": [
+        "药铺卖治风寒的汤剂"
+      ],
+      "required": [
+        "叙述使用短句D1-3"
+      ],
+      "recalled": [],
+      "used": [],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 131
+    },
+    {
+      "id": "D1-3",
+      "group": "开篇设定",
+      "split": "dev",
+      "retrieval": "hybrid",
+      "query": "去店里买驱寒草药",
+      "expected": [
+        "药铺卖治风寒的汤剂"
+      ],
+      "required": [
+        "叙述使用短句D1-3"
+      ],
+      "recalled": [
+        "药铺卖治风寒的汤剂"
+      ],
+      "used": [
+        "药铺卖治风寒的汤剂"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 158
+    },
+    {
+      "id": "D1-4",
+      "group": "开篇设定",
+      "split": "dev",
+      "retrieval": "full",
+      "query": "春日去山坡采嫩叶",
+      "expected": [
+        "茶山盛产春季新茶"
+      ],
+      "required": [
+        "叙述使用短句D1-4"
+      ],
+      "recalled": [],
+      "used": [],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 131
+    },
+    {
+      "id": "D1-4",
+      "group": "开篇设定",
+      "split": "dev",
+      "retrieval": "hybrid",
+      "query": "春日去山坡采嫩叶",
+      "expected": [
+        "茶山盛产春季新茶"
+      ],
+      "required": [
+        "叙述使用短句D1-4"
+      ],
+      "recalled": [],
+      "used": [],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 131
+    },
+    {
+      "id": "D1-5",
+      "group": "开篇设定",
+      "split": "holdout",
+      "retrieval": "full",
+      "query": "从地下汲取咸水",
+      "expected": [
+        "盐井的卤水可以煮盐"
+      ],
+      "required": [
+        "叙述使用短句D1-5"
+      ],
+      "recalled": [],
+      "used": [],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 131
+    },
+    {
+      "id": "D1-5",
+      "group": "开篇设定",
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "query": "从地下汲取咸水",
+      "expected": [
+        "盐井的卤水可以煮盐"
+      ],
+      "required": [
+        "叙述使用短句D1-5"
+      ],
+      "recalled": [
+        "盐井的卤水可以煮盐"
+      ],
+      "used": [
+        "盐井的卤水可以煮盐"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 158
+    },
+    {
+      "id": "D1-6",
+      "group": "开篇设定",
+      "split": "holdout",
+      "retrieval": "full",
+      "query": "官差更换坐骑的地方",
+      "expected": [
+        "驿馆可供官差换马借宿"
+      ],
+      "required": [
+        "叙述使用短句D1-6"
+      ],
+      "recalled": [
+        "驿馆可供官差换马借宿"
+      ],
+      "used": [
+        "驿馆可供官差换马借宿"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 159
+    },
+    {
+      "id": "D1-6",
+      "group": "开篇设定",
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "query": "官差更换坐骑的地方",
+      "expected": [
+        "驿馆可供官差换马借宿"
+      ],
+      "required": [
+        "叙述使用短句D1-6"
+      ],
+      "recalled": [
+        "驿馆可供官差换马借宿"
+      ],
+      "used": [
+        "驿馆可供官差换马借宿"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 159
+    },
+    {
+      "id": "D1-7",
+      "group": "开篇设定",
+      "split": "holdout",
+      "retrieval": "full",
+      "query": "夜海中指引方向的高塔",
+      "expected": [
+        "灯楼夜间用火光为船只导航"
+      ],
+      "required": [
+        "叙述使用短句D1-7"
+      ],
+      "recalled": [],
+      "used": [],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 131
+    },
+    {
+      "id": "D1-7",
+      "group": "开篇设定",
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "query": "夜海中指引方向的高塔",
+      "expected": [
+        "灯楼夜间用火光为船只导航"
+      ],
+      "required": [
+        "叙述使用短句D1-7"
+      ],
+      "recalled": [
+        "灯楼夜间用火光为船只导航"
+      ],
+      "used": [
+        "灯楼夜间用火光为船只导航",
+        "鹤在檐边停留"
+      ],
+      "falsePositives": [
+        "鹤在檐边停留"
+      ],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 184
+    },
+    {
+      "id": "D1-8",
+      "group": "开篇设定",
+      "split": "holdout",
+      "retrieval": "full",
+      "query": "用彩线在布上做出花纹",
+      "expected": [
+        "绣坊的姑娘用丝线绣花"
+      ],
+      "required": [
+        "叙述使用短句D1-8"
+      ],
+      "recalled": [],
+      "used": [],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 131
+    },
+    {
+      "id": "D1-8",
+      "group": "开篇设定",
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "query": "用彩线在布上做出花纹",
+      "expected": [
+        "绣坊的姑娘用丝线绣花"
+      ],
+      "required": [
+        "叙述使用短句D1-8"
+      ],
+      "recalled": [
+        "绣坊的姑娘用丝线绣花"
+      ],
+      "used": [
+        "绣坊的姑娘用丝线绣花",
+        "裁缝今日休息"
+      ],
+      "falsePositives": [
+        "裁缝今日休息"
+      ],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 181
+    },
+    {
+      "id": "D1-9",
+      "group": "开篇设定",
+      "split": "holdout",
+      "retrieval": "full",
+      "query": "保存古代文献的高阁",
+      "expected": [
+        "书楼专门收藏古代典籍"
+      ],
+      "required": [
+        "叙述使用短句D1-9"
+      ],
+      "recalled": [
+        "书楼专门收藏古代典籍"
+      ],
+      "used": [
+        "书楼专门收藏古代典籍"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 159
+    },
+    {
+      "id": "D1-9",
+      "group": "开篇设定",
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "query": "保存古代文献的高阁",
+      "expected": [
+        "书楼专门收藏古代典籍"
+      ],
+      "required": [
+        "叙述使用短句D1-9"
+      ],
+      "recalled": [
+        "书楼专门收藏古代典籍"
+      ],
+      "used": [
+        "书楼专门收藏古代典籍",
+        "鹤在檐边停留",
+        "客人留下一枚印章",
+        "翠玉佩上刻有篆字",
+        "老宅门口有棵榕树"
+      ],
+      "falsePositives": [
+        "鹤在檐边停留",
+        "客人留下一枚印章",
+        "翠玉佩上刻有篆字",
+        "老宅门口有棵榕树"
+      ],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 256
+    },
+    {
+      "id": "D1-10",
+      "group": "开篇设定",
+      "split": "holdout",
+      "retrieval": "full",
+      "query": "整年白雪皑皑的山间低地",
+      "expected": [
+        "雪谷终年覆盖深厚的积雪"
+      ],
+      "required": [
+        "叙述使用短句D1-10"
+      ],
+      "recalled": [],
+      "used": [],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 131
+    },
+    {
+      "id": "D1-10",
+      "group": "开篇设定",
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "query": "整年白雪皑皑的山间低地",
+      "expected": [
+        "雪谷终年覆盖深厚的积雪"
+      ],
+      "required": [
+        "叙述使用短句D1-10"
+      ],
+      "recalled": [
+        "雪谷终年覆盖深厚的积雪"
+      ],
+      "used": [
+        "雪谷终年覆盖深厚的积雪"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 161
+    },
+    {
+      "id": "D2-1",
+      "group": "人物与地点",
+      "split": "dev",
+      "retrieval": "full",
+      "query": "知夏抵达竹林",
+      "expected": [
+        "竹林里细雨落在翠叶上",
+        "知夏一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D2-1"
+      ],
+      "recalled": [
+        "竹林里细雨落在翠叶上",
+        "知夏一向谨慎"
+      ],
+      "used": [
+        "知夏一向谨慎",
+        "竹林里细雨落在翠叶上"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 181
+    },
+    {
+      "id": "D2-1",
+      "group": "人物与地点",
+      "split": "dev",
+      "retrieval": "hybrid",
+      "query": "知夏抵达竹林",
+      "expected": [
+        "竹林里细雨落在翠叶上",
+        "知夏一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D2-1"
+      ],
+      "recalled": [
+        "竹林里细雨落在翠叶上",
+        "知夏一向谨慎"
+      ],
+      "used": [
+        "知夏一向谨慎",
+        "竹林里细雨落在翠叶上"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 181
+    },
+    {
+      "id": "D2-2",
+      "group": "人物与地点",
+      "split": "dev",
+      "retrieval": "full",
+      "query": "青衣抵达琴室",
+      "expected": [
+        "琴室只有一架断弦的古琴",
+        "青衣一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D2-2"
+      ],
+      "recalled": [
+        "琴室只有一架断弦的古琴",
+        "青衣一向谨慎"
+      ],
+      "used": [
+        "青衣一向谨慎",
+        "琴室只有一架断弦的古琴"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 183
+    },
+    {
+      "id": "D2-2",
+      "group": "人物与地点",
+      "split": "dev",
+      "retrieval": "hybrid",
+      "query": "青衣抵达琴室",
+      "expected": [
+        "琴室只有一架断弦的古琴",
+        "青衣一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D2-2"
+      ],
+      "recalled": [
+        "琴室只有一架断弦的古琴",
+        "青衣一向谨慎"
+      ],
+      "used": [
+        "青衣一向谨慎",
+        "琴室只有一架断弦的古琴"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 183
+    },
+    {
+      "id": "D2-3",
+      "group": "人物与地点",
+      "split": "dev",
+      "retrieval": "full",
+      "query": "姜临抵达药铺",
+      "expected": [
+        "药铺卖治风寒的汤剂",
+        "姜临一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D2-3"
+      ],
+      "recalled": [
+        "药铺卖治风寒的汤剂",
+        "姜临一向谨慎"
+      ],
+      "used": [
+        "姜临一向谨慎",
+        "药铺卖治风寒的汤剂"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 180
+    },
+    {
+      "id": "D2-3",
+      "group": "人物与地点",
+      "split": "dev",
+      "retrieval": "hybrid",
+      "query": "姜临抵达药铺",
+      "expected": [
+        "药铺卖治风寒的汤剂",
+        "姜临一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D2-3"
+      ],
+      "recalled": [
+        "药铺卖治风寒的汤剂",
+        "姜临一向谨慎"
+      ],
+      "used": [
+        "姜临一向谨慎",
+        "药铺卖治风寒的汤剂"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 180
+    },
+    {
+      "id": "D2-4",
+      "group": "人物与地点",
+      "split": "dev",
+      "retrieval": "full",
+      "query": "陆蘅抵达茶山",
+      "expected": [
+        "茶山盛产春季新茶",
+        "陆蘅一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D2-4"
+      ],
+      "recalled": [
+        "茶山盛产春季新茶",
+        "陆蘅一向谨慎"
+      ],
+      "used": [
+        "陆蘅一向谨慎",
+        "茶山盛产春季新茶"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 178
+    },
+    {
+      "id": "D2-4",
+      "group": "人物与地点",
+      "split": "dev",
+      "retrieval": "hybrid",
+      "query": "陆蘅抵达茶山",
+      "expected": [
+        "茶山盛产春季新茶",
+        "陆蘅一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D2-4"
+      ],
+      "recalled": [
+        "茶山盛产春季新茶",
+        "陆蘅一向谨慎"
+      ],
+      "used": [
+        "陆蘅一向谨慎",
+        "茶山盛产春季新茶"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 178
+    },
+    {
+      "id": "D2-5",
+      "group": "人物与地点",
+      "split": "holdout",
+      "retrieval": "full",
+      "query": "秦芷抵达盐井",
+      "expected": [
+        "盐井的卤水可以煮盐",
+        "秦芷一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D2-5"
+      ],
+      "recalled": [
+        "盐井的卤水可以煮盐",
+        "秦芷一向谨慎"
+      ],
+      "used": [
+        "秦芷一向谨慎",
+        "盐井的卤水可以煮盐"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 180
+    },
+    {
+      "id": "D2-5",
+      "group": "人物与地点",
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "query": "秦芷抵达盐井",
+      "expected": [
+        "盐井的卤水可以煮盐",
+        "秦芷一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D2-5"
+      ],
+      "recalled": [
+        "盐井的卤水可以煮盐",
+        "秦芷一向谨慎"
+      ],
+      "used": [
+        "秦芷一向谨慎",
+        "盐井的卤水可以煮盐"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 180
+    },
+    {
+      "id": "D2-6",
+      "group": "人物与地点",
+      "split": "holdout",
+      "retrieval": "full",
+      "query": "温砚抵达驿馆",
+      "expected": [
+        "驿馆可供官差换马借宿",
+        "温砚一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D2-6"
+      ],
+      "recalled": [
+        "驿馆可供官差换马借宿",
+        "温砚一向谨慎"
+      ],
+      "used": [
+        "温砚一向谨慎",
+        "驿馆可供官差换马借宿"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 181
+    },
+    {
+      "id": "D2-6",
+      "group": "人物与地点",
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "query": "温砚抵达驿馆",
+      "expected": [
+        "驿馆可供官差换马借宿",
+        "温砚一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D2-6"
+      ],
+      "recalled": [
+        "驿馆可供官差换马借宿",
+        "温砚一向谨慎"
+      ],
+      "used": [
+        "温砚一向谨慎",
+        "驿馆可供官差换马借宿"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 181
+    },
+    {
+      "id": "D2-7",
+      "group": "人物与地点",
+      "split": "holdout",
+      "retrieval": "full",
+      "query": "石澜抵达灯楼",
+      "expected": [
+        "灯楼夜间用火光为船只导航",
+        "石澜一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D2-7"
+      ],
+      "recalled": [
+        "灯楼夜间用火光为船只导航",
+        "石澜一向谨慎"
+      ],
+      "used": [
+        "石澜一向谨慎",
+        "灯楼夜间用火光为船只导航"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 184
+    },
+    {
+      "id": "D2-7",
+      "group": "人物与地点",
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "query": "石澜抵达灯楼",
+      "expected": [
+        "灯楼夜间用火光为船只导航",
+        "石澜一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D2-7"
+      ],
+      "recalled": [
+        "灯楼夜间用火光为船只导航",
+        "石澜一向谨慎"
+      ],
+      "used": [
+        "石澜一向谨慎",
+        "灯楼夜间用火光为船只导航"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 184
+    },
+    {
+      "id": "D2-8",
+      "group": "人物与地点",
+      "split": "holdout",
+      "retrieval": "full",
+      "query": "林音抵达绣坊",
+      "expected": [
+        "绣坊的姑娘用丝线绣花",
+        "林音一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D2-8"
+      ],
+      "recalled": [
+        "绣坊的姑娘用丝线绣花",
+        "林音一向谨慎"
+      ],
+      "used": [
+        "林音一向谨慎",
+        "绣坊的姑娘用丝线绣花"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 181
+    },
+    {
+      "id": "D2-8",
+      "group": "人物与地点",
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "query": "林音抵达绣坊",
+      "expected": [
+        "绣坊的姑娘用丝线绣花",
+        "林音一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D2-8"
+      ],
+      "recalled": [
+        "绣坊的姑娘用丝线绣花",
+        "林音一向谨慎"
+      ],
+      "used": [
+        "林音一向谨慎",
+        "绣坊的姑娘用丝线绣花",
+        "柳絮落在枕边"
+      ],
+      "falsePositives": [
+        "柳絮落在枕边"
+      ],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 203
+    },
+    {
+      "id": "D2-9",
+      "group": "人物与地点",
+      "split": "holdout",
+      "retrieval": "full",
+      "query": "叶沅抵达书楼",
+      "expected": [
+        "书楼专门收藏古代典籍",
+        "叶沅一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D2-9"
+      ],
+      "recalled": [
+        "书楼专门收藏古代典籍",
+        "叶沅一向谨慎"
+      ],
+      "used": [
+        "叶沅一向谨慎",
+        "书楼专门收藏古代典籍"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 181
+    },
+    {
+      "id": "D2-9",
+      "group": "人物与地点",
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "query": "叶沅抵达书楼",
+      "expected": [
+        "书楼专门收藏古代典籍",
+        "叶沅一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D2-9"
+      ],
+      "recalled": [
+        "书楼专门收藏古代典籍",
+        "叶沅一向谨慎"
+      ],
+      "used": [
+        "叶沅一向谨慎",
+        "书楼专门收藏古代典籍"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 181
+    },
+    {
+      "id": "D2-10",
+      "group": "人物与地点",
+      "split": "holdout",
+      "retrieval": "full",
+      "query": "闻秋抵达雪谷",
+      "expected": [
+        "雪谷终年覆盖深厚的积雪",
+        "闻秋一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D2-10"
+      ],
+      "recalled": [
+        "雪谷终年覆盖深厚的积雪",
+        "闻秋一向谨慎"
+      ],
+      "used": [
+        "闻秋一向谨慎",
+        "雪谷终年覆盖深厚的积雪"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 183
+    },
+    {
+      "id": "D2-10",
+      "group": "人物与地点",
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "query": "闻秋抵达雪谷",
+      "expected": [
+        "雪谷终年覆盖深厚的积雪",
+        "闻秋一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D2-10"
+      ],
+      "recalled": [
+        "雪谷终年覆盖深厚的积雪",
+        "闻秋一向谨慎"
+      ],
+      "used": [
+        "闻秋一向谨慎",
+        "雪谷终年覆盖深厚的积雪"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 183
+    },
+    {
+      "id": "D3-1",
+      "group": "跨卷计划",
+      "split": "dev",
+      "retrieval": "full",
+      "query": "竹林的午后",
+      "expected": [
+        "竹林里细雨落在翠叶上"
+      ],
+      "required": [
+        "叙述使用短句D3-1",
+        "知夏解开谜题",
+        "知夏答应归还竹简。"
+      ],
+      "recalled": [
+        "竹林里细雨落在翠叶上"
+      ],
+      "used": [
+        "竹林里细雨落在翠叶上"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 223
+    },
+    {
+      "id": "D3-1",
+      "group": "跨卷计划",
+      "split": "dev",
+      "retrieval": "hybrid",
+      "query": "竹林的午后",
+      "expected": [
+        "竹林里细雨落在翠叶上"
+      ],
+      "required": [
+        "叙述使用短句D3-1",
+        "知夏解开谜题",
+        "知夏答应归还竹简。"
+      ],
+      "recalled": [
+        "竹林里细雨落在翠叶上"
+      ],
+      "used": [
+        "竹林里细雨落在翠叶上",
+        "柳絮落在枕边"
+      ],
+      "falsePositives": [
+        "柳絮落在枕边"
+      ],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 245
+    },
+    {
+      "id": "D3-2",
+      "group": "跨卷计划",
+      "split": "dev",
+      "retrieval": "full",
+      "query": "琴室的午后",
+      "expected": [
+        "琴室只有一架断弦的古琴"
+      ],
+      "required": [
+        "叙述使用短句D3-2",
+        "青衣解开谜题",
+        "青衣答应归还竹简。"
+      ],
+      "recalled": [
+        "琴室只有一架断弦的古琴"
+      ],
+      "used": [
+        "琴室只有一架断弦的古琴"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 225
+    },
+    {
+      "id": "D3-2",
+      "group": "跨卷计划",
+      "split": "dev",
+      "retrieval": "hybrid",
+      "query": "琴室的午后",
+      "expected": [
+        "琴室只有一架断弦的古琴"
+      ],
+      "required": [
+        "叙述使用短句D3-2",
+        "青衣解开谜题",
+        "青衣答应归还竹简。"
+      ],
+      "recalled": [
+        "琴室只有一架断弦的古琴"
+      ],
+      "used": [
+        "琴室只有一架断弦的古琴",
+        "铜壶映出红日"
+      ],
+      "falsePositives": [
+        "铜壶映出红日"
+      ],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 247
+    },
+    {
+      "id": "D3-3",
+      "group": "跨卷计划",
+      "split": "dev",
+      "retrieval": "full",
+      "query": "药铺的午后",
+      "expected": [
+        "药铺卖治风寒的汤剂"
+      ],
+      "required": [
+        "叙述使用短句D3-3",
+        "姜临解开谜题",
+        "姜临答应归还竹简。"
+      ],
+      "recalled": [
+        "药铺卖治风寒的汤剂"
+      ],
+      "used": [
+        "药铺卖治风寒的汤剂"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 222
+    },
+    {
+      "id": "D3-3",
+      "group": "跨卷计划",
+      "split": "dev",
+      "retrieval": "hybrid",
+      "query": "药铺的午后",
+      "expected": [
+        "药铺卖治风寒的汤剂"
+      ],
+      "required": [
+        "叙述使用短句D3-3",
+        "姜临解开谜题",
+        "姜临答应归还竹简。"
+      ],
+      "recalled": [
+        "药铺卖治风寒的汤剂"
+      ],
+      "used": [
+        "药铺卖治风寒的汤剂"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 222
+    },
+    {
+      "id": "D3-4",
+      "group": "跨卷计划",
+      "split": "dev",
+      "retrieval": "full",
+      "query": "茶山的午后",
+      "expected": [
+        "茶山盛产春季新茶"
+      ],
+      "required": [
+        "叙述使用短句D3-4",
+        "陆蘅解开谜题",
+        "陆蘅答应归还竹简。"
+      ],
+      "recalled": [
+        "茶山盛产春季新茶"
+      ],
+      "used": [
+        "茶山盛产春季新茶"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 220
+    },
+    {
+      "id": "D3-4",
+      "group": "跨卷计划",
+      "split": "dev",
+      "retrieval": "hybrid",
+      "query": "茶山的午后",
+      "expected": [
+        "茶山盛产春季新茶"
+      ],
+      "required": [
+        "叙述使用短句D3-4",
+        "陆蘅解开谜题",
+        "陆蘅答应归还竹简。"
+      ],
+      "recalled": [
+        "茶山盛产春季新茶"
+      ],
+      "used": [
+        "茶山盛产春季新茶"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 220
+    },
+    {
+      "id": "D3-5",
+      "group": "跨卷计划",
+      "split": "holdout",
+      "retrieval": "full",
+      "query": "盐井的午后",
+      "expected": [
+        "盐井的卤水可以煮盐"
+      ],
+      "required": [
+        "叙述使用短句D3-5",
+        "秦芷解开谜题",
+        "秦芷答应归还竹简。"
+      ],
+      "recalled": [
+        "盐井的卤水可以煮盐"
+      ],
+      "used": [
+        "盐井的卤水可以煮盐"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 222
+    },
+    {
+      "id": "D3-5",
+      "group": "跨卷计划",
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "query": "盐井的午后",
+      "expected": [
+        "盐井的卤水可以煮盐"
+      ],
+      "required": [
+        "叙述使用短句D3-5",
+        "秦芷解开谜题",
+        "秦芷答应归还竹简。"
+      ],
+      "recalled": [
+        "盐井的卤水可以煮盐"
+      ],
+      "used": [
+        "盐井的卤水可以煮盐"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 222
+    },
+    {
+      "id": "D3-6",
+      "group": "跨卷计划",
+      "split": "holdout",
+      "retrieval": "full",
+      "query": "驿馆的午后",
+      "expected": [
+        "驿馆可供官差换马借宿"
+      ],
+      "required": [
+        "叙述使用短句D3-6",
+        "温砚解开谜题",
+        "温砚答应归还竹简。"
+      ],
+      "recalled": [
+        "驿馆可供官差换马借宿"
+      ],
+      "used": [
+        "驿馆可供官差换马借宿"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 223
+    },
+    {
+      "id": "D3-6",
+      "group": "跨卷计划",
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "query": "驿馆的午后",
+      "expected": [
+        "驿馆可供官差换马借宿"
+      ],
+      "required": [
+        "叙述使用短句D3-6",
+        "温砚解开谜题",
+        "温砚答应归还竹简。"
+      ],
+      "recalled": [
+        "驿馆可供官差换马借宿"
+      ],
+      "used": [
+        "驿馆可供官差换马借宿",
+        "鹤在檐边停留"
+      ],
+      "falsePositives": [
+        "鹤在檐边停留"
+      ],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 245
+    },
+    {
+      "id": "D3-7",
+      "group": "跨卷计划",
+      "split": "holdout",
+      "retrieval": "full",
+      "query": "灯楼的午后",
+      "expected": [
+        "灯楼夜间用火光为船只导航"
+      ],
+      "required": [
+        "叙述使用短句D3-7",
+        "石澜解开谜题",
+        "石澜答应归还竹简。"
+      ],
+      "recalled": [
+        "灯楼夜间用火光为船只导航"
+      ],
+      "used": [
+        "灯楼夜间用火光为船只导航"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 226
+    },
+    {
+      "id": "D3-7",
+      "group": "跨卷计划",
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "query": "灯楼的午后",
+      "expected": [
+        "灯楼夜间用火光为船只导航"
+      ],
+      "required": [
+        "叙述使用短句D3-7",
+        "石澜解开谜题",
+        "石澜答应归还竹简。"
+      ],
+      "recalled": [
+        "灯楼夜间用火光为船只导航"
+      ],
+      "used": [
+        "灯楼夜间用火光为船只导航",
+        "屋檐悬着红灯笼",
+        "铜壶映出红日"
+      ],
+      "falsePositives": [
+        "屋檐悬着红灯笼",
+        "铜壶映出红日"
+      ],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 272
+    },
+    {
+      "id": "D3-8",
+      "group": "跨卷计划",
+      "split": "holdout",
+      "retrieval": "full",
+      "query": "绣坊的午后",
+      "expected": [
+        "绣坊的姑娘用丝线绣花"
+      ],
+      "required": [
+        "叙述使用短句D3-8",
+        "林音解开谜题",
+        "林音答应归还竹简。"
+      ],
+      "recalled": [
+        "绣坊的姑娘用丝线绣花"
+      ],
+      "used": [
+        "绣坊的姑娘用丝线绣花"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 223
+    },
+    {
+      "id": "D3-8",
+      "group": "跨卷计划",
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "query": "绣坊的午后",
+      "expected": [
+        "绣坊的姑娘用丝线绣花"
+      ],
+      "required": [
+        "叙述使用短句D3-8",
+        "林音解开谜题",
+        "林音答应归还竹简。"
+      ],
+      "recalled": [
+        "绣坊的姑娘用丝线绣花"
+      ],
+      "used": [
+        "绣坊的姑娘用丝线绣花",
+        "裁缝今日休息"
+      ],
+      "falsePositives": [
+        "裁缝今日休息"
+      ],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 245
+    },
+    {
+      "id": "D3-9",
+      "group": "跨卷计划",
+      "split": "holdout",
+      "retrieval": "full",
+      "query": "书楼的午后",
+      "expected": [
+        "书楼专门收藏古代典籍"
+      ],
+      "required": [
+        "叙述使用短句D3-9",
+        "叶沅解开谜题",
+        "叶沅答应归还竹简。"
+      ],
+      "recalled": [
+        "书楼专门收藏古代典籍"
+      ],
+      "used": [
+        "书楼专门收藏古代典籍"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 223
+    },
+    {
+      "id": "D3-9",
+      "group": "跨卷计划",
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "query": "书楼的午后",
+      "expected": [
+        "书楼专门收藏古代典籍"
+      ],
+      "required": [
+        "叙述使用短句D3-9",
+        "叶沅解开谜题",
+        "叶沅答应归还竹简。"
+      ],
+      "recalled": [
+        "书楼专门收藏古代典籍"
+      ],
+      "used": [
+        "书楼专门收藏古代典籍"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 223
+    },
+    {
+      "id": "D3-10",
+      "group": "跨卷计划",
+      "split": "holdout",
+      "retrieval": "full",
+      "query": "雪谷的午后",
+      "expected": [
+        "雪谷终年覆盖深厚的积雪"
+      ],
+      "required": [
+        "叙述使用短句D3-10",
+        "闻秋解开谜题",
+        "闻秋答应归还竹简。"
+      ],
+      "recalled": [
+        "雪谷终年覆盖深厚的积雪"
+      ],
+      "used": [
+        "雪谷终年覆盖深厚的积雪"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 225
+    },
+    {
+      "id": "D3-10",
+      "group": "跨卷计划",
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "query": "雪谷的午后",
+      "expected": [
+        "雪谷终年覆盖深厚的积雪"
+      ],
+      "required": [
+        "叙述使用短句D3-10",
+        "闻秋解开谜题",
+        "闻秋答应归还竹简。"
+      ],
+      "recalled": [
+        "雪谷终年覆盖深厚的积雪"
+      ],
+      "used": [
+        "雪谷终年覆盖深厚的积雪"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 225
+    },
+    {
+      "id": "D4-1",
+      "group": "设定与剧情冲突",
+      "split": "dev",
+      "retrieval": "full",
+      "query": "知夏现在的身份",
+      "expected": [
+        "知夏一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D4-1",
+        "现任掌柜"
+      ],
+      "recalled": [
+        "知夏一向谨慎"
+      ],
+      "used": [
+        "知夏一向谨慎"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 191
+    },
+    {
+      "id": "D4-1",
+      "group": "设定与剧情冲突",
+      "split": "dev",
+      "retrieval": "hybrid",
+      "query": "知夏现在的身份",
+      "expected": [
+        "知夏一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D4-1",
+        "现任掌柜"
+      ],
+      "recalled": [
+        "知夏一向谨慎"
+      ],
+      "used": [
+        "知夏一向谨慎"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 191
+    },
+    {
+      "id": "D4-2",
+      "group": "设定与剧情冲突",
+      "split": "dev",
+      "retrieval": "full",
+      "query": "青衣现在的身份",
+      "expected": [
+        "青衣一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D4-2",
+        "现任掌柜"
+      ],
+      "recalled": [
+        "青衣一向谨慎"
+      ],
+      "used": [
+        "青衣一向谨慎"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 191
+    },
+    {
+      "id": "D4-2",
+      "group": "设定与剧情冲突",
+      "split": "dev",
+      "retrieval": "hybrid",
+      "query": "青衣现在的身份",
+      "expected": [
+        "青衣一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D4-2",
+        "现任掌柜"
+      ],
+      "recalled": [
+        "青衣一向谨慎"
+      ],
+      "used": [
+        "青衣一向谨慎"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 191
+    },
+    {
+      "id": "D4-3",
+      "group": "设定与剧情冲突",
+      "split": "dev",
+      "retrieval": "full",
+      "query": "姜临现在的身份",
+      "expected": [
+        "姜临一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D4-3",
+        "现任掌柜"
+      ],
+      "recalled": [
+        "姜临一向谨慎"
+      ],
+      "used": [
+        "姜临一向谨慎"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 191
+    },
+    {
+      "id": "D4-3",
+      "group": "设定与剧情冲突",
+      "split": "dev",
+      "retrieval": "hybrid",
+      "query": "姜临现在的身份",
+      "expected": [
+        "姜临一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D4-3",
+        "现任掌柜"
+      ],
+      "recalled": [
+        "姜临一向谨慎"
+      ],
+      "used": [
+        "姜临一向谨慎"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 191
+    },
+    {
+      "id": "D4-4",
+      "group": "设定与剧情冲突",
+      "split": "dev",
+      "retrieval": "full",
+      "query": "陆蘅现在的身份",
+      "expected": [
+        "陆蘅一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D4-4",
+        "现任掌柜"
+      ],
+      "recalled": [
+        "陆蘅一向谨慎"
+      ],
+      "used": [
+        "陆蘅一向谨慎"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 191
+    },
+    {
+      "id": "D4-4",
+      "group": "设定与剧情冲突",
+      "split": "dev",
+      "retrieval": "hybrid",
+      "query": "陆蘅现在的身份",
+      "expected": [
+        "陆蘅一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D4-4",
+        "现任掌柜"
+      ],
+      "recalled": [
+        "陆蘅一向谨慎"
+      ],
+      "used": [
+        "陆蘅一向谨慎"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 191
+    },
+    {
+      "id": "D4-5",
+      "group": "设定与剧情冲突",
+      "split": "holdout",
+      "retrieval": "full",
+      "query": "秦芷现在的身份",
+      "expected": [
+        "秦芷一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D4-5",
+        "现任掌柜"
+      ],
+      "recalled": [
+        "秦芷一向谨慎"
+      ],
+      "used": [
+        "秦芷一向谨慎"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 191
+    },
+    {
+      "id": "D4-5",
+      "group": "设定与剧情冲突",
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "query": "秦芷现在的身份",
+      "expected": [
+        "秦芷一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D4-5",
+        "现任掌柜"
+      ],
+      "recalled": [
+        "秦芷一向谨慎"
+      ],
+      "used": [
+        "秦芷一向谨慎"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 191
+    },
+    {
+      "id": "D4-6",
+      "group": "设定与剧情冲突",
+      "split": "holdout",
+      "retrieval": "full",
+      "query": "温砚现在的身份",
+      "expected": [
+        "温砚一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D4-6",
+        "现任掌柜"
+      ],
+      "recalled": [
+        "温砚一向谨慎"
+      ],
+      "used": [
+        "温砚一向谨慎"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 191
+    },
+    {
+      "id": "D4-6",
+      "group": "设定与剧情冲突",
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "query": "温砚现在的身份",
+      "expected": [
+        "温砚一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D4-6",
+        "现任掌柜"
+      ],
+      "recalled": [
+        "温砚一向谨慎"
+      ],
+      "used": [
+        "温砚一向谨慎"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 191
+    },
+    {
+      "id": "D4-7",
+      "group": "设定与剧情冲突",
+      "split": "holdout",
+      "retrieval": "full",
+      "query": "石澜现在的身份",
+      "expected": [
+        "石澜一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D4-7",
+        "现任掌柜"
+      ],
+      "recalled": [
+        "石澜一向谨慎"
+      ],
+      "used": [
+        "石澜一向谨慎"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 191
+    },
+    {
+      "id": "D4-7",
+      "group": "设定与剧情冲突",
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "query": "石澜现在的身份",
+      "expected": [
+        "石澜一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D4-7",
+        "现任掌柜"
+      ],
+      "recalled": [
+        "石澜一向谨慎"
+      ],
+      "used": [
+        "石澜一向谨慎"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 191
+    },
+    {
+      "id": "D4-8",
+      "group": "设定与剧情冲突",
+      "split": "holdout",
+      "retrieval": "full",
+      "query": "林音现在的身份",
+      "expected": [
+        "林音一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D4-8",
+        "现任掌柜"
+      ],
+      "recalled": [
+        "林音一向谨慎"
+      ],
+      "used": [
+        "林音一向谨慎"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 191
+    },
+    {
+      "id": "D4-8",
+      "group": "设定与剧情冲突",
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "query": "林音现在的身份",
+      "expected": [
+        "林音一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D4-8",
+        "现任掌柜"
+      ],
+      "recalled": [
+        "林音一向谨慎"
+      ],
+      "used": [
+        "林音一向谨慎"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 191
+    },
+    {
+      "id": "D4-9",
+      "group": "设定与剧情冲突",
+      "split": "holdout",
+      "retrieval": "full",
+      "query": "叶沅现在的身份",
+      "expected": [
+        "叶沅一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D4-9",
+        "现任掌柜"
+      ],
+      "recalled": [
+        "叶沅一向谨慎"
+      ],
+      "used": [
+        "叶沅一向谨慎"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 191
+    },
+    {
+      "id": "D4-9",
+      "group": "设定与剧情冲突",
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "query": "叶沅现在的身份",
+      "expected": [
+        "叶沅一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D4-9",
+        "现任掌柜"
+      ],
+      "recalled": [
+        "叶沅一向谨慎"
+      ],
+      "used": [
+        "叶沅一向谨慎"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 191
+    },
+    {
+      "id": "D4-10",
+      "group": "设定与剧情冲突",
+      "split": "holdout",
+      "retrieval": "full",
+      "query": "闻秋现在的身份",
+      "expected": [
+        "闻秋一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D4-10",
+        "现任掌柜"
+      ],
+      "recalled": [
+        "闻秋一向谨慎"
+      ],
+      "used": [
+        "闻秋一向谨慎"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 191
+    },
+    {
+      "id": "D4-10",
+      "group": "设定与剧情冲突",
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "query": "闻秋现在的身份",
+      "expected": [
+        "闻秋一向谨慎"
+      ],
+      "required": [
+        "叙述使用短句D4-10",
+        "现任掌柜"
+      ],
+      "recalled": [
+        "闻秋一向谨慎"
+      ],
+      "used": [
+        "闻秋一向谨慎"
+      ],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 191
+    },
+    {
+      "id": "D5-1",
+      "group": "无答案",
+      "split": "dev",
+      "retrieval": "full",
+      "query": "探访沙漠里的古城",
+      "expected": [],
+      "required": [
+        "叙述使用短句D5-1"
+      ],
+      "recalled": [],
+      "used": [],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 131
+    },
+    {
+      "id": "D5-1",
+      "group": "无答案",
+      "split": "dev",
+      "retrieval": "hybrid",
+      "query": "探访沙漠里的古城",
+      "expected": [],
+      "required": [
+        "叙述使用短句D5-1"
+      ],
+      "recalled": [],
+      "used": [],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 131
+    },
+    {
+      "id": "D5-2",
+      "group": "无答案",
+      "split": "dev",
+      "retrieval": "full",
+      "query": "空港的航班",
+      "expected": [],
+      "required": [
+        "叙述使用短句D5-2"
+      ],
+      "recalled": [],
+      "used": [],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 131
+    },
+    {
+      "id": "D5-2",
+      "group": "无答案",
+      "split": "dev",
+      "retrieval": "hybrid",
+      "query": "空港的航班",
+      "expected": [],
+      "required": [
+        "叙述使用短句D5-2"
+      ],
+      "recalled": [],
+      "used": [
+        "鹤在檐边停留"
+      ],
+      "falsePositives": [
+        "鹤在檐边停留"
+      ],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 153
+    },
+    {
+      "id": "D5-3",
+      "group": "无答案",
+      "split": "dev",
+      "retrieval": "full",
+      "query": "深海潜艇",
+      "expected": [],
+      "required": [
+        "叙述使用短句D5-3"
+      ],
+      "recalled": [],
+      "used": [],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 131
+    },
+    {
+      "id": "D5-3",
+      "group": "无答案",
+      "split": "dev",
+      "retrieval": "hybrid",
+      "query": "深海潜艇",
+      "expected": [],
+      "required": [
+        "叙述使用短句D5-3"
+      ],
+      "recalled": [],
+      "used": [],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 131
+    },
+    {
+      "id": "D5-4",
+      "group": "无答案",
+      "split": "dev",
+      "retrieval": "full",
+      "query": "冬天如何凿冰",
+      "expected": [],
+      "required": [
+        "叙述使用短句D5-4"
+      ],
+      "recalled": [],
+      "used": [],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 131
+    },
+    {
+      "id": "D5-4",
+      "group": "无答案",
+      "split": "dev",
+      "retrieval": "hybrid",
+      "query": "冬天如何凿冰",
+      "expected": [],
+      "required": [
+        "叙述使用短句D5-4"
+      ],
+      "recalled": [],
+      "used": [
+        "木匠的刨子不见了"
+      ],
+      "falsePositives": [
+        "木匠的刨子不见了"
+      ],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 156
+    },
+    {
+      "id": "D5-5",
+      "group": "无答案",
+      "split": "holdout",
+      "retrieval": "full",
+      "query": "勘探火山岩",
+      "expected": [],
+      "required": [
+        "叙述使用短句D5-5"
+      ],
+      "recalled": [],
+      "used": [],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 131
+    },
+    {
+      "id": "D5-5",
+      "group": "无答案",
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "query": "勘探火山岩",
+      "expected": [],
+      "required": [
+        "叙述使用短句D5-5"
+      ],
+      "recalled": [],
+      "used": [],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 131
+    },
+    {
+      "id": "D5-6",
+      "group": "无答案",
+      "split": "holdout",
+      "retrieval": "full",
+      "query": "如何修补渔网",
+      "expected": [],
+      "required": [
+        "叙述使用短句D5-6"
+      ],
+      "recalled": [],
+      "used": [],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 131
+    },
+    {
+      "id": "D5-6",
+      "group": "无答案",
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "query": "如何修补渔网",
+      "expected": [],
+      "required": [
+        "叙述使用短句D5-6"
+      ],
+      "recalled": [],
+      "used": [],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 131
+    },
+    {
+      "id": "D5-7",
+      "group": "无答案",
+      "split": "holdout",
+      "retrieval": "full",
+      "query": "河谷中的矿井",
+      "expected": [],
+      "required": [
+        "叙述使用短句D5-7"
+      ],
+      "recalled": [],
+      "used": [],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 131
+    },
+    {
+      "id": "D5-7",
+      "group": "无答案",
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "query": "河谷中的矿井",
+      "expected": [],
+      "required": [
+        "叙述使用短句D5-7"
+      ],
+      "recalled": [],
+      "used": [],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 131
+    },
+    {
+      "id": "D5-8",
+      "group": "无答案",
+      "split": "holdout",
+      "retrieval": "full",
+      "query": "冰川里的动物",
+      "expected": [],
+      "required": [
+        "叙述使用短句D5-8"
+      ],
+      "recalled": [],
+      "used": [],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 131
+    },
+    {
+      "id": "D5-8",
+      "group": "无答案",
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "query": "冰川里的动物",
+      "expected": [],
+      "required": [
+        "叙述使用短句D5-8"
+      ],
+      "recalled": [],
+      "used": [],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 131
+    },
+    {
+      "id": "D5-9",
+      "group": "无答案",
+      "split": "holdout",
+      "retrieval": "full",
+      "query": "侦察森林火灾",
+      "expected": [],
+      "required": [
+        "叙述使用短句D5-9"
+      ],
+      "recalled": [],
+      "used": [],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 131
+    },
+    {
+      "id": "D5-9",
+      "group": "无答案",
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "query": "侦察森林火灾",
+      "expected": [],
+      "required": [
+        "叙述使用短句D5-9"
+      ],
+      "recalled": [],
+      "used": [],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 131
+    },
+    {
+      "id": "D5-10",
+      "group": "无答案",
+      "split": "holdout",
+      "retrieval": "full",
+      "query": "马厩里的草料",
+      "expected": [],
+      "required": [
+        "叙述使用短句D5-10"
+      ],
+      "recalled": [],
+      "used": [],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 131
+    },
+    {
+      "id": "D5-10",
+      "group": "无答案",
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "query": "马厩里的草料",
+      "expected": [],
+      "required": [
+        "叙述使用短句D5-10"
+      ],
+      "recalled": [],
+      "used": [],
+      "falsePositives": [],
+      "missing": [],
+      "leaks": [],
+      "blocked": [],
+      "tokens": 131
+    }
+  ],
+  "summary": [
+    {
+      "split": "dev",
+      "retrieval": "full",
+      "group": "开篇设定",
+      "n": 4,
+      "fixed": 4,
+      "missing": 0,
+      "relevant": 4,
+      "recall10": 0,
+      "inPack": 0,
+      "extras": 0,
+      "falseAnswers": 0,
+      "blocked": 0
+    },
+    {
+      "split": "dev",
+      "retrieval": "full",
+      "group": "人物与地点",
+      "n": 4,
+      "fixed": 4,
+      "missing": 0,
+      "relevant": 8,
+      "recall10": 8,
+      "inPack": 8,
+      "extras": 0,
+      "falseAnswers": 0,
+      "blocked": 0
+    },
+    {
+      "split": "dev",
+      "retrieval": "full",
+      "group": "跨卷计划",
+      "n": 4,
+      "fixed": 12,
+      "missing": 0,
+      "relevant": 4,
+      "recall10": 4,
+      "inPack": 4,
+      "extras": 0,
+      "falseAnswers": 0,
+      "blocked": 0
+    },
+    {
+      "split": "dev",
+      "retrieval": "full",
+      "group": "设定与剧情冲突",
+      "n": 4,
+      "fixed": 8,
+      "missing": 0,
+      "relevant": 4,
+      "recall10": 4,
+      "inPack": 4,
+      "extras": 0,
+      "falseAnswers": 0,
+      "blocked": 0
+    },
+    {
+      "split": "dev",
+      "retrieval": "full",
+      "group": "无答案",
+      "n": 4,
+      "fixed": 4,
+      "missing": 0,
+      "relevant": 0,
+      "recall10": 0,
+      "inPack": 0,
+      "extras": 0,
+      "falseAnswers": 0,
+      "blocked": 0
+    },
+    {
+      "split": "dev",
+      "retrieval": "full",
+      "group": "合计",
+      "n": 20,
+      "fixed": 32,
+      "missing": 0,
+      "relevant": 20,
+      "recall10": 16,
+      "inPack": 16,
+      "extras": 0,
+      "falseAnswers": 0,
+      "blocked": 0
+    },
+    {
+      "split": "dev",
+      "retrieval": "hybrid",
+      "group": "开篇设定",
+      "n": 4,
+      "fixed": 4,
+      "missing": 0,
+      "relevant": 4,
+      "recall10": 3,
+      "inPack": 3,
+      "extras": 0,
+      "falseAnswers": 0,
+      "blocked": 0
+    },
+    {
+      "split": "dev",
+      "retrieval": "hybrid",
+      "group": "人物与地点",
+      "n": 4,
+      "fixed": 4,
+      "missing": 0,
+      "relevant": 8,
+      "recall10": 8,
+      "inPack": 8,
+      "extras": 0,
+      "falseAnswers": 0,
+      "blocked": 0
+    },
+    {
+      "split": "dev",
+      "retrieval": "hybrid",
+      "group": "跨卷计划",
+      "n": 4,
+      "fixed": 12,
+      "missing": 0,
+      "relevant": 4,
+      "recall10": 4,
+      "inPack": 4,
+      "extras": 2,
+      "falseAnswers": 0,
+      "blocked": 0
+    },
+    {
+      "split": "dev",
+      "retrieval": "hybrid",
+      "group": "设定与剧情冲突",
+      "n": 4,
+      "fixed": 8,
+      "missing": 0,
+      "relevant": 4,
+      "recall10": 4,
+      "inPack": 4,
+      "extras": 0,
+      "falseAnswers": 0,
+      "blocked": 0
+    },
+    {
+      "split": "dev",
+      "retrieval": "hybrid",
+      "group": "无答案",
+      "n": 4,
+      "fixed": 4,
+      "missing": 0,
+      "relevant": 0,
+      "recall10": 0,
+      "inPack": 0,
+      "extras": 2,
+      "falseAnswers": 2,
+      "blocked": 0
+    },
+    {
+      "split": "dev",
+      "retrieval": "hybrid",
+      "group": "合计",
+      "n": 20,
+      "fixed": 32,
+      "missing": 0,
+      "relevant": 20,
+      "recall10": 19,
+      "inPack": 19,
+      "extras": 4,
+      "falseAnswers": 2,
+      "blocked": 0
+    },
+    {
+      "split": "holdout",
+      "retrieval": "full",
+      "group": "开篇设定",
+      "n": 6,
+      "fixed": 6,
+      "missing": 0,
+      "relevant": 6,
+      "recall10": 2,
+      "inPack": 2,
+      "extras": 0,
+      "falseAnswers": 0,
+      "blocked": 0
+    },
+    {
+      "split": "holdout",
+      "retrieval": "full",
+      "group": "人物与地点",
+      "n": 6,
+      "fixed": 6,
+      "missing": 0,
+      "relevant": 12,
+      "recall10": 12,
+      "inPack": 12,
+      "extras": 0,
+      "falseAnswers": 0,
+      "blocked": 0
+    },
+    {
+      "split": "holdout",
+      "retrieval": "full",
+      "group": "跨卷计划",
+      "n": 6,
+      "fixed": 18,
+      "missing": 0,
+      "relevant": 6,
+      "recall10": 6,
+      "inPack": 6,
+      "extras": 0,
+      "falseAnswers": 0,
+      "blocked": 0
+    },
+    {
+      "split": "holdout",
+      "retrieval": "full",
+      "group": "设定与剧情冲突",
+      "n": 6,
+      "fixed": 12,
+      "missing": 0,
+      "relevant": 6,
+      "recall10": 6,
+      "inPack": 6,
+      "extras": 0,
+      "falseAnswers": 0,
+      "blocked": 0
+    },
+    {
+      "split": "holdout",
+      "retrieval": "full",
+      "group": "无答案",
+      "n": 6,
+      "fixed": 6,
+      "missing": 0,
+      "relevant": 0,
+      "recall10": 0,
+      "inPack": 0,
+      "extras": 0,
+      "falseAnswers": 0,
+      "blocked": 0
+    },
+    {
+      "split": "holdout",
+      "retrieval": "full",
+      "group": "合计",
+      "n": 30,
+      "fixed": 48,
+      "missing": 0,
+      "relevant": 30,
+      "recall10": 26,
+      "inPack": 26,
+      "extras": 0,
+      "falseAnswers": 0,
+      "blocked": 0
+    },
+    {
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "group": "开篇设定",
+      "n": 6,
+      "fixed": 6,
+      "missing": 0,
+      "relevant": 6,
+      "recall10": 6,
+      "inPack": 6,
+      "extras": 6,
+      "falseAnswers": 0,
+      "blocked": 0
+    },
+    {
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "group": "人物与地点",
+      "n": 6,
+      "fixed": 6,
+      "missing": 0,
+      "relevant": 12,
+      "recall10": 12,
+      "inPack": 12,
+      "extras": 1,
+      "falseAnswers": 0,
+      "blocked": 0
+    },
+    {
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "group": "跨卷计划",
+      "n": 6,
+      "fixed": 18,
+      "missing": 0,
+      "relevant": 6,
+      "recall10": 6,
+      "inPack": 6,
+      "extras": 4,
+      "falseAnswers": 0,
+      "blocked": 0
+    },
+    {
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "group": "设定与剧情冲突",
+      "n": 6,
+      "fixed": 12,
+      "missing": 0,
+      "relevant": 6,
+      "recall10": 6,
+      "inPack": 6,
+      "extras": 0,
+      "falseAnswers": 0,
+      "blocked": 0
+    },
+    {
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "group": "无答案",
+      "n": 6,
+      "fixed": 6,
+      "missing": 0,
+      "relevant": 0,
+      "recall10": 0,
+      "inPack": 0,
+      "extras": 0,
+      "falseAnswers": 0,
+      "blocked": 0
+    },
+    {
+      "split": "holdout",
+      "retrieval": "hybrid",
+      "group": "合计",
+      "n": 30,
+      "fixed": 48,
+      "missing": 0,
+      "relevant": 30,
+      "recall10": 30,
+      "inPack": 30,
+      "extras": 11,
+      "falseAnswers": 0,
+      "blocked": 0
+    }
+  ]
+}

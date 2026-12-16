@@ -1,0 +1,85 @@
+chromium 160.0.8195.19
+{
+  'A 返修第三章': { selectedChapters: [ 1, 2, 5 ], blocking: [] },
+  'B 必读仅出现在未来卷': { included: false, blocking: [] },
+  'C 快捷确认事实': {
+    status: 'confirmed',
+    revision: [ 1, 1 ],
+    sameHash: true,
+    chapter2Review: 'clear'
+  },
+  'D 完成计划': { revision: [ 1, 1 ], hashChanged: true, status: 'completed' },
+  'E v4 备份还原': { refsPointToOldVolume: true, adopt: '卷资料已经修改，请重新提炼草案后再写入。' },
+  'F 采纳卷草案': {
+    outline: '河上起雾，众人走散。',
+    stale: true,
+    selected: false,
+    issues: [ '卷大纲尚未填写或来源已过期' ]
+  },
+  'G 模拟陈旧 running 任务': { result: '章节记忆任务正在其他页面执行，请稍后查看结果。', calls: 0, status: 'running' },
+  'H 章节未定稿且无计划时进入结卷': {
+    state: 'closing',
+    finish: '暂不能完成本卷：第 1 章尚未人工定稿；第 1 章的执行计划尚未完成；尚未确认有效的卷总结与跨卷交接信息',
+    finalize: '本卷已进入结卷或关闭状态，请先在卷管理中重新打开后再修改正文。',
+    activate: '本卷正在结卷或已经关闭；请先重新打开后再继续创作。'
+  },
+  'I 采纳对照': {
+    sameReceipt: true,
+    conflict: '正文已在候选稿生成后发生变化，不能直接覆盖。',
+    oldCandidate: 'stale',
+    kept: true
+  }
+}
+J 刷新前 { generateDisabled: true }
+J 刷新后 { generateDisabled: false, missingWarningCount: 0 }
+J 生成请求 {
+  calls: 1,
+  usedOld: true,
+  usedNew: false,
+  sources: [ 'chapter_plan', 'manual_context' ]
+}
+K 重新载入候选 模拟生成正文
+L 标记定稿 { editor: '尚未保存正文乙', stored: [ 'final', '已存版本甲' ] }
+M 合成数据的上下文预算 {
+  "characters": 1000000,
+  "results": [
+    {
+      "vol": 1,
+      "window": 32000,
+      "reserve": 4000,
+      "tokenBudget": 23300,
+      "packEstimate": 10010,
+      "selectedFacts": 198,
+      "memories": 4,
+      "found": true,
+      "blocking": [],
+      "bytes": 48570
+    },
+    {
+      "vol": 5,
+      "window": 32000,
+      "reserve": 4000,
+      "tokenBudget": 23300,
+      "packEstimate": 987,
+      "selectedFacts": 0,
+      "memories": 3,
+      "found": false,
+      "blocking": [
+        "已确认事实账本无法装入上下文预算，请缩减事实或提高模型窗口。"
+      ],
+      "bytes": 3813
+    },
+    {
+      "vol": 5,
+      "window": 128000,
+      "reserve": 32000,
+      "tokenBudget": 81700,
+      "packEstimate": 45545,
+      "selectedFacts": 998,
+      "memories": 3,
+      "found": false,
+      "blocking": [],
+      "bytes": 227652
+    }
+  ]
+}

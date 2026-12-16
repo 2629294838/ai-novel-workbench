@@ -1,0 +1,921 @@
+{
+  "version": 4,
+  "exportedAt": "2026-12-14T05:43:08.561Z",
+  "project": {
+    "id": "042f952a-0dab-43aa-95f1-2896975ceec0",
+    "version": 1,
+    "title": "测试作品",
+    "description": "",
+    "createdAt": "2026-12-14T05:43:08.536Z",
+    "updatedAt": "2026-12-14T05:43:08.555Z",
+    "activeVolumeId": "48fe40ed-3c48-4c07-8324-3b4a1a0bcba2"
+  },
+  "volumes": [
+    {
+      "id": "48fe40ed-3c48-4c07-8324-3b4a1a0bcba2",
+      "version": 1,
+      "revision": 1,
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "number": 2,
+      "title": "第二卷",
+      "status": "planned",
+      "goal": "",
+      "keyCharacters": [],
+      "keyLocations": [],
+      "createdAt": "2026-12-14T05:43:08.555Z",
+      "updatedAt": "2026-12-14T05:43:08.555Z",
+      "outlineDocumentId": "fa3662bf-f431-4122-935d-a8b4775738b4"
+    },
+    {
+      "id": "7614bd6e-4dd6-4b1f-9c5c-13e5c24a3852",
+      "version": 1,
+      "revision": 1,
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "number": 1,
+      "title": "第一卷",
+      "status": "active",
+      "goal": "渡河",
+      "keyCharacters": [],
+      "keyLocations": [],
+      "createdAt": "2026-12-14T05:43:08.542Z",
+      "updatedAt": "2026-12-14T05:43:08.544Z",
+      "outlineDocumentId": "c5e0ace6-b44f-4c7f-8915-263d3b378e32"
+    }
+  ],
+  "documents": [
+    {
+      "id": "037d861f-6d6e-4e66-95d1-eace0f2e58b0",
+      "version": 1,
+      "revision": 1,
+      "contentHash": "fnv1a32:811c9dc5",
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "volumeId": "48fe40ed-3c48-4c07-8324-3b4a1a0bcba2",
+      "title": "第二卷 - 待处理伏笔",
+      "type": "unresolved_thread",
+      "tags": [],
+      "priority": "medium",
+      "status": "draft",
+      "content": "",
+      "stale": false,
+      "createdAt": "2026-12-14T05:43:08.556Z",
+      "updatedAt": "2026-12-14T05:43:08.556Z"
+    },
+    {
+      "id": "1e75b878-7ca4-4ce4-a5a8-fddd2acf4de0",
+      "version": 1,
+      "revision": 1,
+      "contentHash": "fnv1a32:811c9dc5",
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "title": "角色档案",
+      "type": "character",
+      "tags": [],
+      "priority": "high",
+      "status": "draft",
+      "content": "",
+      "stale": false,
+      "createdAt": "2026-12-14T05:43:08.541Z",
+      "updatedAt": "2026-12-14T05:43:08.541Z"
+    },
+    {
+      "id": "3543e38f-48bf-49c6-b076-68822b28f6bc",
+      "version": 1,
+      "revision": 1,
+      "contentHash": "fnv1a32:811c9dc5",
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "title": "力量体系",
+      "type": "power_system",
+      "tags": [],
+      "priority": "high",
+      "status": "draft",
+      "content": "",
+      "stale": false,
+      "createdAt": "2026-12-14T05:43:08.541Z",
+      "updatedAt": "2026-12-14T05:43:08.541Z"
+    },
+    {
+      "id": "374bdfdf-c41b-40bc-92c0-690e394e259c",
+      "version": 1,
+      "revision": 1,
+      "contentHash": "fnv1a32:811c9dc5",
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "volumeId": "7614bd6e-4dd6-4b1f-9c5c-13e5c24a3852",
+      "title": "第一卷 - 待处理伏笔",
+      "type": "unresolved_thread",
+      "tags": [],
+      "priority": "medium",
+      "status": "draft",
+      "content": "",
+      "stale": false,
+      "createdAt": "2026-12-14T05:43:08.543Z",
+      "updatedAt": "2026-12-14T05:43:08.543Z"
+    },
+    {
+      "id": "587e91c1-f8cf-4887-8a7e-316ecf692b7c",
+      "version": 1,
+      "revision": 1,
+      "contentHash": "fnv1a32:e1dd8c79",
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "volumeId": "7614bd6e-4dd6-4b1f-9c5c-13e5c24a3852",
+      "title": "章1 - 章节记忆",
+      "type": "chapter_memory",
+      "tags": [],
+      "priority": "high",
+      "status": "draft",
+      "content": "过桥",
+      "sourceRefs": [
+        {
+          "sourceType": "chapter",
+          "sourceId": "498be19c-907b-4b59-b765-d36a5ef9f638",
+          "revision": 1,
+          "contentHash": "fnv1a32:e1dd8c79"
+        }
+      ],
+      "stale": false,
+      "createdAt": "2026-12-14T05:43:08.547Z",
+      "updatedAt": "2026-12-14T05:43:08.547Z"
+    },
+    {
+      "id": "5ecceff5-e236-4a26-9eb0-86117e072f41",
+      "version": 1,
+      "revision": 1,
+      "contentHash": "fnv1a32:811c9dc5",
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "title": "世界观",
+      "type": "note",
+      "tags": [
+        "世界"
+      ],
+      "priority": "high",
+      "status": "draft",
+      "content": "",
+      "stale": false,
+      "createdAt": "2026-12-14T05:43:08.540Z",
+      "updatedAt": "2026-12-14T05:43:08.540Z"
+    },
+    {
+      "id": "7e744571-df66-4246-814e-2465329e3256",
+      "version": 1,
+      "revision": 1,
+      "contentHash": "fnv1a32:811c9dc5",
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "title": "文风指南",
+      "type": "style_guide",
+      "tags": [],
+      "priority": "high",
+      "status": "draft",
+      "content": "",
+      "stale": false,
+      "createdAt": "2026-12-14T05:43:08.542Z",
+      "updatedAt": "2026-12-14T05:43:08.542Z"
+    },
+    {
+      "id": "97cb2bf0-1ecc-423d-8fe4-4c33a2e22900",
+      "version": 1,
+      "revision": 1,
+      "contentHash": "fnv1a32:67f29797",
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "volumeId": "7614bd6e-4dd6-4b1f-9c5c-13e5c24a3852",
+      "title": "章4 - 章节记忆",
+      "type": "chapter_memory",
+      "tags": [],
+      "priority": "high",
+      "status": "draft",
+      "content": "送信",
+      "sourceRefs": [
+        {
+          "sourceType": "chapter",
+          "sourceId": "646f2556-a700-4a55-b26f-c44108a9118b",
+          "revision": 1,
+          "contentHash": "fnv1a32:67f29797"
+        }
+      ],
+      "stale": false,
+      "createdAt": "2026-12-14T05:43:08.551Z",
+      "updatedAt": "2026-12-14T05:43:08.551Z"
+    },
+    {
+      "id": "9a7e8d06-cb18-43a3-ade9-8544cd010e04",
+      "version": 1,
+      "revision": 1,
+      "contentHash": "fnv1a32:811c9dc5",
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "volumeId": "7614bd6e-4dd6-4b1f-9c5c-13e5c24a3852",
+      "title": "第一卷 - 目标",
+      "type": "arc",
+      "tags": [],
+      "priority": "high",
+      "status": "draft",
+      "content": "",
+      "stale": false,
+      "createdAt": "2026-12-14T05:43:08.543Z",
+      "updatedAt": "2026-12-14T05:43:08.543Z"
+    },
+    {
+      "id": "ac0071b1-9180-4753-b288-79b30721c1db",
+      "version": 1,
+      "revision": 1,
+      "contentHash": "fnv1a32:811c9dc5",
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "volumeId": "48fe40ed-3c48-4c07-8324-3b4a1a0bcba2",
+      "title": "第二卷 - 目标",
+      "type": "arc",
+      "tags": [],
+      "priority": "high",
+      "status": "draft",
+      "content": "",
+      "stale": false,
+      "createdAt": "2026-12-14T05:43:08.555Z",
+      "updatedAt": "2026-12-14T05:43:08.555Z"
+    },
+    {
+      "id": "c4c3906c-1ab3-4418-a5a9-7c33e49b9827",
+      "version": 1,
+      "revision": 1,
+      "contentHash": "fnv1a32:811c9dc5",
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "title": "全书大纲",
+      "type": "outline",
+      "tags": [
+        "核心"
+      ],
+      "priority": "critical",
+      "status": "draft",
+      "content": "",
+      "stale": false,
+      "createdAt": "2026-12-14T05:43:08.537Z",
+      "updatedAt": "2026-12-14T05:43:08.537Z"
+    },
+    {
+      "id": "c5e0ace6-b44f-4c7f-8915-263d3b378e32",
+      "version": 1,
+      "revision": 1,
+      "contentHash": "fnv1a32:811c9dc5",
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "volumeId": "7614bd6e-4dd6-4b1f-9c5c-13e5c24a3852",
+      "title": "第一卷 - 大纲",
+      "type": "volume_outline",
+      "tags": [],
+      "priority": "high",
+      "status": "draft",
+      "content": "",
+      "stale": false,
+      "createdAt": "2026-12-14T05:43:08.543Z",
+      "updatedAt": "2026-12-14T05:43:08.543Z"
+    },
+    {
+      "id": "cddede07-ee4d-4379-8e68-79ab0aa05ba3",
+      "version": 1,
+      "revision": 1,
+      "contentHash": "fnv1a32:5cfed336",
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "volumeId": "48fe40ed-3c48-4c07-8324-3b4a1a0bcba2",
+      "title": "远山来信",
+      "type": "note",
+      "tags": [],
+      "priority": "medium",
+      "status": "draft",
+      "content": "孤雁",
+      "stale": false,
+      "createdAt": "2026-12-14T05:43:08.556Z",
+      "updatedAt": "2026-12-14T05:43:08.556Z"
+    },
+    {
+      "id": "dcba6606-cd47-464d-8232-acd8cfc1df9a",
+      "version": 1,
+      "revision": 1,
+      "contentHash": "fnv1a32:811c9dc5",
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "title": "伏笔与未解决线索",
+      "type": "foreshadowing",
+      "tags": [],
+      "priority": "medium",
+      "status": "draft",
+      "content": "",
+      "stale": false,
+      "createdAt": "2026-12-14T05:43:08.542Z",
+      "updatedAt": "2026-12-14T05:43:08.542Z"
+    },
+    {
+      "id": "deceaa0a-eb17-4672-bccd-69b4230f4be8",
+      "version": 1,
+      "revision": 1,
+      "contentHash": "fnv1a32:5209488c",
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "volumeId": "7614bd6e-4dd6-4b1f-9c5c-13e5c24a3852",
+      "title": "章5 - 章节记忆",
+      "type": "chapter_memory",
+      "tags": [],
+      "priority": "high",
+      "status": "draft",
+      "content": "玉佩真相揭晓",
+      "sourceRefs": [
+        {
+          "sourceType": "chapter",
+          "sourceId": "35e638c0-0aa0-4ac8-8e78-a4a8c69e5122",
+          "revision": 1,
+          "contentHash": "fnv1a32:5209488c"
+        }
+      ],
+      "stale": false,
+      "createdAt": "2026-12-14T05:43:08.553Z",
+      "updatedAt": "2026-12-14T05:43:08.553Z"
+    },
+    {
+      "id": "e0e4d8e2-98d5-4678-aa24-3975681b723c",
+      "version": 1,
+      "revision": 1,
+      "contentHash": "fnv1a32:f8224edf",
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "volumeId": "7614bd6e-4dd6-4b1f-9c5c-13e5c24a3852",
+      "title": "章2 - 章节记忆",
+      "type": "chapter_memory",
+      "tags": [],
+      "priority": "high",
+      "status": "draft",
+      "content": "撑船",
+      "sourceRefs": [
+        {
+          "sourceType": "chapter",
+          "sourceId": "da4e40cb-2bd3-4c40-bb08-9129692e0a36",
+          "revision": 1,
+          "contentHash": "fnv1a32:f8224edf"
+        }
+      ],
+      "stale": false,
+      "createdAt": "2026-12-14T05:43:08.548Z",
+      "updatedAt": "2026-12-14T05:43:08.548Z"
+    },
+    {
+      "id": "f2d7cc3c-1738-436e-a67a-7091f87b6283",
+      "version": 1,
+      "revision": 1,
+      "contentHash": "fnv1a32:175684af",
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "volumeId": "7614bd6e-4dd6-4b1f-9c5c-13e5c24a3852",
+      "title": "章3 - 章节记忆",
+      "type": "chapter_memory",
+      "tags": [],
+      "priority": "high",
+      "status": "draft",
+      "content": "茶楼",
+      "sourceRefs": [
+        {
+          "sourceType": "chapter",
+          "sourceId": "a4159f62-c4df-4639-a6a0-c16dc063f3a8",
+          "revision": 1,
+          "contentHash": "fnv1a32:175684af"
+        }
+      ],
+      "stale": false,
+      "createdAt": "2026-12-14T05:43:08.549Z",
+      "updatedAt": "2026-12-14T05:43:08.549Z"
+    },
+    {
+      "id": "fa3662bf-f431-4122-935d-a8b4775738b4",
+      "version": 1,
+      "revision": 1,
+      "contentHash": "fnv1a32:811c9dc5",
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "volumeId": "48fe40ed-3c48-4c07-8324-3b4a1a0bcba2",
+      "title": "第二卷 - 大纲",
+      "type": "volume_outline",
+      "tags": [],
+      "priority": "high",
+      "status": "draft",
+      "content": "",
+      "stale": false,
+      "createdAt": "2026-12-14T05:43:08.555Z",
+      "updatedAt": "2026-12-14T05:43:08.555Z"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "35e638c0-0aa0-4ac8-8e78-a4a8c69e5122",
+      "version": 1,
+      "revision": 1,
+      "contentHash": "fnv1a32:5209488c",
+      "wordCount": 6,
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "volumeId": "7614bd6e-4dd6-4b1f-9c5c-13e5c24a3852",
+      "globalNumber": 5,
+      "volumeNumber": 5,
+      "title": "章5",
+      "content": "玉佩真相揭晓",
+      "userIdea": "玉佩真相揭晓",
+      "memoryDocumentId": "deceaa0a-eb17-4672-bccd-69b4230f4be8",
+      "status": "draft",
+      "reviewStatus": "clear",
+      "reviewReasons": [],
+      "createdAt": "2026-12-14T05:43:08.552Z",
+      "updatedAt": "2026-12-14T05:43:08.553Z"
+    },
+    {
+      "id": "498be19c-907b-4b59-b765-d36a5ef9f638",
+      "version": 1,
+      "revision": 1,
+      "contentHash": "fnv1a32:e1dd8c79",
+      "wordCount": 2,
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "volumeId": "7614bd6e-4dd6-4b1f-9c5c-13e5c24a3852",
+      "globalNumber": 1,
+      "volumeNumber": 1,
+      "title": "章1",
+      "content": "过桥",
+      "userIdea": "过桥",
+      "memoryDocumentId": "587e91c1-f8cf-4887-8a7e-316ecf692b7c",
+      "status": "draft",
+      "reviewStatus": "clear",
+      "reviewReasons": [],
+      "createdAt": "2026-12-14T05:43:08.545Z",
+      "updatedAt": "2026-12-14T05:43:08.547Z"
+    },
+    {
+      "id": "646f2556-a700-4a55-b26f-c44108a9118b",
+      "version": 1,
+      "revision": 1,
+      "contentHash": "fnv1a32:67f29797",
+      "wordCount": 2,
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "volumeId": "7614bd6e-4dd6-4b1f-9c5c-13e5c24a3852",
+      "globalNumber": 4,
+      "volumeNumber": 4,
+      "title": "章4",
+      "content": "送信",
+      "userIdea": "送信",
+      "memoryDocumentId": "97cb2bf0-1ecc-423d-8fe4-4c33a2e22900",
+      "status": "draft",
+      "reviewStatus": "clear",
+      "reviewReasons": [],
+      "createdAt": "2026-12-14T05:43:08.550Z",
+      "updatedAt": "2026-12-14T05:43:08.551Z"
+    },
+    {
+      "id": "a4159f62-c4df-4639-a6a0-c16dc063f3a8",
+      "version": 1,
+      "revision": 1,
+      "contentHash": "fnv1a32:175684af",
+      "wordCount": 2,
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "volumeId": "7614bd6e-4dd6-4b1f-9c5c-13e5c24a3852",
+      "globalNumber": 3,
+      "volumeNumber": 3,
+      "title": "章3",
+      "content": "茶楼",
+      "userIdea": "茶楼",
+      "memoryDocumentId": "f2d7cc3c-1738-436e-a67a-7091f87b6283",
+      "status": "draft",
+      "reviewStatus": "clear",
+      "reviewReasons": [],
+      "createdAt": "2026-12-14T05:43:08.549Z",
+      "updatedAt": "2026-12-14T05:43:08.549Z"
+    },
+    {
+      "id": "da4e40cb-2bd3-4c40-bb08-9129692e0a36",
+      "version": 1,
+      "revision": 1,
+      "contentHash": "fnv1a32:f8224edf",
+      "wordCount": 2,
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "volumeId": "7614bd6e-4dd6-4b1f-9c5c-13e5c24a3852",
+      "globalNumber": 2,
+      "volumeNumber": 2,
+      "title": "章2",
+      "content": "撑船",
+      "userIdea": "撑船",
+      "memoryDocumentId": "e0e4d8e2-98d5-4678-aa24-3975681b723c",
+      "status": "draft",
+      "reviewStatus": "clear",
+      "reviewReasons": [],
+      "createdAt": "2026-12-14T05:43:08.547Z",
+      "updatedAt": "2026-12-14T05:43:08.548Z"
+    }
+  ],
+  "chapterGroups": [],
+  "chapterVersions": [],
+  "contextPacks": [
+    {
+      "id": "8abc22db-8e4c-45cc-821c-cf601332f77b",
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "volumeId": "7614bd6e-4dd6-4b1f-9c5c-13e5c24a3852",
+      "chapterRequestId": "bbca62e6-6300-4422-a32b-37cd1cf1f4a0",
+      "userIdea": "撑船",
+      "selectedDocumentIds": [
+        "e0e4d8e2-98d5-4678-aa24-3975681b723c",
+        "587e91c1-f8cf-4887-8a7e-316ecf692b7c"
+      ],
+      "sourceRefs": [
+        {
+          "sourceType": "volume",
+          "sourceId": "7614bd6e-4dd6-4b1f-9c5c-13e5c24a3852",
+          "revision": 1,
+          "contentHash": "1",
+          "title": "第 1 卷《第一卷》正式计划"
+        },
+        {
+          "sourceType": "document",
+          "sourceId": "e0e4d8e2-98d5-4678-aa24-3975681b723c",
+          "revision": 1,
+          "contentHash": "fnv1a32:f8224edf",
+          "title": "章2 - 章节记忆"
+        },
+        {
+          "sourceType": "document",
+          "sourceId": "587e91c1-f8cf-4887-8a7e-316ecf692b7c",
+          "revision": 1,
+          "contentHash": "fnv1a32:e1dd8c79",
+          "title": "章1 - 章节记忆"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ae6dee1f-297b-45e2-9f25-13a1bebcda63",
+          "title": "本卷正式计划",
+          "sourceDocumentIds": [],
+          "priority": "critical",
+          "content": "# 第 1 卷《第一卷》正式计划\n- 本卷目标：渡河\n- 设定范围：未设定\n- 时间范围：未设定\n- 核心冲突：未设定\n- 关键人物：未设定\n- 关键地点：未设定",
+          "matchReasons": [
+            "卷级目标、边界与冲突"
+          ]
+        },
+        {
+          "id": "632515fa-5704-4f78-a77d-2a2dec5697f2",
+          "title": "章2 - 章节记忆",
+          "sourceDocumentIds": [
+            "e0e4d8e2-98d5-4678-aa24-3975681b723c"
+          ],
+          "priority": "critical",
+          "content": "撑船",
+          "matchReasons": [
+            "当前卷",
+            "最近三章记忆",
+            "关键词命中"
+          ]
+        },
+        {
+          "id": "144d149a-a77a-4881-8585-d54440105de1",
+          "title": "章1 - 章节记忆",
+          "sourceDocumentIds": [
+            "587e91c1-f8cf-4887-8a7e-316ecf692b7c"
+          ],
+          "priority": "critical",
+          "content": "过桥",
+          "matchReasons": [
+            "当前卷",
+            "最近三章记忆"
+          ]
+        }
+      ],
+      "warnings": [],
+      "blockingWarnings": [],
+      "omitted": [],
+      "estimatedTokens": 94,
+      "tokenBudget": 21300,
+      "retrievalPlan": {
+        "neededTypes": [],
+        "keywords": [],
+        "mustInclude": [
+          "孤雁"
+        ],
+        "avoid": [],
+        "reasons": []
+      },
+      "createdAt": "2026-12-14T05:43:08.557Z"
+    },
+    {
+      "id": "e6366243-87c5-4891-87b2-11b933734ae0",
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "volumeId": "7614bd6e-4dd6-4b1f-9c5c-13e5c24a3852",
+      "chapterRequestId": "40355285-9fda-4990-8639-b7b1258441ba",
+      "userIdea": "玉佩",
+      "selectedDocumentIds": [
+        "e0e4d8e2-98d5-4678-aa24-3975681b723c",
+        "587e91c1-f8cf-4887-8a7e-316ecf692b7c",
+        "deceaa0a-eb17-4672-bccd-69b4230f4be8"
+      ],
+      "sourceRefs": [
+        {
+          "sourceType": "volume",
+          "sourceId": "7614bd6e-4dd6-4b1f-9c5c-13e5c24a3852",
+          "revision": 1,
+          "contentHash": "1",
+          "title": "第 1 卷《第一卷》正式计划"
+        },
+        {
+          "sourceType": "document",
+          "sourceId": "e0e4d8e2-98d5-4678-aa24-3975681b723c",
+          "revision": 1,
+          "contentHash": "fnv1a32:f8224edf",
+          "title": "章2 - 章节记忆"
+        },
+        {
+          "sourceType": "document",
+          "sourceId": "587e91c1-f8cf-4887-8a7e-316ecf692b7c",
+          "revision": 1,
+          "contentHash": "fnv1a32:e1dd8c79",
+          "title": "章1 - 章节记忆"
+        },
+        {
+          "sourceType": "document",
+          "sourceId": "deceaa0a-eb17-4672-bccd-69b4230f4be8",
+          "revision": 1,
+          "contentHash": "fnv1a32:5209488c",
+          "title": "章5 - 章节记忆"
+        }
+      ],
+      "sections": [
+        {
+          "id": "262e8126-d025-4cf5-92c5-25a366992768",
+          "title": "本卷正式计划",
+          "sourceDocumentIds": [],
+          "priority": "critical",
+          "content": "# 第 1 卷《第一卷》正式计划\n- 本卷目标：渡河\n- 设定范围：未设定\n- 时间范围：未设定\n- 核心冲突：未设定\n- 关键人物：未设定\n- 关键地点：未设定",
+          "matchReasons": [
+            "卷级目标、边界与冲突"
+          ]
+        },
+        {
+          "id": "3685a074-6e98-4711-bbdd-521e7662a18a",
+          "title": "章2 - 章节记忆",
+          "sourceDocumentIds": [
+            "e0e4d8e2-98d5-4678-aa24-3975681b723c"
+          ],
+          "priority": "critical",
+          "content": "撑船",
+          "matchReasons": [
+            "当前卷",
+            "最近三章记忆"
+          ]
+        },
+        {
+          "id": "24e35c37-c2c0-4052-a0bc-78bd1bd541c9",
+          "title": "章1 - 章节记忆",
+          "sourceDocumentIds": [
+            "587e91c1-f8cf-4887-8a7e-316ecf692b7c"
+          ],
+          "priority": "critical",
+          "content": "过桥",
+          "matchReasons": [
+            "当前卷",
+            "最近三章记忆"
+          ]
+        },
+        {
+          "id": "52d4dbb4-e3af-4e15-88be-87b3873d1fac",
+          "title": "章5 - 章节记忆",
+          "sourceDocumentIds": [
+            "deceaa0a-eb17-4672-bccd-69b4230f4be8"
+          ],
+          "priority": "high",
+          "content": "玉佩真相揭晓",
+          "matchReasons": [
+            "当前卷",
+            "关键词命中"
+          ]
+        }
+      ],
+      "warnings": [],
+      "blockingWarnings": [],
+      "omitted": [],
+      "estimatedTokens": 103,
+      "tokenBudget": 21300,
+      "createdAt": "2026-12-14T05:43:08.555Z"
+    }
+  ],
+  "generationRuns": [
+    {
+      "id": "02b39101-7631-402c-a92f-d7676bc609b0",
+      "version": 1,
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "kind": "volume_planning",
+      "input": {
+        "action": "synthesize_draft",
+        "volumeId": "7614bd6e-4dd6-4b1f-9c5c-13e5c24a3852",
+        "historyLength": 1,
+        "sourceRefs": [
+          {
+            "sourceType": "volume",
+            "sourceId": "7614bd6e-4dd6-4b1f-9c5c-13e5c24a3852",
+            "revision": 1,
+            "contentHash": "1"
+          },
+          {
+            "sourceType": "document",
+            "sourceId": "587e91c1-f8cf-4887-8a7e-316ecf692b7c",
+            "revision": 1,
+            "contentHash": "fnv1a32:e1dd8c79"
+          },
+          {
+            "sourceType": "document",
+            "sourceId": "97cb2bf0-1ecc-423d-8fe4-4c33a2e22900",
+            "revision": 1,
+            "contentHash": "fnv1a32:67f29797"
+          },
+          {
+            "sourceType": "document",
+            "sourceId": "deceaa0a-eb17-4672-bccd-69b4230f4be8",
+            "revision": 1,
+            "contentHash": "fnv1a32:5209488c"
+          },
+          {
+            "sourceType": "document",
+            "sourceId": "e0e4d8e2-98d5-4678-aa24-3975681b723c",
+            "revision": 1,
+            "contentHash": "fnv1a32:f8224edf"
+          },
+          {
+            "sourceType": "document",
+            "sourceId": "f2d7cc3c-1738-436e-a67a-7091f87b6283",
+            "revision": 1,
+            "contentHash": "fnv1a32:175684af"
+          }
+        ]
+      },
+      "output": "{\"goal\":\"寻找失踪的船家\",\"outline\":\"河上起雾，众人走散。\"}",
+      "model": "mock",
+      "createdAt": "2026-12-14T05:43:08.559Z"
+    }
+  ],
+  "contextSnapshots": [],
+  "productionRuns": [],
+  "runArtifacts": [],
+  "candidates": [],
+  "adoptionReceipts": [],
+  "workspaceDrafts": [],
+  "postAdoptionTasks": [
+    {
+      "id": "035c69b9-c860-489d-b3a0-c8ba3fb326e1",
+      "version": 1,
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "chapterId": "646f2556-a700-4a55-b26f-c44108a9118b",
+      "kind": "chapter_memory",
+      "status": "succeeded",
+      "sourceRevision": 1,
+      "sourceContentHash": "fnv1a32:67f29797",
+      "attempts": 1,
+      "createdAt": "2026-12-14T05:43:08.550Z",
+      "updatedAt": "2026-12-14T05:43:08.551Z",
+      "outputDocumentId": "97cb2bf0-1ecc-423d-8fe4-4c33a2e22900"
+    },
+    {
+      "id": "68150ef0-9e7e-4559-aa5b-06b2ac2095c1",
+      "version": 1,
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "chapterId": "35e638c0-0aa0-4ac8-8e78-a4a8c69e5122",
+      "kind": "chapter_memory",
+      "status": "succeeded",
+      "sourceRevision": 1,
+      "sourceContentHash": "fnv1a32:5209488c",
+      "attempts": 1,
+      "createdAt": "2026-12-14T05:43:08.552Z",
+      "updatedAt": "2026-12-14T05:43:08.553Z",
+      "outputDocumentId": "deceaa0a-eb17-4672-bccd-69b4230f4be8"
+    },
+    {
+      "id": "bc2cccac-b13b-46f0-b6d5-abee3fed791e",
+      "version": 1,
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "chapterId": "da4e40cb-2bd3-4c40-bb08-9129692e0a36",
+      "kind": "chapter_memory",
+      "status": "succeeded",
+      "sourceRevision": 1,
+      "sourceContentHash": "fnv1a32:f8224edf",
+      "attempts": 1,
+      "createdAt": "2026-12-14T05:43:08.547Z",
+      "updatedAt": "2026-12-14T05:43:08.548Z",
+      "outputDocumentId": "e0e4d8e2-98d5-4678-aa24-3975681b723c"
+    },
+    {
+      "id": "cc73af1c-c283-4e7c-9027-4613f6209f38",
+      "version": 1,
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "chapterId": "a4159f62-c4df-4639-a6a0-c16dc063f3a8",
+      "kind": "chapter_memory",
+      "status": "succeeded",
+      "sourceRevision": 1,
+      "sourceContentHash": "fnv1a32:175684af",
+      "attempts": 1,
+      "createdAt": "2026-12-14T05:43:08.549Z",
+      "updatedAt": "2026-12-14T05:43:08.549Z",
+      "outputDocumentId": "f2d7cc3c-1738-436e-a67a-7091f87b6283"
+    },
+    {
+      "id": "ce61d67f-6ec1-4876-938d-a13b4baa43b0",
+      "version": 1,
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "chapterId": "498be19c-907b-4b59-b765-d36a5ef9f638",
+      "kind": "chapter_memory",
+      "status": "succeeded",
+      "sourceRevision": 1,
+      "sourceContentHash": "fnv1a32:e1dd8c79",
+      "attempts": 1,
+      "createdAt": "2026-12-14T05:43:08.545Z",
+      "updatedAt": "2026-12-14T05:43:08.547Z",
+      "outputDocumentId": "587e91c1-f8cf-4887-8a7e-316ecf692b7c"
+    }
+  ],
+  "volumePlanningSessions": [
+    {
+      "id": "4b8a01de-cc3c-4acd-8da6-1abbaa15902f",
+      "version": 1,
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "volumeId": "7614bd6e-4dd6-4b1f-9c5c-13e5c24a3852",
+      "messages": [],
+      "createdAt": "2026-12-14T05:43:08.559Z",
+      "updatedAt": "2026-12-14T05:43:08.560Z",
+      "draft": {
+        "goal": "寻找失踪的船家",
+        "settingScope": "",
+        "timeScope": "",
+        "mainConflict": "",
+        "keyCharacters": [],
+        "keyLocations": [],
+        "outline": "河上起雾，众人走散。",
+        "openQuestions": []
+      },
+      "draftSourceRefs": [
+        {
+          "sourceType": "volume",
+          "sourceId": "7614bd6e-4dd6-4b1f-9c5c-13e5c24a3852",
+          "revision": 1,
+          "contentHash": "1"
+        },
+        {
+          "sourceType": "document",
+          "sourceId": "587e91c1-f8cf-4887-8a7e-316ecf692b7c",
+          "revision": 1,
+          "contentHash": "fnv1a32:e1dd8c79"
+        },
+        {
+          "sourceType": "document",
+          "sourceId": "97cb2bf0-1ecc-423d-8fe4-4c33a2e22900",
+          "revision": 1,
+          "contentHash": "fnv1a32:67f29797"
+        },
+        {
+          "sourceType": "document",
+          "sourceId": "deceaa0a-eb17-4672-bccd-69b4230f4be8",
+          "revision": 1,
+          "contentHash": "fnv1a32:5209488c"
+        },
+        {
+          "sourceType": "document",
+          "sourceId": "e0e4d8e2-98d5-4678-aa24-3975681b723c",
+          "revision": 1,
+          "contentHash": "fnv1a32:f8224edf"
+        },
+        {
+          "sourceType": "document",
+          "sourceId": "f2d7cc3c-1738-436e-a67a-7091f87b6283",
+          "revision": 1,
+          "contentHash": "fnv1a32:175684af"
+        }
+      ]
+    }
+  ],
+  "chapterPlans": [
+    {
+      "id": "ccd0f549-fb6b-4735-b7d3-0d433e51f0d3",
+      "version": 1,
+      "revision": 1,
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "chapterId": "498be19c-907b-4b59-b765-d36a5ef9f638",
+      "volumeId": "7614bd6e-4dd6-4b1f-9c5c-13e5c24a3852",
+      "title": "首章",
+      "objective": "启程",
+      "conflict": "时间",
+      "pointOfView": "雨生",
+      "mustHappen": [
+        "渡河"
+      ],
+      "forbiddenReveals": [],
+      "endingHook": "雨",
+      "acceptanceCriteria": [],
+      "status": "completed",
+      "contentHash": "fnv1a32:1b219732",
+      "createdAt": "2026-12-14T05:43:08.558Z",
+      "updatedAt": "2026-12-14T05:43:08.558Z"
+    }
+  ],
+  "storyFacts": [
+    {
+      "id": "e1803a3a-5a67-4227-a690-b8c2f7e2a04f",
+      "version": 1,
+      "revision": 1,
+      "contentHash": "fnv1a32:65595fef",
+      "projectId": "042f952a-0dab-43aa-95f1-2896975ceec0",
+      "volumeId": "7614bd6e-4dd6-4b1f-9c5c-13e5c24a3852",
+      "effectiveVolumeNumber": 1,
+      "effectiveChapterNumber": 1,
+      "kind": "item",
+      "subject": "雨生",
+      "predicate": "持有",
+      "value": "旧印",
+      "knownBy": [
+        "雨生"
+      ],
+      "status": "confirmed",
+      "createdAt": "2026-12-14T05:43:08.557Z",
+      "updatedAt": "2026-12-14T05:43:08.557Z"
+    }
+  ]
+}

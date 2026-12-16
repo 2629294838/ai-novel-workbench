@@ -1,0 +1,34 @@
+.rail {
+  position: absolute;
+  right: 100%;
+  inset-block: 0;
+  width: 36px;
+  overflow: hidden;
+  pointer-events: none;
+}
+.rail.rail button,
+.rail button + button {
+  position: absolute;
+  right: 3px;
+  pointer-events: auto;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  background: #e2eee7;
+  color: #215b50;
+  border: 1px solid #bcd5c9;
+  flex: none;
+  margin: 0;
+}
+
+.rail.rail button:hover,
+.rail.rail button:focus-visible {
+  color: white;
+  background: #216b65;
+}
+@media (max-width: 1000px) {
+  .rail {
+    display: none;
+  }
+}

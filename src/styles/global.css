@@ -1,0 +1,101 @@
+@import "./tokens.css";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: var(--font-size-base);
+  line-height: var(--line-height);
+  background: var(--color-surface-alt);
+}
+
+body {
+  min-width: 320px;
+  color: var(--color-text);
+  background:
+    radial-gradient(circle at 7% 2%, rgba(197, 103, 73, 0.08), transparent 25rem),
+    radial-gradient(circle at 96% 82%, rgba(47, 121, 117, 0.06), transparent 28rem),
+    var(--color-surface-alt);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body::before {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  content: "";
+  opacity: 0.22;
+  background-image: radial-gradient(rgba(52, 44, 35, 0.11) 0.5px, transparent 0.5px);
+  background-size: 5px 5px;
+  mix-blend-mode: multiply;
+}
+
+#root { min-height: 100vh; }
+
+h1,
+h2,
+h3,
+h4 {
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+h1 { font-size: var(--font-size-2xl); line-height: 1.15; }
+h2 { font-size: var(--font-size-xl); line-height: 1.25; }
+h3 { font-size: var(--font-size-lg); line-height: 1.35; }
+
+a { color: var(--color-primary); text-decoration: none; transition: color 160ms ease; }
+a:hover { color: var(--color-primary-hover); }
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  font-size: inherit;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease,
+    box-shadow 160ms ease, transform 160ms ease;
+}
+
+button:active:not(:disabled) { transform: translateY(1px); }
+
+input,
+textarea,
+select {
+  color: var(--color-text);
+  background: rgba(255, 253, 249, 0.78);
+  border-color: var(--color-border);
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+input::placeholder,
+textarea::placeholder { color: #b0afa7; }
+
+input:focus,
+textarea:focus,
+select:focus,
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid rgba(197, 103, 73, 0.2);
+  outline-offset: 2px;
+}
+
+:disabled { cursor: not-allowed; opacity: 0.58; }
+
+::selection { color: var(--color-ink); background: #f2c9b8; }
+
+body:has(dialog[open]) {overflow:hidden}
+:focus-visible {outline:2px solid var(--color-accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce) {
+  *,*::before,*::after {animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}

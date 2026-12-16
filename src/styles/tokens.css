@@ -1,0 +1,56 @@
+:root {
+  /* Editorial ink + warm paper palette */
+  --color-primary: #ad4e33;
+  --color-primary-hover: #903d28;
+  --color-primary-light: #f7e5dc;
+  --color-primary-contrast: #fffaf6;
+  --color-accent: #216b65;
+  --color-accent-light: #dcefea;
+  --color-ink: #1c3038;
+  --color-surface: #fffdf8;
+  --color-surface-elevated: #fffefa;
+  --color-surface-alt: #f3efe8;
+  --color-surface-hover: #f8eee8;
+  --color-bg: #f3efe8;
+  --color-text: #24313a;
+  --color-text-secondary: #66737b;
+  --color-text-muted: #6a7678;
+  --color-border: #e4dfd6;
+  --color-border-strong: #d6cbbf;
+  --color-border-focus: #ad4e33;
+  --color-danger: #c94d4d;
+  --color-danger-hover: #a93b3b;
+  --color-warning: #bd7a2c;
+  --color-success: #37816d;
+
+  --space-xs: 5px;
+  --space-sm: 9px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 72px;
+
+  --font-sans: "Avenir Next", "PingFang SC", "Noto Sans SC", "Segoe UI", sans-serif;
+  --font-display: "Iowan Old Style", "Palatino Linotype", "Songti SC", "Noto Serif CJK SC", "SimSun", serif;
+  --font-mono: "SF Mono", "Fira Code", "Roboto Mono", monospace;
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-base: 15px;
+  --font-size-lg: 18px;
+  --font-size-xl: 24px;
+  --font-size-2xl: 34px;
+  --line-height: 1.65;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+  --shadow-sm: 0 1px 2px rgba(56, 44, 32, 0.04), 0 4px 12px rgba(56, 44, 32, 0.035);
+  --shadow-md: 0 8px 24px rgba(56, 44, 32, 0.08), 0 2px 6px rgba(56, 44, 32, 0.04);
+  --shadow-lg: 0 20px 48px rgba(44, 37, 29, 0.12), 0 5px 12px rgba(44, 37, 29, 0.05);
+
+  --sidebar-width: clamp(176px, 14.5vw, 216px);
+  --page-inset: clamp(14px, 2vh, 22px);
+  --header-height: 56px;
+}

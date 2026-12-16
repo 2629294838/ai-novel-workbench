@@ -1,0 +1,219 @@
+.page {
+  max-width: 1220px;
+  margin: 0 auto;
+  color: var(--color-ink);
+  overflow-wrap: anywhere;
+}
+.page header,
+.row {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.page header {
+  padding: 0 2px 22px;
+}
+.page h1,
+.page h2,
+.page h3 {
+  margin: 6px 0;
+  font-family: var(--font-display);
+}
+.page h1 {
+  font-size: clamp(32px, 4vw, 46px);
+  letter-spacing: -0.04em;
+}
+.page h2 {
+  font-size: 23px;
+}
+.page h3 {
+  font-size: 19px;
+}
+.page small,
+.page a {
+  color: var(--color-primary);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+.page p,
+.page summary {
+  margin: 8px 0;
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+  font-size: 13px;
+}
+.page summary {
+  cursor: pointer;
+}
+.layout {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: minmax(240px, 0.8fr) minmax(0, 2fr);
+}
+.layout > * {
+  min-width: 0;
+}
+.page section,
+.dialog {
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: var(--shadow-sm);
+  background: #fffdf9;
+  color: var(--color-ink);
+}
+.page section {
+  margin-bottom: 16px;
+}
+.page article {
+  padding: 17px 0 8px;
+  border-top: 1px solid var(--color-border);
+}
+.page article:first-of-type {
+  margin-top: 18px;
+}
+.fields {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 12px;
+  align-items: end;
+}
+.page label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  margin: 12px 0;
+}
+.page input:not([type="checkbox"]),
+.page textarea,
+.page select,
+.page button {
+  max-width: 100%;
+  min-width: 0;
+  padding: 9px 11px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: 8px;
+  background: #fffefa;
+  color: var(--color-ink);
+  font: inherit;
+  font-size: 13px;
+}
+.page input:not([type="checkbox"]),
+.page textarea,
+.page select {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+}
+.page button {
+  cursor: pointer;
+}
+.page button:hover,
+.page button:focus-visible {
+  color: var(--color-primary);
+  border-color: currentColor;
+}
+.page button.primary {
+  background: var(--color-primary);
+  border-color: transparent;
+  color: white;
+  font-weight: 700;
+}
+.page button.primary:hover {
+  background: var(--color-primary-hover);
+}
+.page button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.page blockquote {
+  padding: 12px 16px;
+  margin: 12px 0;
+  background: #f3f5ef;
+  color: #305957;
+  border-left: 3px solid #7a9f8f;
+  line-height: 1.8;
+  white-space: pre-wrap;
+}
+.page .notice {
+  background: #f8f0e7;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+}
+.row {
+  margin: 10px 0;
+}
+.page article .row {
+  justify-content: flex-end;
+  gap: 6px;
+}
+.page .empty {
+  padding: 55px 20px;
+  border: 1px dashed var(--color-border-strong);
+  border-radius: 10px;
+  text-align: center;
+}
+.dialog {
+  margin: auto;
+  width: min(780px, 94vw);
+  max-height: 90dvh;
+  overscroll-behavior: contain;
+}
+.dialog::backdrop {
+  background: #302c255c;
+}
+.dialog > .row:first-child {
+  position: sticky;
+  top: -22px;
+  background: #fffdf9;
+  padding: 10px 0;
+  margin: 0;
+  z-index: 1;
+  border-bottom: 1px solid var(--color-border);
+}
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .fields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 560px) {
+  .fields {
+    grid-template-columns: 1fr;
+  }
+  .page section,
+  .dialog {
+    padding: 15px;
+  }
+  .dialog > .row:first-child {
+    top: -15px;
+  }
+}
+
+.page .vector {
+  background: linear-gradient(142deg, #f1f5ee, #fffdf9 78%);
+}
+.vector progress {
+  width: 100%;
+  height: 7px;
+  accent-color: var(--color-primary);
+}
+.vector .row {
+  gap: 8px;
+}
+.vector details {
+  margin: 12px 0;
+}
+.page button.erase {
+  color: #974c35;
+}

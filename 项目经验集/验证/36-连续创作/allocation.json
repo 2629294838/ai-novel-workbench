@@ -1,0 +1,134 @@
+[
+  {
+    "group": "当前",
+    "test": "stage4-baseline.test",
+    "ms": 20968,
+    "rows": [
+      {
+        "group": "合计",
+        "split": "tune",
+        "n": 40,
+        "answers": 37,
+        "A": 0,
+        "B": 0.7837837837837838,
+        "C": 1,
+        "included": 1,
+        "falseB": 0,
+        "falseC": 0
+      },
+      {
+        "group": "合计",
+        "split": "holdout",
+        "n": 60,
+        "answers": 56,
+        "A": 0,
+        "B": 0.8035714285714286,
+        "C": 1,
+        "included": 1,
+        "falseB": 0,
+        "falseC": 1
+      }
+    ]
+  },
+  {
+    "group": "当前",
+    "test": "stage5-settings.bench",
+    "ms": 80520,
+    "rows": [
+      {
+        "split": "dev",
+        "retrieval": "hybrid",
+        "group": "合计",
+        "n": 20,
+        "fixed": 32,
+        "missing": 0,
+        "relevant": 20,
+        "recall10": 19,
+        "inPack": 19,
+        "extras": 4,
+        "falseAnswers": 2,
+        "blocked": 0
+      },
+      {
+        "split": "holdout",
+        "retrieval": "hybrid",
+        "group": "合计",
+        "n": 30,
+        "fixed": 48,
+        "missing": 0,
+        "relevant": 30,
+        "recall10": 30,
+        "inPack": 30,
+        "extras": 11,
+        "falseAnswers": 0,
+        "blocked": 0
+      }
+    ]
+  },
+  {
+    "group": "分配后互借",
+    "test": "stage4-baseline.test",
+    "ms": 19792,
+    "rows": [
+      {
+        "group": "合计",
+        "split": "tune",
+        "n": 40,
+        "answers": 37,
+        "A": 0,
+        "B": 0.7837837837837838,
+        "C": 1,
+        "included": 1,
+        "falseB": 0,
+        "falseC": 0
+      },
+      {
+        "group": "合计",
+        "split": "holdout",
+        "n": 60,
+        "answers": 56,
+        "A": 0,
+        "B": 0.8035714285714286,
+        "C": 1,
+        "included": 1,
+        "falseB": 0,
+        "falseC": 1
+      }
+    ]
+  },
+  {
+    "group": "分配后互借",
+    "test": "stage5-settings.bench",
+    "ms": 81239,
+    "rows": [
+      {
+        "split": "dev",
+        "retrieval": "hybrid",
+        "group": "合计",
+        "n": 20,
+        "fixed": 32,
+        "missing": 0,
+        "relevant": 20,
+        "recall10": 19,
+        "inPack": 19,
+        "extras": 4,
+        "falseAnswers": 2,
+        "blocked": 0
+      },
+      {
+        "split": "holdout",
+        "retrieval": "hybrid",
+        "group": "合计",
+        "n": 30,
+        "fixed": 48,
+        "missing": 0,
+        "relevant": 30,
+        "recall10": 30,
+        "inPack": 30,
+        "extras": 11,
+        "falseAnswers": 0,
+        "blocked": 0
+      }
+    ]
+  }
+]

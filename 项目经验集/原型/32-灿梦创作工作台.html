@@ -1,0 +1,607 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>灿梦 · 潮汐邮局 · 交互原型</title>
+<style>
+:root {
+  --ink:#1c3038; --ink2:#354a50; --muted:#62716f; --hair:#e4dfd6; --paper:#fffcf6;
+  --soft:#f5f2eb; --red:#ad4e33; --red2:#943b25; --blush:#f9e9df;
+  --sea:#216b65; --mint:#e2f0eb; --gold:#905e1e; --shadow:0 12px 40px #1831371a;
+  --song:"Songti SC","Noto Serif CJK SC","STSong","Iowan Old Style",serif;
+  font:15px/1.58 "Avenir Next","PingFang SC","Noto Sans CJK SC",sans-serif;color:var(--ink);background:var(--paper);
+}
+*{box-sizing:border-box}
+body,h1,h2,h3,h4,p,blockquote,figure{margin:0}
+body{overflow:hidden}
+button,input,textarea,select{font:inherit;color:inherit}
+button,a{-webkit-tap-highlight-color:transparent}
+button{border:1px solid transparent;background:transparent;cursor:pointer;display:inline-flex;gap:7px;align-items:center;justify-content:center;padding:7px 11px;min-height:34px;border-radius:8px;line-height:1.4;font-size:14px;white-space:nowrap;transition:background .16s,color .16s,border-color .16s}
+button:hover{background:#142c3510}button:disabled{opacity:.46;cursor:default}
+:focus-visible{outline:2px solid #ba6446;outline-offset:2px}
+.primary{background:var(--red);color:white;border-color:var(--red)}
+.primary:hover{background:var(--red2)}.line{border-color:#d9d5cc;background:#fffdf9}
+.ghost{color:var(--muted)}.sea{background:var(--mint);color:var(--sea)}
+.danger{color:var(--red2)}.subtle{font-size:13px;min-height:29px;padding:4px 7px}
+.icon{padding:6px;min-width:34px;flex-shrink:0}
+svg{display:block;flex-shrink:0}.ico{width:17px;height:17px}
+h1,h2,h3{line-height:1.4;text-wrap:balance}
+h1{font:700 29px/1.4 var(--song);letter-spacing:.035em}h2{font-size:19px}h3{font-size:16px}
+p{font-size:14px}small,.small{font-size:13px;color:var(--muted)}
+em,.ok{font-style:normal;color:var(--sea)}strong{font-weight:600}
+.row,.between,.actions,.bar,.top,.inline{display:flex;align-items:center;gap:9px}
+.between{justify-content:space-between}.actions{justify-content:flex-end;flex-wrap:wrap}
+.fill{flex:1;min-width:0}.stack{display:grid;align-content:start;gap:15px;min-width:0}
+.full{width:100%}.wrap{flex-wrap:wrap}.scroll{overflow:auto;min-height:0;scrollbar-width:thin;scrollbar-color:#d5d3ca transparent;overscroll-behavior:contain}
+input:not([type=checkbox]),textarea,select{background:#fffefa;border:1px solid #d9d5cc;border-radius:7px;padding:8px 10px;max-width:100%;min-width:0}
+input:not([type=checkbox]),textarea{width:100%}textarea{resize:vertical;line-height:1.8}
+input[type=checkbox]{accent-color:var(--sea);width:17px;height:17px;flex-shrink:0;margin:0;cursor:pointer}
+label{font-size:14px;font-weight:500;display:grid;gap:5px}
+label.row{cursor:pointer}
+#app{height:100vh;height:100dvh;display:grid;grid-template-columns:202px minmax(0,1fr);position:relative}
+#app.compact{grid-template-columns:62px minmax(0,1fr)}
+#app.focus{grid-template-columns:minmax(0,1fr)}
+#app.focus nav,.focus .noFocus,.mobile{display:none}
+nav{min-height:0;background:linear-gradient(155deg,#1e353c,#14262e 58%,#19323b);color:#deebe7;display:flex;flex-direction:column;overflow:auto;scrollbar-width:none;z-index:5}
+.brand{display:flex;min-height:65px;gap:10px;align-items:center;padding:0 16px 0 20px;font:700 23px var(--song);letter-spacing:.06em;color:#fff8ec;border-bottom:1px solid #ffffff13}
+.brand button{margin-left:auto;color:#bccdcd}
+.logo{color:#f3a584}.brand .ico{width:18px;height:18px}
+nav button{justify-content:flex-start;color:#cbdbda;min-height:41px;gap:13px;padding:8px 15px;flex-shrink:0;font-weight:450}
+nav button:hover{background:#f8efe411;color:#fff}
+nav .on{background:#ab5039;color:#fff9f0;box-shadow:inset 0 1px #ffffff17}
+.navlinks{display:grid;gap:4px;padding:0 11px}nav .ico{width:18px;height:18px}
+.group{font-size:11.5px;letter-spacing:.12em;color:#9bafaf;margin:21px 15px 5px}
+.jacket{min-height:125px;position:relative;margin:15px 13px 3px;overflow:hidden;border-radius:8px;border:1px solid #b6d1cc30;background:#31555e;box-shadow:0 4px 12px #0b19232b}
+.jacket svg{position:absolute;bottom:0;inset-inline:0;height:100%;width:100%}
+.jacket b,.jacket small{display:block;position:relative;padding-left:14px;color:#fff5dc}
+.jacket b{font:700 20px var(--song);letter-spacing:.075em;margin:13px 0 4px}.jacket small{font:12px var(--song);letter-spacing:.15em}
+.trial{margin-top:auto;display:flex;align-items:center;gap:3px;padding:20px 14px 14px;color:#adc1c1;font-size:12px}
+.trial button{margin-left:auto;min-height:30px}.trial .ico{width:15px;height:15px}
+.compact nav span,.compact .jacket,.compact .group,.compact .logo{display:none}
+.compact .brand,.compact .trial{padding:8px;justify-content:center}
+.compact nav button{justify-content:center;padding:6px;margin:0}
+.compact .navlinks{padding:10px 8px;gap:10px}
+main,.editor,.pane,.workspace,.work,.board{min-width:0;min-height:0;display:flex;flex-direction:column}
+.top{height:59px;flex-shrink:0;border-bottom:1px solid var(--hair);padding:0 20px;background:#fffdf9;justify-content:space-between}
+.crumb{min-width:0;overflow:hidden;font-size:14px;color:var(--muted);white-space:nowrap;gap:12px}
+.crumb b{color:var(--ink);font-weight:550}.crumb .ico{width:14px;opacity:.65}
+.crumb button{padding-inline:4px;color:var(--ink)}.top .actions{flex-wrap:nowrap}
+.top .primary{padding-inline:16px}
+.sep{height:17px;width:1px;background:var(--hair);margin:0 3px}
+.work{flex:1;display:grid;grid-template-columns:minmax(0,1fr) clamp(330px,26vw,390px)}
+.work.solo{grid-template-columns:minmax(0,1fr)}
+.workspace,.editor{flex:1}
+.bar{min-height:47px;gap:16px;padding:0 22px;border-bottom:1px solid var(--hair);background:#f9f7f1;flex-shrink:0}
+.tab{min-height:46px;align-self:stretch;padding:0 3px;border-radius:0;border:0;border-bottom:2px solid transparent;color:var(--muted)}
+.tab.active{color:var(--red);border-color:var(--red);font-weight:600}
+.page{flex:1;position:relative;background-color:#fffdf8;background-image:linear-gradient(90deg,#88613504,transparent 15%,transparent 85%,#88613503)}
+.sheet{max-width:856px;margin:auto;padding:clamp(25px,4.6vh,46px) clamp(42px,5.3vw,88px) 82px;position:relative}
+.titleRow{display:flex;align-items:center;justify-content:space-between;position:relative;margin:0 0 23px}
+.eyebrow{font-size:12px;letter-spacing:.16em;color:var(--red);font-weight:600}
+.titleRow h1{font-size:31px;margin-top:5px;letter-spacing:.08em}
+.stamp{width:123px;height:77px;transform:rotate(-9deg);color:#b4583b;opacity:.69}
+.prose{font:18px/2.03 var(--song);letter-spacing:.055em;overflow-wrap:anywhere;color:#243438}
+.prose p{font:inherit;margin:0 0 .82em;text-align:justify;text-indent:2em;position:relative;scroll-margin:72px}
+.prose p[contenteditable=true]{cursor:text;outline:none}
+.prose p[contenteditable=true]:focus{background:#f6f0e6;box-shadow:-4px 0 var(--gold)}
+.prose ::selection{background:#d2e8df}
+mark{background:#f6dbcc99;color:inherit;border-bottom:1.7px solid #c76a43;padding:2px 0;cursor:pointer}
+mark.gold{background:#f8ebc5a0;border-color:#b99645}mark.hot{background:#f8d6c4}
+.mark{position:absolute;left:calc(100% + 12px);top:5px;font:600 12px/1.2 "Avenir Next",sans-serif;color:var(--red);background:var(--blush);border:1px solid #ecc5b1;min-height:22px;height:22px;width:22px;padding:0;border-radius:50% 50% 50% 3px;text-indent:0}
+.mark.gold{background:#f9eecf;color:var(--gold);border-color:#e5d6b5}
+.foot{display:flex;gap:15px;align-items:center;border-top:1px solid var(--hair);padding:6px 24px;font-size:12.5px;color:var(--muted);min-height:39px;background:#fcfbf7}
+.progress{height:4px;width:75px;border-radius:4px;background:#e4e6dc;overflow:hidden}
+.progress i{display:block;height:100%;background:var(--sea)}
+.pane{background:#f6f4ef;border-left:1px solid var(--hair)}
+.paneHead{padding:13px 16px 13px 20px;border-bottom:1px solid var(--hair);background:#faf9f5}
+.paneHead h2{font-size:17px}.paneHead .ico{color:var(--sea)}
+.paneBody{padding:18px;flex:1}
+.paneFooter{border-top:1px solid var(--hair);padding:13px 18px 16px;display:grid;gap:9px;background:#faf9f5}
+.paneFooter .primary,.wide{min-height:42px}
+.label{display:inline-flex;align-items:center;gap:5px;border-radius:5px;background:#efede8;padding:3px 7px;font-size:12px;color:#52615f;line-height:1.5;font-weight:500;white-space:nowrap}
+.label.amber{background:#faedcc;color:#805719}.label.red{background:#f9e5da;color:#9d4328}
+.label.green{background:var(--mint);color:#1f625b}
+.summary{display:flex;gap:9px;align-items:center;margin:6px 0 13px;font-size:13px;color:var(--muted)}
+.summary b{font:600 23px "Avenir Next",sans-serif;color:var(--ink)}.summary em{margin-left:auto}
+.card{background:#fffefb;border:1px solid var(--hair);border-radius:11px;padding:15px;min-width:0}
+.issue{margin-bottom:12px;padding:14px;transition:border-color .2s}
+.issue.active{border-color:#c77d61;box-shadow:0 2px 8px #78321b0c}
+.issue.amber.active{border-color:#c09946}
+.issue h3{font-size:15px;margin:9px 0 5px}
+.issue p{color:#536262;font-size:13.5px;line-height:1.7}
+.issue blockquote,.quote{background:#f6f3ec;border-left:2px solid #bc9c81;padding:8px 11px;font:15px/1.65 var(--song);margin:10px 0}
+.issue .row .subtle{padding-inline:0}
+.issue .between:last-child{margin-top:9px}
+.diff{line-height:1.9;font-family:var(--song);margin:10px 0}
+del,ins{display:block;font-size:16px;padding:8px 10px;border-radius:6px}
+del{background:#fbeae5;color:#8c4132}ins{background:#e5f2eb;color:#19594a;text-decoration:none;margin-top:5px}
+.message{padding:10px 12px;border-radius:7px;background:var(--mint);color:var(--sea);font-size:13px}
+.empty{padding:22px 4px;display:grid;gap:13px;justify-items:start}
+.empty .ico{height:27px;width:27px}
+
+.board{flex:1;overflow:auto}
+.pad{width:min(1140px,100%);margin:0 auto;padding:26px clamp(20px,3.2vw,50px) 50px}
+.head{margin-bottom:22px}.head p{margin-top:6px;color:var(--muted)}
+.columns{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(302px,1fr);gap:21px;align-items:start}
+.table{background:#fffefa;border:1px solid var(--hair);border-radius:10px;overflow:hidden}
+.item{display:flex;align-items:flex-start;gap:12px;padding:16px;border-bottom:1px solid var(--hair)}
+.item:last-child{border-bottom:none}.item.selected{background:#f9efe7;box-shadow:inset 3px 0 var(--red)}
+.item input[type=checkbox]{margin-top:5px}
+.item .text{white-space:normal;display:block;text-align:left;padding:0;overflow-wrap:anywhere}
+.item .text:hover{background:none;color:var(--red)}
+.item strong{font-size:15px}.item p{margin-top:7px;color:var(--muted);font-size:13.5px}
+.pad h3{margin-bottom:5px}.pad .card{padding:20px}
+hr{border:0;border-top:1px solid var(--hair);width:100%;margin:4px 0}
+.steps{border-left:1px solid #adbfbb;margin:3px 0 3px 8px;padding-left:20px}
+.step{position:relative;padding-bottom:19px}.step:last-child{padding-bottom:0}
+.step:before{position:absolute;content:'';top:5px;left:-26px;width:9px;height:9px;border-radius:9px;border:1px solid #44847c;background:#fbfaf6;box-shadow:0 0 0 4px #fffefa}
+.step:last-child:before{background:#2b766f}.step p{margin-top:4px}
+.map{width:100%;height:auto;max-height:255px}
+.water{color:#f7ede0;position:relative;overflow:hidden;border-radius:10px;background:#31535e;padding:22px;display:flex;flex-direction:column;justify-content:center;gap:6px;min-height:145px}
+.water svg{position:absolute;right:0;top:0;width:min(78%,285px);height:100%;mask-image:linear-gradient(90deg,transparent,#000 82%)}.water p{width:65%;font-size:13px}.water h2{text-shadow:0 2px 3px #163238}
+.water>*:not(svg){position:relative}.water h2{font:700 25px var(--song);letter-spacing:.1em}.water small{color:#f7ede0}
+.dialog{border:1px solid #e0d8cc;background:#fffdf8;color:inherit;border-radius:14px;box-shadow:0 24px 90px #0d192c3b;padding:0;width:min(510px,94vw);max-height:86dvh}
+.dialog::backdrop{background:#142d3570;backdrop-filter:blur(2px)}
+.dialog>.between{padding:13px 14px 13px 21px;border-bottom:1px solid var(--hair)}
+.body{padding:20px;overflow:auto;max-height:calc(86dvh - 64px)}
+.dialog p,.body small,.card p{overflow-wrap:anywhere}
+.toast{position:fixed;bottom:56px;left:50%;transform:translateX(-50%);background:var(--ink);border-radius:9px;color:white;font-size:14px;box-shadow:var(--shadow);padding:12px 17px;z-index:20;max-width:min(550px,92%);width:max-content;pointer-events:none}
+.pop{position:fixed;z-index:7;border-radius:8px;padding:4px;color:#fff;background:var(--ink);box-shadow:var(--shadow)}
+.pop button:hover{background:#ffffff1c}.pop button{font-size:13px}
+[hidden]{display:none!important}
+@keyframes appear{from{opacity:.28;transform:translateY(5px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:no-preference){.paneBody,.pad,.dialog[open]{animation:appear .21s ease-out}}
+@media(min-width:1520px){#app:not(.focus,.compact){grid-template-columns:218px minmax(0,1fr)}.prose{font-size:19px}.sheet{max-width:940px}}
+@media(max-width:1220px){#app:not(.focus,.compact){grid-template-columns:176px minmax(0,1fr)}.bar{gap:10px;padding:0 14px}.sheet{padding-inline:38px}.top{padding:0 14px}.bar button{font-size:13px}.tabletHide{display:none}.paneBody{padding:14px}.prose{font-size:17px}}
+@media(max-height:730px){.brand{min-height:53px}.jacket{min-height:103px;margin-top:11px}.group{margin-top:10px}nav button{min-height:36px}.sheet{padding-top:22px}.top{height:52px}}
+@media(max-width:1050px){
+  #app:not(.focus){grid-template-columns:minmax(0,1fr)}.desktop{display:none}.mobile{display:inline-flex}
+  #app nav{display:none}#app.drawer nav{display:flex;position:fixed;inset:0 auto 0 0;width:225px;box-shadow:0 0 54px #11232644;z-index:10}
+  .backdrop{position:fixed;inset:0;background:#15252b44;z-index:8}
+  .sheet{padding-inline:44px}.columns{grid-template-columns:1fr 1fr}.top{gap:6px}.titleRow h1{font-size:26px}
+}
+@media(max-width:800px){
+  .work{grid-template-columns:minmax(0,1fr)}.pane{position:fixed;z-index:6;inset:auto 0 0 auto;width:min(400px,100%);box-shadow:var(--shadow);height:100dvh;border-left:1px solid var(--hair)}
+  .columns{grid-template-columns:minmax(0,1fr)}.head{align-items:flex-start;flex-wrap:wrap;gap:14px}.pad{padding:18px}.crumb{gap:6px}.bar{overflow:auto;scrollbar-width:none}
+}
+@media(max-width:640px){
+  .phoneHide,.tabletHide{display:none}.top{padding:0 9px;height:51px}.top .actions{gap:3px}.top .primary{padding-inline:10px}.top .crumb{gap:3px}
+  .top .crumb button{font-size:13px;max-width:50vw;overflow:hidden;text-overflow:ellipsis}
+  .bar{min-height:43px;padding:0 12px;gap:12px}.tab{min-height:42px;gap:4px}.sheet{padding:20px 32px 70px 18px}
+  .titleRow{margin-bottom:14px}.titleRow h1{font-size:23px}.stamp{width:79px;height:58px}
+  .prose{font-size:17px;letter-spacing:.023em;line-height:1.94}.mark{left:calc(100% + 5px);width:20px;height:20px;min-height:20px}
+  .foot .progress{display:none}.foot .row{gap:5px;white-space:nowrap}.foot .subtle{padding:4px 6px}.foot{padding:6px 10px;gap:6px;font-size:12px;min-height:41px;padding-bottom:calc(6px + env(safe-area-inset-bottom))}
+  .pane{width:100%;height:min(76dvh,630px);border-radius:17px 17px 0 0;overflow:hidden;border:1px solid var(--hair);box-shadow:0 -9px 42px #18313730}
+  .paneHead{padding:9px 13px}.paneFooter{padding:10px 14px calc(12px + env(safe-area-inset-bottom))}
+  .paneBody{padding:12px 14px}.foot .subtle .ico{display:none}.summary{margin-bottom:10px}.pad .card,.item{padding:13px}.pad{padding:17px 13px 60px}
+  .head h1{font-size:24px}.head .actions{justify-content:flex-start}.item .actions{gap:3px}
+  .columnPhone{flex-direction:column;align-items:stretch}.pad .between{flex-wrap:wrap}
+  .card .between{flex-wrap:wrap}.dialog .body{padding:16px}.dialog .actions{gap:5px}
+  .issue{padding:12px}.row.wrap{gap:6px}select{font-size:14px}
+  button{min-height:36px}.subtle{min-height:32px}.progress{width:42px}.pop button{padding:6px 9px}
+}
+
+nav .on:hover{background:#9b442f}
+@media(max-width:380px){.foot {gap:2px}.foot .label,.foot .subtle{font-size:11.5px}.foot .row{gap:4px}.foot .subtle{padding-inline:4px}}
+@media(max-width:800px){.bar .tab{flex-shrink:0}.mobileReview{min-width:0}}
+@media(min-width:801px){.work .editor:not(:only-child) .sheet{max-width:890px}}
+.mark:before{content:attr(data-no)}.mark{user-select:none}
+
+@media(min-width:1051px){.board .head{margin-bottom:8px}.board .head h1{font-size:27px}.board .pad{padding-top:20px}.board .columns>.card.stack{gap:12px}.board label input:not([type=checkbox]){padding:7px 10px}}
+</style>
+<div id="app"></div>
+<dialog id="modal" class="dialog" aria-labelledby="dialogTitle"></dialog>
+<div id="toast" class="toast" role="status" hidden></div>
+<div id="pop" class="pop" hidden></div>
+<script>
+'use strict';
+(()=>{
+const $ = selector => document.querySelector(selector);
+const esc = text => String(text??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const paths={
+ book:'M12 6Q7 2 2 5v15q5-3 10 0 5-3 10 0V5q-5-3-10 1v14',
+ chat:'M20 12v6a2 2 0 0 1-2 2H9l-6 2V7q0-3 3-3h5M16 1q.8 5 6 6-5 .7-6 6-1-5-6-6 5-1 6-6ZM7 15h6',
+ edit:'m15 5 4 4m-16 12 5-1L22 6l-4-4L4 16zM12 21h9',
+ map:'M4 4h6v5H4zM14 15h6v5h-6zM10 6h6a3 3 0 0 1 0 6H7a3 3 0 0 0 0 6h7',
+ users:'M15 21v-2q0-4-6-4t-6 4v2M5 7a4 4 0 1 0 8 0 4 4 0 1 0-8 0M16 4q6 4 0 7m1 4q5 1 4 6',
+ file:'M4 3h11l5 5v13H4zM14 3v6h6M8 13h8M8 17h6',
+ library:'M3 3h4v18H3zM10 3h3v18h-3zM16 4l3-1 4 17-3 1z',
+ settings:'M3 6h9m5 0h4M3 18h3m5 0h10M12 6a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0M6 18a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0',
+ folder:'M2 5h8l2 3h10v13H2zM2 11h20',
+ audit:'M9 5H5v16h14V5h-4M9 3h6v4H9zm-1 11 3 3 5-6',
+ panel:'M3 4h18v16H3zM9 4v16M15 10l-2 2 2 2',
+ check:'M4 12l5 5L20 6', plus:'M12 4v16M4 12h16', down:'m6 9 6 6 6-6', next:'m9 5 7 7-7 7', prev:'m15 5-7 7 7 7',
+ locate:'M12 1v5m0 12v5M1 12h5m12 0h5M4 12a8 8 0 1 0 16 0 8 8 0 1 0-16 0M10 12h4',
+ focus:'M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5',close:'m5 5 14 14M5 19 19 5', undo:'M3 10h12q7 0 5 7-1 3-7 3M8 5l-5 5 5 5',
+ clock:'M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0m9-5v6l4 2',
+ spark:'M10 4q1 8 8 9-7 1-8 9-1-8-8-9 7-1 8-9Zm9-3v6m-3-3h6',
+ pin:'m16 2 6 6-4 1-5 6-1 4-7-7 4-1 6-5zM3 21l5-5',
+ menu:'M3 5h18M3 12h18M3 19h18',refresh:'M4 7a9 9 0 1 1-1 8M4 2v6h6',
+ arrow:'M3 12h18m-7-7 7 7-7 7',upload:'M4 15v6h16v-6m-8 1V2m-6 6 6-6 6 6',
+ eye:'M2 12q10-15 20 0-10 15-20 0ZM9 12a3 3 0 1 0 6 0 3 3 0 1 0-6 0',
+ trash:'M3 6h18M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7m4-7v7',
+};
+const icon=name=>name?`<svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[name]}"/></svg>`:'';
+const btn=(a,t,i='',c='',extra='')=>`<button type="button" data-act="${a}" class="${c}" ${extra}>${icon(i)}${t}</button>`;
+const ib=(a,t,i,c='')=>btn(a,'',i,'icon '+c,`aria-label="${t}" title="${t}"`);
+const tag=(text,c='')=>`<span class="label ${c}">${text}</span>`;
+const toast=msg=>{const el=$('#toast');el.textContent=msg;el.hidden=false;clearTimeout(toast.timer);toast.timer=setTimeout(()=>el.hidden=true,2700)};
+const modal=$('#modal');
+function dialog(title,body){
+ modal.innerHTML=`<div class="between"><h2 id="dialogTitle">${title}</h2>${ib('close','关闭窗口','close')}</div><div class="body stack">${body}</div>`;
+ if(!modal.open)modal.showModal();
+}
+const actions=(a,t,extra='')=>`<div class="actions">${btn('close','取消')}${btn(a,t,'','primary',extra)}</div>`;
+
+// 《潮汐邮局》演示书封。所有图形在本地绘制。
+function coast(){
+ return `<svg viewBox="0 0 260 175" preserveAspectRatio="none" aria-hidden="true">
+ <path fill="#577d80" d="M0 68 29 79 51 76 89 98 130 91 164 103 177 112 0 129Z"/>
+ <path fill="#345d65" d="M0 82 41 95 58 90 101 111 146 113 0 127Z"/>
+ <path fill="#92aca5" d="M0 116H260V175H0z"/>
+ <path fill="#faddae" d="M186 59 63 89 188 65Z" opacity=".52"/>
+ <circle cx="215" cy="40" r="17" fill="#f4c789"/>
+ <g fill="#f5e3c9"><path d="M182 111 187 68H202L207 111Z"/><path d="M188 54h14v11h-14z"/></g>
+ <path fill="#b75f45" d="M184 89h20l1 10h-22zm-1-36 12-10 12 10Z"/>
+ <path fill="#1b373f" d="M195 39h1v8h-1zM182 64h25v4h-25zm7-10h2v10h-2zm10 0h2v10h-2zm-6 18h4v7h-4zm0 27h5v12h-5z"/>
+ <path fill="#24444a" d="M260 87 228 105 210 103 204 109 173 106 154 114 137 116 124 127 172 132 260 133Z"/>
+ <path fill="#47737a" d="M0 133q40 8 95-1t165 1v42H0z"/>
+ <path fill="#1c3e49" d="M0 108 27 116 49 130 86 145 152 153 83 158 45 167 0 166Z"/>
+ <path fill="none" stroke="#e5d9b7" stroke-width="1.6" d="M82 122h38m-71-3h24m-13 10h42m-8 9h32m-3 6h45m-36-7h21m16 19h66m-94 9h36m29-22h43M82 171h49"/>
+ <path fill="none" stroke="#e1ceab" stroke-width="1.6" d="M124 35q5 1 8 5 3-7 11-9m-4 17q6-1 8 3 3-6 8-6M86 64q3-2 7 2 3-5 8-5"/>
+ </svg>`
+}
+function stamp(){return `<svg class="stamp" aria-hidden="true" viewBox="0 0 148 84" fill="none" stroke="currentColor" stroke-width="1.15">
+ <circle cx="105" cy="42" r="37"/><circle cx="105" cy="42" r="33" stroke-dasharray="1.5 1.4"/><path d="M72 31h66M72 53h66"/>
+ <text x="105" y="26" fill="currentColor" text-anchor="middle" stroke="none" font-size="11" letter-spacing="2">晚潮港</text>
+ <text x="105" y="46" fill="currentColor" text-anchor="middle" stroke="none" font-family="Georgia" font-size="12"> 08 · 17 </text>
+ <text x="105" y="66" fill="currentColor" text-anchor="middle" stroke="none" font-size="10" letter-spacing="2">夜航邮局</text>
+ ${[30,36,42,48,54].map(y=>`<path d="M2 ${y}q12-8 24 0t24 0 24 0"/>`).join('')}</svg>`}
+const original=[
+'钟楼敲到第八下，风里终于有了海水退去的声音。',
+'沈舟把门口那块“今日无船”的木牌翻了过去。屋檐上的锡皮还在滴水，一滴一滴，正落在石阶那道退了色的红线上。越过这道线，今晚的邮船就再也靠不了岸。',
+'阿梨坐在柜台对面，手里捏着一张空白的回执。她已经在这里等了三个钟头。',
+'“还有一封呢？”',
+'沈舟没有接话。他把账本往自己这边挪了挪。那封从北岸退回来的原信，仍旧夹在八月十七日那一页。',
+'“天亮就给你。”他把信压回账本。',
+'门外有人摇了两下铜铃。阿梨站起来朝窗口张望，雾里隐约亮着一点灯火，随着浪头，一会儿高，一会儿低。',
+'信封上留着一小片盐霜。',
+'“你听，”她说，“这回是从哪边传来的？”',
+'沈舟屏住呼吸。窗外除了潮水拍打石堤的闷响，再没有别的声音。他忽然想起，北岸的灯塔早在七年前就撤了守夜人。',
+'邮局墙上的老钟又走了一格。那点灯火这一次没有熄灭。',
+'它在朝他们靠过来。'
+];
+const baseIssues=[
+ {p:5,title:'原信仍未交付',type:'目标未完成',why:'章计划要求今夜交出原信。此处只有明早的承诺，原信仍在沈舟手里。',fix:'沈舟翻开账本，把原信从柜台下递了过去。阿梨双手接住，指尖按在封口上。'},
+ {p:7,title:'盐霜线索还没有推进',type:'伏笔待核对',why:'第三章已经写过盐霜。这次需要增加一条指向旧渡口的线索，保留寄信人的身份。',fix:'灯光一斜，盐霜底下浮出半枚旧渡口的潮印。'},
+];
+const plans=[
+ {n:'09',name:'逆流的灯',start:'灯火正向南岸移动',goal:'弄清来船为何逆潮而行',out:'沈舟认出失踪的邮船',hook:'是谁在掌舵？'},
+ {n:'10',name:'空船靠岸',start:'失踪的邮船驶近',goal:'在落潮前登船',out:'阿梨发现船上只有半张航图',hook:'另一半留在何处？'},
+ {n:'11',name:'旧渡口',start:'半张航图指向旧渡口',goal:'查明信封上潮印的来历',out:'得知旧渡口曾经改名',hook:'谁改了邮路？'},
+ {n:'12',name:'潮汐表缺了一页',start:'旧港与新港重名',goal:'核对两地时间',out:'辨认出北岸的航线',hook:'还有第二条邮路？'},
+ {n:'13',name:'无人签收',start:'两条邮路交织',goal:'追查旧船的投递记录',out:'得知七年前最后一次夜航的时间',hook:'船是谁派出的？'}
+];
+const steps=[['write','章节工作台','edit'],['plan','卷章规划','map'],['people','人物与伏笔','users'],['material','资料库','library'],['chat','AI 创作助手','chat'],['rules','AI 配置','settings'],['files','导入与交付','folder']];
+let located=-1,accepted='',stale=false;
+const isAccepted=()=>accepted===draft.join('\n');
+let view='write',aside='review',tab='正文',active=0,compact=false,drawer=false,focus=false,editing=false,notes=[],undo=[],changes=[],draft=original.slice(),issues=structuredClone(baseIssues),version=3,selectedText=null;
+let pagePlan=0,count=3,authorTab='人物时间线',when=8,due=11,dueHistory=[],bookTab='我的原稿',ruleTab='正文',goal=1800,mode='快速',scope='当前作品',restore=false;
+let chapter={start:'原信夹在账本里，阿梨在等邮船',goal:'沈舟今夜把原信交到阿梨手上',conflict:'末班船将离岸，沈舟仍在犹豫',pov:'沈舟',stop:'邮船接近南岸，信封仍未打开',secret:'保留寄信人的身份',end:'七年无人值守的灯塔为何亮了？'};
+const sources=[['本章执行计划','本章目标、视角与结束状态'],['上章交接 · 第七章','阿梨带着回执来取信，沈舟答应天亮前给她。'],['人物 · 沈舟','邮局最后一名夜班投递员。'],['地点 · 旧渡口','退潮时可以从南堤看见石阶。'],['文风指南','贴近人物的感官，保留对话之后的空白。']];
+const used=[true,true,true,true,false];
+const rules=['正文','规划','审稿','修稿'].map((stage,i)=>({stage,name:['克制叙事','章节衔接','核实后果','保留人物声线'][i],text:['通过人物动作和对话停顿表达情绪，不重复解释已经写明的情绪。','从上一章结束的状态继续，指出两个场景之间缺失的转折。','提取原句，区分承诺、回忆和实际发生的事件。','保留人物特有的称呼和句式，删除重复解释。'][i],on:true,scope:'当前作品'}));
+const pending=()=>issues.filter(x=>!x.done&&!x.ignore);
+const chosen=()=>pending().filter(x=>!x.skip);
+const words=()=>draft.join('').replace(/\s/g,'').length;
+const isSmall=()=>window.innerWidth<=800;
+const current=()=>steps.find(s=>s[0]===view);
+const tabs=(items,now,prefix)=>items.map(it=>btn(prefix+it,it,'','tab '+(now===it?'active':''),now===it?'aria-current="page"':'')).join('');
+const top=(actions='')=>`<header class="top"><div class="row crumb">${ib('drawer','打开主导航','menu','mobile noFocus')}<span class="phoneHide">潮汐邮局</span><span class="phoneHide">${icon('next')}</span>${view==='write'?`<span class="phoneHide">第二卷 · 晨钟</span><span class="phoneHide">${icon('next')}</span>${btn('chapters','第八章 · 潮落之前 '+icon('down'))}`:`<b>${current()[1]}</b>`}</div><div class="actions">${actions}</div></header>`;
+function sidebar(){
+ const nav=([id,t,i])=>btn('nav-'+id,`<span>${t}</span>`,i,view===id?'on':'',`title="${t}" aria-label="${t}" ${view===id?'aria-current="page"':''}`);
+ return `<nav aria-label="原型主导航"><div class="brand"><svg class="logo" width="27" height="29" viewBox="0 0 28 30" fill="none" aria-hidden="true"><path d="M3 7v17l10 4V11L3 7Zm22 3v14l-10 4V13l10-3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path fill="currentColor" d="M17 0q1 6 7 6-6 1-7 7-1-6-7-7 6-1 7-6Z"/></svg><span>灿梦</span>${ib('collapse',compact?'展开导航':'收起导航',drawer?'close':'panel')}</div>
+ <div class="jacket">${coast()}<b>潮汐邮局</b><small>第二卷 · 晨钟</small></div>
+ <div class="navlinks"><div class="group">创作空间</div>${steps.slice(0,5).map(nav).join('')}<div class="group">管理</div>${steps.slice(5).map(nav).join('')}</div>
+ <div class="trial"><span>交互原型 · 示例书</span>${ib('reset','重置示例','refresh')}</div></nav>${drawer?'<div class="backdrop" data-act="drawer"></div>':''}`;
+}
+function render(keep=false){
+ const pos=$('.page')?.scrollTop||0;
+ $('#pop').hidden=true;
+ $('#app').className=(compact&&window.innerWidth>1050?'compact ':'')+(focus?'focus ':'')+(drawer?'drawer':'');
+ $('#app').innerHTML=sidebar()+'<main>'+({write,plan,people,material,rules:rulesView,files,chat})[view]()+'</main>';
+ if(keep&&$('.page'))$('.page').scrollTop=pos;
+}
+function write(){
+ const body=draft.map((p,i)=>{
+  const id=issues.findIndex(x=>x.p===i&&!x.done&&!x.ignore),color=id===1?'gold':'';
+  const val=id<0||editing||focus||(!aside&&located!==id)?esc(p):`<mark data-act="seek${id}" class="${color} ${active===id?'hot':''}">${esc(p)}</mark>${btn('seek'+id,'','','mark '+color,`data-no="${id+1}" aria-label="查看意见 ${id+1}"`)}`;
+  return `<p id="p${i}" ${editing?'contenteditable="plaintext-only"':''}>${val}</p>`
+ }).join('');
+ return top(`${btn('undo','撤销','undo','ghost desktop',undo.length?'':'disabled')}${ib('focus',focus?'退出专注':'专注写作',focus?'close':'focus')}${btn('showReview',aside&&!focus?'收起审稿':'本章审稿','audit','primary noFocus')}`)+
+ `<section class="work ${aside&&!focus?'':'solo'}"><div class="editor">
+ ${!focus?`<div class="bar">${tabs(['正文','章计划','取材','版本'],tab,'tab-')}<span class="fill"></span>${tab==='正文'?btn('edit',editing?'结束编辑':'编辑',editing?'check':'edit','subtle '+(editing?'sea':''))+btn('polish','选区精修','spark','subtle sea phoneHide'):''}</div>`:''}
+ ${tab==='正文'?`<div class="page scroll"><article class="sheet"><div class="titleRow"><div><div class="eyebrow">第二卷 · 晨钟</div><h1>第八章　潮落之前</h1></div>${stamp()}</div><div class="prose">${body}</div></article></div>
+ <div class="foot"><span class="row">${tag((isAccepted()?'已采纳 v':'候选稿 v')+version,'green')} <span id="number">${words()} 字</span></span><div class="progress"><i style="width:${Math.min(words()/goal*100,100)}%"></i></div>${btn('tab-章计划','目标 '+goal+' 字','','subtle')}<span class="fill"></span>${btn('undo','撤销','undo','mobile subtle',undo.length?'':'disabled')}${btn('polish','精修','spark','mobile subtle')}<span class="desktop">仅演示 · 刷新重置</span></div>`:editTab()}</div>
+ ${aside&&!focus&&tab==='正文'?review():''}</section>`;
+}
+function review(){
+ const diff=aside==='diff',items=diff?chosen():pending();
+ return `<aside class="pane" aria-label="章节审稿面板"><div class="paneHead between"><h2 class="row">${icon(diff?'edit':'audit')}${diff?'修改对比':'本章审稿'}</h2>${ib('off','关闭侧栏','close')}</div>
+ <div class="paneBody scroll"><small>候选稿 v${version}　·　${diff?'仅修改勾选的段落':'计划 v2　·　示例报告'}</small>
+ ${stale?'<p class="message">稿件或计划有调整。原意见仅供对照，应用前请核实内容。</p>':''}<div class="summary">${diff?'核对每一处改动，可单独取消':`<b>${items.length}</b> 条待处理 <em class="row">${icon('check')}视角、时序已核对</em>`}</div>
+ ${items.map(x=>{
+ const i=issues.indexOf(x);
+ return `<section class="issue card ${i===active?'active':''} ${i===1?'amber':''}">
+ <div class="between"><label class="row"><input aria-label="选择${esc(x.title)}" data-pick="${i}" type="checkbox" ${x.skip||diff&&x.decline?'':'checked'}>${tag((i+1)+'　'+esc(x.type),i===1?'amber':'red')}</label>${btn('seek'+i,'定位','locate','subtle ghost')}</div>
+ <h3>${esc(x.title)}</h3>
+ ${diff?`<div class="diff"><del>${esc(draft[x.p])}</del><ins>${esc(x.fix)}</ins></div>`:`<blockquote>${esc(draft[x.p])}</blockquote><p>${esc(x.why)}</p>`}
+ <div class="between">${diff?btn('fix'+i,'编辑建议','edit','subtle'):btn('why'+i,'查看依据','book','subtle ok')}${btn((diff?'reject':'ignore')+i,diff?'放弃此处':'暂时忽略','','subtle ghost')}</div></section>`
+ }).join('')}
+ ${!items.length?`<div class="empty">${icon('check')}<h3>没有待处理的意见</h3><p>请核对信件的持有人和线索变化。候选稿还需你确认。</p>${btn('recheck','复查本章','refresh','line')}</div>`:''}
+ ${issues.some(x=>x.ignore)?btn('unignore','恢复已忽略的意见','undo','subtle'):''}
+ </div><div class="paneFooter">
+ ${diff?`${btn('apply','应用到候选稿（'+items.filter(x=>!x.decline).length+'）','check','primary',items.every(x=>x.decline)?'disabled':'')}${btn('back','返回审稿','prev')}`:`${items.length?btn('diff','查看修改建议（'+chosen().length+'）','spark','primary',!chosen().length?'disabled':''):btn('impact',isAccepted()?'查看交接':'查看采纳影响','eye','primary')}${btn('note','添加批注','plus','line')}`}
+ </div></aside>`;
+}
+
+const board=body=>`<div class="board scroll"><div class="pad stack">${body}</div></div>`;
+const head=(title,intro,buttons='')=>`<div class="head between"><div><h1>${title}</h1><p>${intro}</p></div><div class="actions">${buttons}</div></div>`;
+const field=(label,k,v)=>`<label>${label}<input data-field="${k}" value="${esc(v)}"></label>`;
+function editTab(){
+ if(tab==='章计划')return board(head('本章执行计划','第八章 · 潮落之前',btn('outline','预览场景细纲','spark','line'))+
+ `<div class="columns"><section class="stack card">${Object.keys(chapter).map((k,i)=>field(['开场状态','本章必须发生','冲突','视角人物','结束状态','禁揭示 · 只填安全限制','结尾钩子'][i],k,chapter[k])).join('')}</section>
+ <section class="stack card"><h3>生成选项</h3><label>目标字数<input id="goal" type="number" min="100" max="20000" step="100" value="${goal}"></label><label>创作模式<select id="mode"><option>快速</option><option ${mode==='精细'?'selected':''}>精细</option></select></label><p>快速模式按确认计划写作。精细模式多请求一次短细纲，可修改后再生成正文。</p>${btn('savePlan','保存计划并核对取材','check','primary')}${btn('nav-plan','查看后续章节','map','line')}</section></div>`);
+ if(tab==='取材')return board(head('本章取材','沈舟视角 · 截至第七章末 · 仅授权材料')+`<div class="table">${sources.map(([t,d],i)=>`<label class="item"><input type="checkbox" data-use="${i}" ${used[i]?'checked':''} ${i<2?'disabled':''}><span class="fill"><strong>${t}</strong><p>${d}</p></span>${tag(i<2?'必读':'可选',i<2?'green':'')}</label>`).join('')}</div><div class="actions">${btn('preview','预览本次输入','eye','line')}${btn('generate','模拟生成候选','spark','primary')}</div>`);
+ return board(head('版本与影响','仅保留本次演示期间的操作记录。')+`<div class="table"><div class="item"><div class="fill">${isAccepted()?'已采纳稿 v':'候选稿 v'}${version}<p>当前编辑版本 · ${words()} 字</p></div>${btn('impact',isAccepted()?'查看交接':'查看采纳影响','eye','line')}</div>${undo.slice().reverse().map((u,i)=>`<div class="item"><div class="fill">修改前的候选稿 v${u.v}<p>${esc(u.desc)}</p></div>${btn('history'+i,'查看','book','line')}</div>`).join('')}<div class="item">第七章 · 定稿 v2 <div class="fill"></div>${btn('reopen','模拟返修','edit','line')}</div></div>`);
+}
+function plan(){
+ const rows=plans.slice(0,count),p=rows[pagePlan],num=rows.filter(x=>!x.saved&&!x.rejected&&x.pick!==false).length;
+ return top(btn('nav-write','回到第八章','edit','line'))+board(head('卷章规划','第二卷 · 晨钟　/　从第八章的结束状态继续规划',`<select aria-label="规划章数" id="count">${[3,4,5].map(n=>`<option value="${n}" ${count===n?'selected':''}>后续 ${n} 章</option>`).join('')}</select>`+btn('suggest','重新提案','spark','line'))+
+ `<div class="columns"><section class="stack">
+ <div class="water">${coast()}<small>第二卷　08</small><h2>潮落之前</h2><p>结束状态 · ${esc(chapter.stop)}</p></div>
+ <div class="between"><h3>后续计划</h3><small>点标题编辑 · 勾选采纳</small></div>
+ <div class="table">${rows.map((x,i)=>`<div class="item ${i===pagePlan?'selected':''}"><input data-plan="${i}" type="checkbox" aria-label="选择第 ${x.n} 章" ${x.pick===false||x.rejected?'':'checked'} ${x.saved||x.rejected?'disabled':''}><button class="text fill" data-act="plan${i}"><strong>${x.n}　${esc(x.name)}</strong><p>${esc(x.goal)}</p></button>${tag(x.saved?'已采纳':x.rejected?'已搁置':'提议',x.saved?'green':x.rejected?'':'amber')}</div>`).join('')}</div>
+ ${btn('acceptPlans','确认选中的 '+num+' 章计划','check','primary wide',num?'':'disabled')}<small>确认后仅保存计划，正文仍为空。调整前一章时请复核后续衔接。</small></section>
+ <section class="stack card"><div class="between"><h2>第 ${p.n} 章</h2>${tag(p.saved?'已采纳计划':'待确认计划','green')}</div>
+ ${['name','start','goal','out','hook'].map((k,i)=>field(['章名','从哪里开始','本章目标','结束状态','结尾钩子'][i],'plan-'+k,p[k])).join('')}
+ ${p.start!==(rows[pagePlan-1]?.out||chapter.stop)?'<div class="message">起点与前一章终点表述不同，请核对两章之间的过渡。</div>':''}
+ <div class="between">${btn('shelve',p.rejected?'恢复提案':p.saved?'撤回计划':'搁置计划','','line')}${btn('planSave','保存修改','check','primary')}</div></section></div>`)
+}
+function people(){
+ const events=[[2,'进入南堤邮局','成为夜班投递员，接管北岸邮袋。'],[4,'第一次遇见阿梨','她拿着一张没有盖章的回执。'],[7,'收到北岸退件','原信夹在八月十七日的账本里。']];
+ return top(btn('nav-write','回到写作','edit','line'))+`<div class="bar">${tabs(['人物时间线','伏笔排期'],authorTab,'people-')}</div>`+
+ (authorTab==='人物时间线'?board(head('沈舟','夜班投递员　·　当前视角人物',`<select aria-label="查看时点" id="when">${[3,5,8].map(x=>`<option value="${x}" ${when===x?'selected':''}>写第 ${x} 章前</option>`).join('')}</select>`)+
+ `<div class="columns"><section class="stack card"><div class="between"><h3>已确认的状态</h3>${tag('截至第 '+(when-1)+' 章末','green')}</div><div class="steps">${events.filter(x=>x[0]<when).map(x=>`<div class="step"><small>第 ${x[0]} 章</small><h3>${x[1]}</h3><p>${x[2]}</p>${btn('evidence'+x[0],'查看原文','locate','subtle ok')}</div>`).join('')}</div></section>
+ <section class="stack card"><h3>人物关系</h3><svg class="map" viewBox="0 0 320 202" role="img" aria-label="沈舟与守塔人交接邮袋${when>4?'，与阿梨是投递员和收件人':''}"><g fill="none" stroke="#a9bfbb" stroke-width="1.6"><path d="M160 53 247 151"/>${when>4?'<path d="M160 53 73 151"/>':''}</g>
+ ${[[160,47,'沈舟','#245852','#fff'],[248,155,'守塔人','#e3efeb','#245852'],...(when>4?[[72,155,'阿梨','#f7e1d5','#943b25']]:[])].map(([x,y,t,b,c])=>`<circle cx="${x}" cy="${y}" r="36" fill="${b}"/><text x="${x}" y="${y+5}" font-size="15" text-anchor="middle" fill="${c}">${t}</text>`).join('')}
+ <g font-size="13" fill="#556663"><text x="224" y="100">交接邮袋</text>${when>4?'<text x="39" y="100">代收信件</text>':''}</g></svg><hr><h3>沈舟知道什么</h3><p>${when>7?'他知道原信已经退回，尚无法确认是谁寄出的。':when>4?'阿梨正在等一封没有邮戳的信。':'只知道前任投递员留下了北岸邮袋。'}</p></section></div>`):
+ board(head('伏笔排期','沿用一条线索，从首次埋设跟到作者确认回收。',btn('defer','重新安排','clock','primary'))+
+ `<div class="columns"><section class="stack card"><div class="between"><h2>盐霜下的潮印</h2>${tag('预计第 '+due+' 章回收','amber')}</div><div class="steps"><div class="step"><small>第三章 · 已埋设</small><p>守塔人掸掉信封上的盐霜。</p></div><div class="step"><small>第八章 · 计划推进</small><p>看见旧渡口的潮印，不点明寄信人。</p></div><div class="step"><small>第 ${due} 章 · 回收条件</small><p>查清潮印所指的实际邮路，找到旧渡口与北岸的联系。</p></div></div><div class="row wrap">${btn('delay1','延后一章','','line')}${btn('delay3','延后三章','','line')}${btn('undoDue','撤销排期','undo','ghost',dueHistory.length?'':'disabled')}</div></section>
+ <section class="stack card"><h3>本章能透露的内容</h3><p>只让沈舟辨认出潮印，这是一次推进。尚未解释来信的路线。</p><div class="message">计划日期与实际回收分开记录。回收需要定稿原句和作者确认。</div>${btn('gotoIssue','核对本章线索','locate','line')}</section></div>`));
+}
+
+function material(){
+ return top(btn('tab-取材','核对本章取材','book','line'))+board(head('资料库','作品资料和外部资料分开管理。下方开关仅调整这次写作。')+
+ `<div class="columns"><div class="stack"><h3>写作资料</h3><div class="table">${sources.slice(2).map(([t,d],i)=>`<label class="item"><input type="checkbox" data-use="${i+2}" ${used[i+2]?'checked':''}><div class="fill"><strong>${t}</strong><p>${d}</p></div>${tag('正文可用','green')}</label>`).join('')}</div>${btn('nav-people','查看角色与线索','users','line')}</div><section class="card stack"><h3>参考作品</h3><p>参考稿只用于拆解写作手法。原文和其中的角色、设定不进入正文检索。</p>${btn('ref','导入参考稿','upload','line')}${btn('style','分析示例文风','spark','sea')}</section></div>`)
+}
+function rulesView(){
+ const subset=rules.filter(r=>r.stage===ruleTab&&r.scope===scope);
+ return top(tag('写作规则 · 示例','green'))+board(head('提示词与写作规则','作品规则优先。模型、事实权限与输出格式独立管理。',`<select id="scope" aria-label="规则范围"><option>当前作品</option><option ${scope==='全局'?'selected':''}>全局</option></select>`+btn('addRule','新增规则','plus','primary'))+
+ `<div class="bar">${tabs(['正文','规划','审稿','修稿'],ruleTab,'ruleTab-')}</div><div class="columns">
+ <section class="stack">${subset.map(r=>{const i=rules.indexOf(r);return `<div class="card stack"><div class="between"><h3>${esc(r.name)}</h3><label class="row"><input data-rule="${i}" type="checkbox" ${r.on?'checked':''}>启用</label></div><p>${esc(r.text)}</p><div class="between">${tag(r.scope)}<div class="row">${btn('rule'+i,'编辑','edit','line')}${ib('delRule'+i,'删除规则','trash','danger')}</div></div></div>`}).join('')||'<div class="card">当前范围暂无自定义规则，可使用内置指导。</div>'}
+ ${btn('style','从定稿分析文风','spark','line')}</section><section class="card stack"><div class="between"><h3>生效预览 · ${ruleTab}</h3>${tag('潮汐邮局','green')}</div>
+ <p>使用作者确认的计划、可见事实和授权资料。</p><hr>${effective().map(r=>`<div><small>${r.scope} · ${esc(r.name)}</small><p>${esc(r.text)}</p></div>`).join('')||'<small>仅内置任务指导生效。</small>'}<hr><small>关闭或删除作品规则后，同名的全局规则继续生效。已发出的请求不受影响。</small></section></div>`)
+}
+function effective(){
+ const map=new Map();
+ for(const s of ['全局','当前作品'])for(const r of rules)if(r.stage===ruleTab&&r.scope===s&&r.on)map.set(r.name,r);
+ return Array.from(map.values());
+}
+const sample='第一章 夜班\n风从门缝挤进来。沈舟接过红色邮袋。\n\n第二章 下堤\n堤下只剩三寸水。沈舟举着邮袋，听见北岸的铜铃。';
+let manuscript=sample;
+function files(){
+ return top(tag('本机预览 · 不写入书库','green'))+board(head('导入与交付','用示例原稿预览拆章、参考资料隔离和阅读稿范围。')+
+ `<div class="bar">${tabs(['我的原稿','参考作品','阅读稿','备份恢复'],bookTab,'book-')}</div>`+
+ (bookTab==='阅读稿'?`<section class="stack card"><h3>导出范围</h3><select id="export" aria-label="导出范围"><option>仅定稿</option><option>全部非空正式正文</option></select><p id="range">第 1～7 章 · 共 7 章。第 8 章候选未采纳，已排除。</p><small>示例书只有 7 章正式稿，均已定稿。排除候选、批注、聊天、提示词和日志。</small>${btn('read','预览第一章','eye','line')}</section>`:
+ bookTab==='备份恢复'?`<div class="card stack"><h3>潮汐邮局 · 本机快照</h3><p>恢复时创建独立副本，保留原作品。</p>${restore?tag('已模拟恢复副本','green'):btn('restore','预览恢复','refresh','line')}<hr><small>异地备份默认关闭。正式接入前需确认备份范围、加密与恢复方式。</small></div>`:
+ `<div class="columns"><section class="stack"><label>示例文本 · 可粘贴试拆分<textarea id="manuscript" rows="10">${esc(manuscript)}</textarea></label><small>只在当前页面分析中文章节标题。刷新即清除。</small></section>
+ <div class="stack card"><h3>章节预览</h3><div class="stack" id="parts">${split()}</div><div class="message">${bookTab==='我的原稿'?'按顺序作为自己的章节预览。反推设定另行确认。':'仅限技法分析。参考原文不作为本书正文或正式设定。'}</div>${btn(bookTab==='我的原稿'?'previewImport':'style',bookTab==='我的原稿'?'核对导入范围':'查看文风示例','eye','line')}</div></div>`))
+}
+function split(){
+ const blocks=manuscript.split(/(?=^第[零〇一二三四五六七八九十百千两\d]+章)/m).filter(b=>b.trim());
+ return blocks.map(b=>`<div><strong>${esc(b.startsWith('第')?b.split('\n')[0].slice(0,28):'未归属片段')}</strong><p>${b.length} 字符 · ${esc(b.trim().slice(0,48))}</p></div>`).join('')||'没有可预览的内容';
+}
+function chat(){
+ return top(tag('作品讨论 · 交互示例','green'))+board(head('下一章往哪里走？','沿用统一助手和会话内选模。在讨论里添加通往规划的入口。')+
+ `<div class="card stack"><small>作者</small><p>我想让邮船回来，但还不想让读者知道是谁寄的信。</p><hr><small>创作助手 · 本书讨论</small><p>可以先让沈舟认出船，再让阿梨拿到半张航图。这样，谜题会从“信是谁寄的”转向“这条航线为什么被抹去了”。</p><p>你更希望下一章的重点落在沈舟的选择，还是阿梨发现的新线索上？</p><div class="row wrap">${btn('nav-plan','预览三章提案','map','primary')}${btn('tab-取材','检查本章取材','book','line')}</div></div>
+ <small>此页只演示讨论和规划之间的跳转。实际聊天、切换模型及联网搜索沿用原有功能。</small>`)
+}
+function ruleForm(i,style=false){
+ const r=rules[i]||{name:style?'留白与感官':'',text:style?'听到异响后先交代人物的动作。对白已有停顿时，把下一句解释留给读者。':''};
+ dialog(style?'文风分析 · 示例建议':i<0?'新增写作规则':'编辑写作规则',`<small>${scope} · ${ruleTab}阶段　${style?'仅展示预设示例，未分析输入原文。':''}</small><label>名称<input id="rname" value="${esc(r.name)}"></label><label>写作指导<textarea rows="5" id="rtext">${esc(r.text)}</textarea></label><p id="warn" role="alert" class="danger"></p>${actions('saveRule'+i,'保存规则')}`)
+}
+function commit(desc,fn){
+ undo.push({draft:draft.slice(),issues:structuredClone(issues),v:version,desc});
+ fn();version++;editing=false;
+}
+function jump(i){
+ active=i;aside=aside||'review';tab='正文';view='write';
+ if(isSmall()){aside='';located=i}
+ render(true);
+ $('#p'+issues[i].p)?.scrollIntoView({block:'center'});
+ if(!isSmall())$('.issue.active')?.scrollIntoView({block:'nearest'});
+}
+function addNote(i){
+ const para=selectedText?.p??(i>=0?issues[i].p:5);
+ dialog('选区精修与批注',`<label>修改范围<select id="paragraph">${draft.map((p,j)=>`<option ${j===para?'selected':''} value="${j}">第 ${j+1} 段 · ${esc(p.slice(0,15))}</option>`).join('')}</select></label>
+ <p id="excerpt" class="quote">${esc(selectedText?.text||draft[para])}</p><label>批注意见<input id="remark" value="保留人物语气，减少重复说明"></label>
+ <label>试改文字<textarea id="rewrite" rows="3">${esc(selectedText?.text||draft[para])}</textarea></label><small>这里可手动试改并加入对比。原型不请求模型。</small><p role="alert" id="warn" class="danger"></p>${actions('saveNote','加入修改对比')}`)
+}
+
+function act(a){
+ const i=Number(a.match(/-?\d+$/)?.[0]??-1);
+ const m=a.replace(/-?\d+$/,'');
+ const p=plans[pagePlan];
+ const close=()=>{modal.close();render(true)};
+ if(a.startsWith('nav-')){
+  view=a.slice(4);drawer=focus=editing=false;tab='正文';aside=isSmall()?'':'review';render();return;
+ }
+ if(a.startsWith('tab-')){
+  view='write';tab=a.slice(4);aside='';editing=focus=false;render();return;
+ }
+ if(a.startsWith('people-')){authorTab=a.slice(7);render();return}
+ if(a.startsWith('ruleTab-')){ruleTab=a.slice(8);render();return}
+ if(a.startsWith('book-')){bookTab=a.slice(5);render();return}
+ switch(m){
+  case 'drawer':drawer=!drawer;break;
+  case 'collapse':if(drawer)drawer=false;else compact=!compact;break;
+  case 'reset':return dialog('重置示例？','<p>本页修改会清空，重新展示最初的示例书。</p>'+actions('reload','重置示例'));
+  case 'reload':return location.reload();
+  case 'close':modal.close();return;
+  case 'off':located=-1;aside='';break;
+  case 'showReview':
+   if(tab!=='正文'){tab='正文';aside='review'}
+   else aside=aside?'':'review';
+   editing=focus=false;break;
+  case 'focus':focus=!focus;tab='正文';break;
+  case 'edit':editing=!editing;aside='';break;
+  case 'seek':return jump(i);
+  case 'ignore':issues[i].ignore=true;break;
+  case 'unignore':issues.forEach(x=>x.ignore=false);break;
+  case 'why':return dialog('本条意见的依据',`<strong>${esc(issues[i].title)}</strong><p>${i===0?'第八章计划 · 必须发生':i===1?'第三章定稿 · 伏笔记录':'作者批注'}</p><p class="quote">${esc(i===0?chapter.goal:i===1?'守塔人接过信，掸掉信封上的盐霜。':issues[i].why)}</p><p>本章原句</p><p class="quote">${esc(draft[issues[i].p])}</p><small>原文定位只说明引文存在，事件是否完成由作者核实。</small>${btn('close','返回审稿','','line')}`);
+  case 'diff':aside='diff';chosen().forEach(x=>x.decline=false);break;
+  case 'back':aside='review';break;
+  case 'reject':issues[i].skip=true;if(!chosen().length)aside='review';break;
+  case 'fix':return dialog('编辑修改建议',`<label>替换文字<textarea rows="5" id="fix">${esc(issues[i].fix)}</textarea></label>${actions('saveFix'+i,'更新建议')}`);
+  case 'saveFix':if(!$('#fix').value.trim())return $('#fix').focus();issues[i].fix=$('#fix').value;return close();
+  case 'apply':{
+   const items=chosen().filter(x=>!x.decline);
+   if(!items.length)return;
+   commit('按审稿意见修改 '+items.length+' 段',()=>items.forEach(x=>{draft[x.p]=x.fix;x.done=true}));
+   aside='review';toast('已修改候选稿，正式正文未改变');break;
+  }
+  case 'undo':{
+   const u=undo.pop();if(!u)return;draft=u.draft;issues=u.issues;version=u.v;aside='';editing=false;toast('已撤销上一次修改');break;
+  }
+  case 'recheck':return dialog('定向复查 · 示例',issues.map(x=>`<div>${tag(x.done?'已修改，请核对':'仍待核对',x.done?'green':'amber')}　${esc(x.title)}<p class="quote">${esc(draft[x.p])}</p></div>`).join('')+btn('close','结束复查','','line'));
+  case 'note':case 'polish':selectedText=null;return addNote(-1);
+  case 'quoteNote':$('#pop').hidden=true;return addNote(-1);
+  case 'saveNote':{
+   const j=Number($('#paragraph').value),from=draft[j],change=$('#rewrite').value;
+   if(!change.trim()||change===(selectedText?.text||from)){ $('#warn').textContent='请先填写试改文字。';return }
+   const fix=selectedText?from.slice(0,selectedText.start)+change+from.slice(selectedText.end):change;
+   const old=issues.find(x=>x.p===j&&!x.done&&!x.ignore);
+   if(old){old.fix=fix;old.why=$('#remark').value;old.skip=false;old.decline=false}
+   else issues.push({p:j,title:'第 '+(j+1)+' 段修改',type:'作者批注',why:$('#remark').value,fix});
+   selectedText=null;aside='diff';editing=focus=false;return close()
+  }
+  case 'history':return dialog('历史稿 · 只读',undo[undo.length-1-i].draft.map(v=>'<p>'+esc(v)+'</p>').join(''));
+  case 'chapters':return dialog('第二卷 · 晨钟',btn('reopen','第七章　北岸退件　·　定稿','book','line')+btn('close','第八章　潮落之前　·　当前候选','edit','sea')+btn('later','第九章起　·　后续规划','map','line'));
+  case 'later':modal.close();return act('nav-plan');
+  case 'impact':case 'reopen':if(m==='impact'&&isAccepted())return act('handover');return dialog('返修影响预览',`<p>${m==='reopen'?'假设将第七章的原信改成抄本，以下内容需要复核。':'如果接受本章候选，以下内容需要重新核对。'}</p>
+   <div class="card stack"><strong>人物 · 沈舟与阿梨</strong><p>物品归属、信件种类和交接时点。</p><hr><strong>第九章 · 逆流的灯</strong><p>核对章首两人的位置。仅向未来计划提出建议。</p><hr><strong>第 ${due} 章 · 盐霜下的潮印</strong><p>检查旧渡口的潮印是否仍能作为证据。</p></div><small>不改后续正文。原型仅在当前页面演示。</small>${m==='reopen'?btn('close','返回','prev','line'):actions('adopt','模拟采纳此稿')}`);
+  case 'adopt':accepted=draft.join('\n');undo=[];modal.close();render(true);return act('handover');
+  case 'handover':return dialog('本章交接 · 模拟采纳',`<div class="message">已保留本页正文 v${version}。书库没有改变。</div><p>请核对信件现在由谁持有，盐霜线索推进了多少。作者确认后才能作为后文依据。</p><label>交接笔记<textarea rows="3" id="handoff">${esc(notes[0]||'')}</textarea></label><small>这里模拟手写交接，不会自动把笔记发布给正文模型。</small>${actions('continue','保留笔记并规划下一章')}`);
+  case 'continue':notes[0]=$('#handoff').value;modal.close();return act('nav-plan');
+  case 'generate':return dialog('生成前确认',`<p>${goal} 字 · ${mode}模式 · 选用 ${used.filter(Boolean).length} 份资料</p><p>原型用固定的第八章样稿演示。当前候选会保留在版本记录中，可撤销。</p><small>本次不会调用模型。正式版预计新增 ${mode==='精细'?2:1} 次调用。</small>${actions('generated','使用第八章示例')}`);
+  case 'generated':commit('生成前的候选版本',()=>{draft=original.slice();issues=structuredClone(baseIssues)});modal.close();tab='正文';aside=isSmall()?'':'review';active=0;render();return;
+  case 'savePlan':if(!$('#goal').reportValidity()||!Number($('#goal').value))return;
+   stale=true;goal=+$('#goal').value;mode=$('#mode').value;toast('已更新示例计划，原审稿仅供对照');return act('tab-取材');
+  case 'outline':return dialog('写前细纲 · 计划草案',`<small>按 ${goal} 字安排场景，当前仅展示示例。</small><div class="steps">${['退潮。阿梨在邮局柜台前等待最后一封信。','沈舟决定交出原信。阿梨接过，依然没有拆开。','潮印出现。雾里亮起灯火，邮船正向邮局靠近。'].map((t,j)=>`<div class="step"><h3>场景 ${j+1}　约 ${Math.round(goal*[.25,.45,.30][j])} 字</h3><p>${t}</p></div>`).join('')}</div>${btn('close','返回计划','','line')}`);
+  case 'preview':return dialog('发送前核对',sources.filter((x,j)=>used[j]).map(x=>`<div><strong>${x[0]}</strong><p>${esc(x[1])}</p></div>`).join('')+`<small>正文目标 ${goal} 字 · ${mode}模式 · 联网关闭</small>`+btn('close','返回取材','','line'));
+  case 'plan':pagePlan=i;break;
+  case 'planSave':toast('已保留本页计划调整');break;
+  case 'suggest':return dialog('切换提案方向',`<p>仅替换第 ${p.n} 章的试拟目标，已采纳章节保持不变。</p><div class="quote">${p.goal==='追查退信的另一条邮路'?'查明邮船与潮印的联系':'追查退信的另一条邮路'}</div>${actions('newIdea','使用提案',p.saved?'disabled':'')}`);
+  case 'newIdea':p.goal=p.goal==='追查退信的另一条邮路'?'查明邮船与潮印的联系':'追查退信的另一条邮路';return close();
+  case 'shelve':p.saved=false;p.rejected=!p.rejected;break;
+  case 'acceptPlans':return dialog('确认章节计划',plans.slice(0,count).filter(x=>!x.saved&&!x.rejected&&x.pick!==false).map(x=>`<p>第 ${x.n} 章　${esc(x.name)}</p>`).join('')+'<small>仅采纳勾选项，不创建空正文。原型刷新可重置。</small>'+actions('confirmed','确认采纳'));
+  case 'confirmed':plans.slice(0,count).filter(x=>!x.rejected&&x.pick!==false).forEach(x=>x.saved=true);return close();
+  case 'defer':return dialog('调整回收计划',`<label>预计回收章<input id="date" type="number" min="8" max="500" required value="${due}"></label><small>尚未写到的章节也能排期。正式开发时将关联章计划。</small>${actions('saveDue','更新排期')}`);
+  case 'saveDue':if(!$('#date').reportValidity())return;dueHistory.push(due);due=+$('#date').value;return close();
+  case 'delay':dueHistory.push(due);due+=i;break;
+  case 'undoDue':due=dueHistory.pop()??due;break;
+  case 'gotoIssue':if(issues[1].done)return act('recheck');issues[1].ignore=false;return jump(1);
+  case 'evidence':return dialog('第 '+i+' 章 · 定稿摘录',`<p class="quote">${({2:'沈舟穿上了那件夜班投递员的旧制服。',4:'女孩说她叫阿梨，手里捏着一张没有盖章的回执。',7:'沈舟把北岸退回来的原信，夹进八月十七日那一页。'})[i]}</p>`+btn('close','返回时间线','','line'));
+
+  case 'addRule':return ruleForm(-1);
+  case 'rule':return ruleForm(i);
+  case 'style':ruleTab='正文';scope='当前作品';return ruleForm(-1,true);
+  case 'saveRule':{
+   const name=$('#rname').value.trim(),text=$('#rtext').value.trim();
+   if(!name||!text||rules.some((x,j)=>j!==i&&x.scope===scope&&x.stage===ruleTab&&x.name===name)){$('#warn').textContent='请填写名称和内容，同一范围的名称需要唯一。';return}
+   rules[i<0?rules.length:i]={name,text,on:true,stage:ruleTab,scope};view='rules';return close()
+  }
+  case 'delRule':return dialog('删除这条规则？',`<p>${esc(rules[i].name)} · 已生成的正文不受影响。</p>`+actions('rm'+i,'删除规则'));
+  case 'rm':rules.splice(i,1);return close();
+  case 'ref':bookTab='参考作品';return act('nav-files');
+  case 'previewImport':return dialog('导入核对',split()+`<small>共 ${manuscript.length} 字符（含换行）。预览保留原文，正式版需处理未归属片段再提交。</small>`+btn('close','返回原稿','','line'));
+  case 'restore':return dialog('模拟恢复独立副本','<p>潮汐邮局（恢复副本） · 不替换当前书。</p>'+actions('restoreOk','模拟恢复'));
+  case 'restoreOk':restore=true;return close();
+  case 'read':return dialog('第一章 · 夜班','<p>风从门缝挤进来。沈舟接过红色邮袋。</p>'+btn('close','返回导出','','line'));
+ }
+ render(true)
+}
+document.addEventListener('click',e=>{
+ const button=e.target.closest('[data-act]');if(button&&!button.disabled)act(button.dataset.act)
+});
+document.addEventListener('input',e=>{
+ const el=e.target,k=el.dataset.field;
+ if(k&&!k.startsWith('plan-'))stale=true;
+ if(k?.startsWith('plan-')){const p=plans[pagePlan];p[k.slice(5)]=el.value;p.saved=false}
+ else if(k)chapter[k]=el.value;
+ if(el.id==='manuscript'){manuscript=el.value;$('#parts').innerHTML=split()}
+ if(el.isContentEditable){
+  const idx=Number(el.id.slice(1));
+  if(!el.dataset.edited){undo.push({draft:draft.slice(),issues:structuredClone(issues),v:version,desc:'手动修改'});version++;el.dataset.edited='yes';$('.foot .label').textContent='候选稿 v'+version}
+  stale=true;draft[idx]=el.innerText;$('#number').textContent=words()+' 字';
+  issues.filter(x=>x.p===idx).forEach(x=>x.done=true)
+ }
+});
+document.addEventListener('change',e=>{
+ const el=e.target,d=el.dataset;
+ if(el.id==='paragraph'){selectedText=null;$('#rewrite').value=$('#excerpt').textContent=draft[+el.value];return}
+ if(el.id==='export'){$('#range').textContent=el.selectedIndex?'第 1～7 章 · 当前没有其他非空正式稿，排除第八章候选。':'仅第 1～7 章定稿，排除候选。';return}
+ if('pick'in d){const k=issues[+d.pick];if(aside==='diff')k.decline=!el.checked;else k.skip=!el.checked}
+ else if('plan'in d)plans[+d.plan].pick=el.checked;
+ else if('rule'in d)rules[+d.rule].on=el.checked;
+ else if('use'in d){used[+d.use]=el.checked;return}
+ else if(el.id==='count'){count=+el.value;pagePlan=Math.min(pagePlan,count-1)}
+ else if(el.id==='when')when=+el.value;
+ else if(el.id==='scope')scope=el.value;
+ else return;
+ const old=$('.paneBody')?.scrollTop;
+ render(true);
+ if(d.pick!=null){const target=$('[data-pick="'+d.pick+'"]');target?.focus({preventScroll:true});$('.paneBody').scrollTop=old}
+});
+document.addEventListener('mouseup',e=>{
+ if(e.target.closest('#pop'))return;
+ const pop=$('#pop');pop.hidden=true;
+ const sel=getSelection();
+ if(!sel.rangeCount||sel.isCollapsed||!e.target.closest('.prose')||modal.open)return;
+ const r=sel.getRangeAt(0),p=r.startContainer.parentElement.closest('p');
+ if(!p||!p.contains(r.endContainer)||!p.id.startsWith('p'))return;
+ const before=document.createRange();before.selectNodeContents(p);before.setEnd(r.startContainer,r.startOffset);
+ const n=+p.id.slice(1),start=before.toString().length,end=start+r.toString().length;
+ if(!r.toString().trim()||draft[n].slice(start,end)!==r.toString())return;
+ selectedText={p:n,start,end,text:r.toString()};
+ const rect=r.getBoundingClientRect();
+ pop.innerHTML=btn('quoteNote','精修选段','spark')+btn('quoteNote','添加批注','edit');
+ pop.hidden=false;pop.style.left=Math.max(8,Math.min(rect.left,innerWidth-pop.offsetWidth-10))+'px';pop.style.top=Math.max(8,rect.top-50)+'px'
+});
+document.addEventListener('keydown',e=>{
+ if(e.key!=='Escape'||e.isComposing||modal.open)return;
+ if(!$('#pop').hidden)$('#pop').hidden=true;
+ else if(drawer)act('drawer');
+ else if(focus)act('focus');
+ else if(editing)act('edit');
+ else act('off')
+});
+window.matchMedia('(max-width:1050px)').addEventListener('change',()=>{drawer=false;render(true)});
+window.matchMedia('(max-width:800px)').addEventListener('change',()=>{aside=isSmall()?'':'review';render(true)});
+if(isSmall())aside='';
+render();
+})();
+
+</script>
+</html>

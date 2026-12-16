@@ -1,0 +1,15 @@
+{
+  "platform": "darwin",
+  "arch": "arm64",
+  "node": "v24.12.0",
+  "steps": [
+    "6.4.0 started, verified and stopped",
+    "6.5.0 started, verified and stopped",
+    "6.4.0 refused schema 6",
+    "6.4.0 started, verified and stopped",
+    "6.5.0 started, verified and stopped"
+  ],
+  "snapshotSHA256": "7f4af66bbcd22d6751e9c1a06e524575b5c5ab7735bb35e5470fdc35aa37656d",
+  "upgraded": 6,
+  "rolledBackCopy": 5
+}

@@ -1,0 +1,40 @@
+{
+  "sample": "M+",
+  "chapters": 500,
+  "ledger": 1000,
+  "characters": 1000008,
+  "chunks": 2001,
+  "fts5": true,
+  "buildMs": 106,
+  "searchAndPackMs": 19,
+  "rawHits": [
+    "ch20"
+  ],
+  "budget": {
+    "window": 32000,
+    "output": 6000,
+    "overhead": 3000,
+    "safety": 3000,
+    "available": 20000
+  },
+  "used": 140,
+  "blocking": [],
+  "included": [
+    {
+      "title": "本章执行计划",
+      "reason": "作者已确认",
+      "source": "targetPlan",
+      "required": true,
+      "tokens": 105
+    },
+    {
+      "title": "人物所知",
+      "reason": "中文全文命中已核准引文",
+      "source": "ch20",
+      "paragraph": "p1",
+      "required": false,
+      "tokens": 35
+    }
+  ],
+  "preview": "## 本章执行计划\n# 本章执行计划：第500章\n- 章节目标：寻找信件\n- 核心冲突：无船\n- 叙事视角：雨生\n- 必须发生：过河\n- 禁止提前揭示：无\n- 结尾钩子：雨\n- 验收标准：未设定\n\n## 人物所知\n旅人 · 行踪 · 曾赴约\n原文「白塔下的承诺。」"
+}

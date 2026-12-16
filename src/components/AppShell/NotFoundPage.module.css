@@ -1,0 +1,5 @@
+.page { display: grid; min-height: 60vh; place-items: center; text-align: center; }
+.card { padding: var(--space-2xl); border: 1px solid var(--color-border); border-radius: var(--radius-lg); background: rgba(255, 253, 249, 0.86); box-shadow: var(--shadow-md); }
+.card h1 { color: var(--color-primary); font-size: 64px; }
+.card p { margin: 8px 0 20px; color: var(--color-text-secondary); }
+.card a { display: inline-flex; padding: 10px 16px; border-radius: var(--radius-sm); color: #fffaf6; background: var(--color-primary); }

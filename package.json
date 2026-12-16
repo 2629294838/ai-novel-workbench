@@ -1,0 +1,91 @@
+{
+  "name": "ai-novel-workbench",
+  "description": "Canmeng (AI Novel Workbench) — a local-first, structured, traceable AI workbench for long-form fiction.",
+  "keywords": [
+    "ai",
+    "writing",
+    "novel",
+    "fiction",
+    "workbench",
+    "local-first",
+    "sqlite",
+    "react",
+    "fastify"
+  ],
+  "license": "MIT",
+  "author": "灿梦 Contributors",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "imports": {
+    "#workbench-db": {
+      "node": "./apps/service/sqlite.ts",
+      "default": "./src/features/storage/db.ts"
+    }
+  },
+  "scripts": {
+    "dev": "node --disable-warning=ExperimentalWarning apps/service/main.ts --dev",
+    "dev:stop": "node apps/service/main.ts --stop",
+    "stop": "npm run dev:stop",
+    "build": "npm run service:check && tsc -b && vite build",
+    "lint": "eslint .",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "preview": "npm start",
+    "bench:allocation": "node tests/allocation.bench.mjs",
+    "test:upgrade": "node tests/studio-upgrade.mjs",
+    "test:ui": "node tests/workbench-ui.browser.mjs",
+    "test:studio": "node tests/studio.browser.mjs",
+    "test:refine": "node tests/refinement.browser.mjs",
+    "test:review": "node tests/chapter-review.browser.mjs",
+    "test:search": "node tests/search.browser.mjs",
+    "test:assistant": "node tests/assistant.browser.mjs",
+    "test:journey": "node tests/author-journey.browser.mjs",
+    "test:browser": "node tests/stage1.browser.mjs",
+    "dev:web": "node apps/service/main.ts --web-only",
+    "start": "node apps/service/main.ts",
+    "service:check": "tsc -p apps/service/tsconfig.json",
+    "test:dev": "node --test tests/dev-lifecycle.test.ts",
+    "test:service": "node --test tests/stage2.test.ts",
+    "test:gateway": "node tests/stage2.browser.mjs",
+    "dev:service": "node --disable-warning=ExperimentalWarning apps/service/main.ts --api-only",
+    "test:relay": "node tests/relay.browser.mjs",
+    "test:management": "node tests/management.browser.mjs",
+    "test:storage": "node tests/stage3.browser.mjs",
+    "test:presets": "node tests/presets.browser.mjs",
+    "test:memory": "node tests/stage4.browser.mjs",
+    "test:settings": "node tests/stage5-settings.browser.mjs",
+    "bench:settings": "node --test --test-concurrency=1 tests/stage5-settings.bench.ts",
+    "test:hybrid": "node tests/stage5.browser.mjs",
+    "bench:hybrid": "WRITE_HYBRID=1 node --test --test-concurrency=1 tests/stage4-baseline.test.ts tests/stage4-scale.test.ts"
+  },
+  "dependencies": {
+    "@fastify/static": "^9.3.0",
+    "@napi-rs/keyring": "^2.1.2",
+    "dexie": "^4.4.2",
+    "fastify": "^5.12.9",
+    "fflate": "^0.8.4",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "react-router": "^7.15.1",
+    "yaml": "^2.9.1",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^24.12.3",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "eslint": "^10.3.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.6.0",
+    "playwright": "^1.66.0",
+    "typescript": "~6.0.2",
+    "typescript-eslint": "^8.59.2",
+    "vite": "^8.0.12"
+  },
+  "engines": {
+    "node": ">=24.12.0"
+  }
+}

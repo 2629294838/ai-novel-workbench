@@ -1,0 +1,159 @@
+{
+  "node": "v24.12.0",
+  "chromium": "160.0.8195.19",
+  "passed": [
+    "旧配置先确认，凭据库与连接测试失败均保留旧值，通过后清除。复制预设后独立编辑，启用方案指定草案模型",
+    "六类真实业务入口访问同源服务，六份快照与实际预设、Token 和耗时一致",
+    "第 37 条后断开，重放重叠两条，100 条增量逐字一致；双窗口只请求一次且只生成一个候选",
+    "事件缓冲不足时读取完整检查点，输出一致",
+    "跨页停止、截断、总超时只保留部分稿，不修改正文",
+    "创建请求应答丢失后只查询检查点，主动重试保留运行编号并更新尝试编号",
+    "服务重启保留上次检查点，手动恢复与导入均无重发；配置、作品、导出和普通日志无测试密钥",
+    "模型服务不可用时仍可手写、保存和导出"
+  ],
+  "six": {
+    "kinds": [
+      "chapter_generation",
+      "chapter_summary",
+      "planning_chat",
+      "planning_draft",
+      "retrieval_plan",
+      "volume_summary"
+    ],
+    "chapterRequests": 3
+  },
+  "recovery": {
+    "disconnect": 37,
+    "replayAfter": 35,
+    "deltas": 100,
+    "exactMatch": true,
+    "candidates": 1,
+    "upstream": 1
+  },
+  "partials": [
+    {
+      "status": "cancelled",
+      "content": "部分稿",
+      "code": "cancelled"
+    },
+    {
+      "status": "truncated",
+      "content": "部分稿",
+      "code": "length"
+    },
+    {
+      "status": "failed",
+      "content": "部分稿",
+      "code": "timeout"
+    },
+    {
+      "status": "verify",
+      "content": "部分稿",
+      "code": "missing"
+    }
+  ],
+  "upstream": [
+    {
+      "mode": "reject",
+      "model": "mock-default",
+      "max": 512
+    },
+    {
+      "mode": "plain",
+      "model": "mock-default",
+      "max": 512
+    },
+    {
+      "mode": "plain",
+      "model": "mock-default",
+      "max": 512
+    },
+    {
+      "mode": "plain",
+      "model": "mock-default",
+      "max": 4000
+    },
+    {
+      "mode": "plain",
+      "model": "mock-draft",
+      "max": 4000
+    },
+    {
+      "mode": "plain",
+      "model": "mock-default",
+      "max": 4000
+    },
+    {
+      "mode": "plain",
+      "model": "mock-default",
+      "max": 4000
+    },
+    {
+      "mode": "plain",
+      "model": "mock-default",
+      "max": 4000
+    },
+    {
+      "mode": "plain",
+      "model": "mock-default",
+      "max": 4000
+    },
+    {
+      "mode": "replay",
+      "model": "mock-default",
+      "max": 4000
+    },
+    {
+      "mode": "checkpoint",
+      "model": "mock-default",
+      "max": 4000
+    },
+    {
+      "mode": "cancel",
+      "model": "mock-default",
+      "max": 4000
+    },
+    {
+      "mode": "truncated",
+      "model": "mock-default",
+      "max": 4000
+    },
+    {
+      "mode": "timeout",
+      "model": "mock-default",
+      "max": 4000
+    },
+    {
+      "mode": "plain",
+      "model": "mock-default",
+      "max": 4000
+    },
+    {
+      "mode": "restart",
+      "model": "mock-default",
+      "max": 4000
+    }
+  ],
+  "browserRunPosts": 13,
+  "externalBrowserRequests": 0,
+  "logSample": [
+    {
+      "runId": "test",
+      "attemptId": "6207dd3f-b505-45f0-982a-0ba717cf1662",
+      "status": "auth",
+      "elapsedMs": 7
+    },
+    {
+      "runId": "test",
+      "attemptId": "89c4c50d-3e70-4325-8dfb-ce74980e5d25",
+      "status": "connected",
+      "elapsedMs": 1
+    },
+    {
+      "runId": "test",
+      "attemptId": "e9fba495-39e2-4e33-b7fb-b3e1f726a2dd",
+      "status": "connected",
+      "elapsedMs": 1
+    }
+  ]
+}
